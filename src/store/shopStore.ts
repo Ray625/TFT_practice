@@ -139,6 +139,36 @@ const rollShopCards = (
   };
 };
 
+const getCopiesByStar = (star = 1) => [1, 3, 9][star - 1] ?? 1;
+
+const adjustBannerCount = (
+  banner: Record<string, ChampionData>,
+  unit: ChampionData | null,
+  delta: number,
+) => {
+  if (!unit || unit.isSummon) return banner;
+
+  const nextBanner = { ...banner };
+  const bannerUnit = nextBanner[unit.id];
+  if (!bannerUnit) return banner;
+
+  nextBanner[unit.id] = {
+    ...bannerUnit,
+    count: bannerUnit.count + delta * getCopiesByStar(unit.star),
+  };
+
+  return nextBanner;
+};
+
+const deductShopCardsFromBanner = (
+  banner: Record<string, ChampionData>,
+  shopList: (ChampionData | null)[],
+) =>
+  shopList.reduce(
+    (nextBanner, card) => adjustBannerCount(nextBanner, card, -1),
+    banner,
+  );
+
 const frontTankSlots = [3, 2, 4, 1, 5, 0, 6];
 const frontReachSlots = [10, 9, 11, 8, 12, 7, 13];
 
@@ -268,17 +298,9 @@ export const useShopStore = create<ShopStore>((set, get) => {
   };
 
   const loadTransitionBoardFromTemplate = (templateId?: string) => {
-    const {
-      season,
-      total,
-      lastTransitionBoardId,
-      level,
-      xp,
-      shopList,
-      banner,
-    } = get();
+    const { season, total, lastTransitionBoardId, level, xp, shopList } =
+      get();
     if (season !== "set17") return;
-    const { playerSide } = useSiteStore.getState();
 
     const seasonChampions = champion[season as SeasonKey]
       .data as ChampionJSON["data"];
@@ -366,8 +388,17 @@ export const useShopStore = create<ShopStore>((set, get) => {
     const nextLevel = level < 7 ? 7 : level;
     const nextXp = level < 7 ? 0 : xp;
     const shouldRefillShop = shopList.every((card) => !card);
+    let nextBanner = deductShopCardsFromBanner(
+      initializeBanner(season as SeasonKey),
+      shopList,
+    );
+
+    boardUnits.forEach((unit) => {
+      nextBanner = adjustBannerCount(nextBanner, unit, -1);
+    });
+
     const nextShopResult = shouldRefillShop
-      ? rollShopCards(nextLevel, banner, playerSide)
+      ? rollShopCards(nextLevel, nextBanner, nextPlayerSide)
       : null;
 
     set(() => ({
@@ -377,7 +408,9 @@ export const useShopStore = create<ShopStore>((set, get) => {
       shopList: shouldRefillShop
         ? (nextShopResult?.shop ?? Array(5).fill(null))
         : shopList,
-      banner: shouldRefillShop ? (nextShopResult?.banner ?? banner) : banner,
+      banner: shouldRefillShop
+        ? (nextShopResult?.banner ?? nextBanner)
+        : nextBanner,
       isOutside: false,
       dragTargetIndex: null,
       isDragging: false,
@@ -435,14 +468,16 @@ export const useShopStore = create<ShopStore>((set, get) => {
     },
 
     resetRun: (initialLevel: number, initialTotal: number) => {
-      const { season, shopList, banner } = get();
-      const { playerSide } = useSiteStore.getState();
+      const { season, shopList } = get();
       const normalizedLevel = Math.min(10, Math.max(1, initialLevel));
       const normalizedTotal = Math.min(999, Math.max(0, initialTotal));
       const shouldRefillShop = shopList.every((card) => !card);
-      const resetBanner = initializeBanner(season as SeasonKey);
+      const resetBanner = deductShopCardsFromBanner(
+        initializeBanner(season as SeasonKey),
+        shopList,
+      );
       const nextShopResult = shouldRefillShop
-        ? rollShopCards(normalizedLevel, resetBanner, playerSide)
+        ? rollShopCards(normalizedLevel, resetBanner, {})
         : null;
 
       set(() => ({

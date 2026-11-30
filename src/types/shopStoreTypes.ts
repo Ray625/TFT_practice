@@ -5,6 +5,7 @@ export interface ChampionImage {
 export interface ChampionData {
   id: string
   name: string
+  englishName?: string
   tier: number
   image: ChampionImage
   faceImage?: ChampionImage
@@ -16,7 +17,7 @@ export interface ChampionData {
   isSummon?: boolean
   summonTraitId?: string
   summonBreakpoint?: number
-  unlock?: { description: string; minLevel: number } | null
+  unlock?: { description: string; minLevel: number; englishDescription?: string } | null
   teamSlots?: number
   sourceSlug?: string
 }

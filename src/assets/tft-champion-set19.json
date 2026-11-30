@@ -5,7 +5,7 @@
       "sourceId": "elise",
       "sourceApiId": "UElise19",
       "sourceSlug": "elise",
-      "name": "Elise",
+      "name": "伊莉絲",
       "tier": 1,
       "range": 1,
       "role": "Magic Tank",
@@ -22,14 +22,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/elise"
+      "sourceUrl": "https://tft.ninja/sets/19/units/elise",
+      "englishName": "Elise",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_gnar": {
       "id": "TFT19_gnar",
       "sourceId": "gnar",
       "sourceApiId": "UGnar19",
       "sourceSlug": "gnar",
-      "name": "Gnar",
+      "name": "吶兒",
       "tier": 1,
       "range": 4,
       "role": "Hybrid Specialist",
@@ -46,14 +48,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/gnar"
+      "sourceUrl": "https://tft.ninja/sets/19/units/gnar",
+      "englishName": "Gnar",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_katarina": {
       "id": "TFT19_katarina",
       "sourceId": "katarina",
       "sourceApiId": "UKatarina19",
       "sourceSlug": "katarina",
-      "name": "Katarina",
+      "name": "卡特蓮娜",
       "tier": 1,
       "range": 1,
       "role": "Magic Fighter",
@@ -70,14 +74,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/katarina"
+      "sourceUrl": "https://tft.ninja/sets/19/units/katarina",
+      "englishName": "Katarina",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_kayn": {
       "id": "TFT19_kayn",
       "sourceId": "kayn",
       "sourceApiId": "UKayn19",
       "sourceSlug": "kayn",
-      "name": "Kayn",
+      "name": "慨影",
       "tier": 1,
       "range": 1,
       "role": "Attack Fighter",
@@ -94,14 +100,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/kayn"
+      "sourceUrl": "https://tft.ninja/sets/19/units/kayn",
+      "englishName": "Kayn",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_kennen": {
       "id": "TFT19_kennen",
       "sourceId": "kennen",
       "sourceApiId": "UKennen19",
       "sourceSlug": "kennen",
-      "name": "Kennen",
+      "name": "凱能",
       "tier": 1,
       "range": 1,
       "role": "Magic Tank",
@@ -118,14 +126,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/kennen"
+      "sourceUrl": "https://tft.ninja/sets/19/units/kennen",
+      "englishName": "Kennen",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_kobuko": {
       "id": "TFT19_kobuko",
       "sourceId": "kobuko",
       "sourceApiId": "UKobuko19",
       "sourceSlug": "kobuko",
-      "name": "Kobuko",
+      "name": "柯布柯",
       "tier": 1,
       "range": 1,
       "role": "Magic Tank",
@@ -140,19 +150,23 @@
         "frontman"
       ],
       "unlock": {
-        "description": "2-star Ziggs with 1 item",
-        "minLevel": 1
+        "description": "讓二星希格斯裝備 1 件道具。",
+        "minLevel": 1,
+        "englishDescription": "2-star Ziggs with 1 item",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/kobuko"
+      "sourceUrl": "https://tft.ninja/sets/19/units/kobuko",
+      "englishName": "Kobuko",
+      "nameOrigin": "riot-s19-overview"
     },
     "TFT19_lillia": {
       "id": "TFT19_lillia",
       "sourceId": "lillia",
       "sourceApiId": "ULillia19",
       "sourceSlug": "lillia",
-      "name": "Lillia",
+      "name": "莉莉亞",
       "tier": 1,
       "range": 1,
       "role": "Magic Tank",
@@ -169,14 +183,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/lillia"
+      "sourceUrl": "https://tft.ninja/sets/19/units/lillia",
+      "englishName": "Lillia",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_neeko": {
       "id": "TFT19_neeko",
       "sourceId": "neeko",
       "sourceApiId": "UNeeko19",
       "sourceSlug": "neeko",
-      "name": "Neeko",
+      "name": "妮可",
       "tier": 1,
       "range": 4,
       "role": "Magic Caster",
@@ -194,14 +210,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/neeko"
+      "sourceUrl": "https://tft.ninja/sets/19/units/neeko",
+      "englishName": "Neeko",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_olaf": {
       "id": "TFT19_olaf",
       "sourceId": "olaf",
       "sourceApiId": "UOlaf19",
       "sourceSlug": "olaf",
-      "name": "Olaf",
+      "name": "歐拉夫",
       "tier": 1,
       "range": 1,
       "role": "Attack Tank",
@@ -219,14 +237,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/olaf"
+      "sourceUrl": "https://tft.ninja/sets/19/units/olaf",
+      "englishName": "Olaf",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_sett": {
       "id": "TFT19_sett",
       "sourceId": "sett",
       "sourceApiId": "USett19",
       "sourceSlug": "sett",
-      "name": "Sett",
+      "name": "賽特",
       "tier": 1,
       "range": 1,
       "role": "Attack Tank",
@@ -243,14 +263,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/sett"
+      "sourceUrl": "https://tft.ninja/sets/19/units/sett",
+      "englishName": "Sett",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_taric": {
       "id": "TFT19_taric",
       "sourceId": "taric",
       "sourceApiId": "UTaric19",
       "sourceSlug": "taric",
-      "name": "Taric",
+      "name": "塔里克",
       "tier": 1,
       "range": 1,
       "role": "Magic Tank",
@@ -267,14 +289,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/taric"
+      "sourceUrl": "https://tft.ninja/sets/19/units/taric",
+      "englishName": "Taric",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_varus": {
       "id": "TFT19_varus",
       "sourceId": "varus",
       "sourceApiId": "UVarus19",
       "sourceSlug": "varus",
-      "name": "Varus",
+      "name": "法洛士",
       "tier": 1,
       "range": 4,
       "role": "Attack Caster",
@@ -291,14 +315,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/varus"
+      "sourceUrl": "https://tft.ninja/sets/19/units/varus",
+      "englishName": "Varus",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_yunara": {
       "id": "TFT19_yunara",
       "sourceId": "yunara",
       "sourceApiId": "UYunara19",
       "sourceSlug": "yunara",
-      "name": "Yunara",
+      "name": "尤娜拉",
       "tier": 1,
       "range": 4,
       "role": "Attack Marksman",
@@ -315,14 +341,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/yunara"
+      "sourceUrl": "https://tft.ninja/sets/19/units/yunara",
+      "englishName": "Yunara",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_ziggs": {
       "id": "TFT19_ziggs",
       "sourceId": "ziggs",
       "sourceApiId": "UZiggs19",
       "sourceSlug": "ziggs",
-      "name": "Ziggs",
+      "name": "希格斯",
       "tier": 1,
       "range": 4,
       "role": "Magic Marksman",
@@ -340,14 +368,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/ziggs"
+      "sourceUrl": "https://tft.ninja/sets/19/units/ziggs",
+      "englishName": "Ziggs",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_zoe": {
       "id": "TFT19_zoe",
       "sourceId": "zoe",
       "sourceApiId": "UZoe19",
       "sourceSlug": "zoe",
-      "name": "Zoe",
+      "name": "柔依",
       "tier": 1,
       "range": 4,
       "role": "Magic Caster",
@@ -364,14 +394,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/zoe"
+      "sourceUrl": "https://tft.ninja/sets/19/units/zoe",
+      "englishName": "Zoe",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_annie": {
       "id": "TFT19_annie",
       "sourceId": "annie",
       "sourceApiId": "UAnnie19",
       "sourceSlug": "annie",
-      "name": "Annie",
+      "name": "安妮",
       "tier": 2,
       "range": 1,
       "role": "Magic Tank",
@@ -389,14 +421,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/annie"
+      "sourceUrl": "https://tft.ninja/sets/19/units/annie",
+      "englishName": "Annie",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_ashe": {
       "id": "TFT19_ashe",
       "sourceId": "ashe",
       "sourceApiId": "UAshe19",
       "sourceSlug": "ashe",
-      "name": "Ashe",
+      "name": "艾希",
       "tier": 2,
       "range": 5,
       "role": "Attack Marksman",
@@ -411,19 +445,23 @@
         "swiftstriker"
       ],
       "unlock": {
-        "description": "A Beach Pop champion with 2 items.",
-        "minLevel": 1
+        "description": "讓一位海灘流行樂英雄裝備 2 件道具。",
+        "minLevel": 1,
+        "englishDescription": "A Beach Pop champion with 2 items.",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/ashe"
+      "sourceUrl": "https://tft.ninja/sets/19/units/ashe",
+      "englishName": "Ashe",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_camille": {
       "id": "TFT19_camille",
       "sourceId": "camille",
       "sourceApiId": "UCamille19",
       "sourceSlug": "camille",
-      "name": "Camille",
+      "name": "卡蜜兒",
       "tier": 2,
       "range": 1,
       "role": "Attack Fighter",
@@ -440,14 +478,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/camille"
+      "sourceUrl": "https://tft.ninja/sets/19/units/camille",
+      "englishName": "Camille",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_ezreal": {
       "id": "TFT19_ezreal",
       "sourceId": "ezreal",
       "sourceApiId": "UEzreal19",
       "sourceSlug": "ezreal",
-      "name": "Ezreal",
+      "name": "伊澤瑞爾",
       "tier": 2,
       "range": 4,
       "role": "Attack Caster",
@@ -464,14 +504,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/ezreal"
+      "sourceUrl": "https://tft.ninja/sets/19/units/ezreal",
+      "englishName": "Ezreal",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_gragas": {
       "id": "TFT19_gragas",
       "sourceId": "gragas",
       "sourceApiId": "UGragas19",
       "sourceSlug": "gragas",
-      "name": "Gragas",
+      "name": "古拉格斯",
       "tier": 2,
       "range": 1,
       "role": "Magic Tank",
@@ -488,14 +530,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/gragas"
+      "sourceUrl": "https://tft.ninja/sets/19/units/gragas",
+      "englishName": "Gragas",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_illaoi": {
       "id": "TFT19_illaoi",
       "sourceId": "illaoi",
       "sourceApiId": "UIllaoi19",
       "sourceSlug": "illaoi",
-      "name": "Illaoi",
+      "name": "伊羅旖",
       "tier": 2,
       "range": 1,
       "role": "Magic Tank",
@@ -512,14 +556,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/illaoi"
+      "sourceUrl": "https://tft.ninja/sets/19/units/illaoi",
+      "englishName": "Illaoi",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_jax": {
       "id": "TFT19_jax",
       "sourceId": "jax",
       "sourceApiId": "UJax19",
       "sourceSlug": "jax",
-      "name": "Jax",
+      "name": "賈克斯",
       "tier": 2,
       "range": 1,
       "role": "Magic Fighter",
@@ -537,14 +583,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/jax"
+      "sourceUrl": "https://tft.ninja/sets/19/units/jax",
+      "englishName": "Jax",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_karthus": {
       "id": "TFT19_karthus",
       "sourceId": "karthus",
       "sourceApiId": "UKarthus19",
       "sourceSlug": "karthus",
-      "name": "Karthus",
+      "name": "卡爾瑟斯",
       "tier": 2,
       "range": 4,
       "role": "Magic Caster",
@@ -561,14 +609,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/karthus"
+      "sourceUrl": "https://tft.ninja/sets/19/units/karthus",
+      "englishName": "Karthus",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_lucian": {
       "id": "TFT19_lucian",
       "sourceId": "lucian",
       "sourceApiId": "ULucian19",
       "sourceSlug": "lucian",
-      "name": "Lucian",
+      "name": "路西恩",
       "tier": 2,
       "range": 4,
       "role": "Attack Caster",
@@ -586,14 +636,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/lucian"
+      "sourceUrl": "https://tft.ninja/sets/19/units/lucian",
+      "englishName": "Lucian",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_lulu": {
       "id": "TFT19_lulu",
       "sourceId": "lulu",
       "sourceApiId": "ULulu19",
       "sourceSlug": "lulu",
-      "name": "Lulu",
+      "name": "露璐",
       "tier": 2,
       "range": 4,
       "role": "Magic Caster",
@@ -608,19 +660,23 @@
         "choreographer"
       ],
       "unlock": {
-        "description": "Have your Hyperpop champions cast 10 times with the trait active.",
-        "minLevel": 1
+        "description": "啟用超流行時，讓超流行英雄施放技能共 10 次。",
+        "minLevel": 1,
+        "englishDescription": "Have your Hyperpop champions cast 10 times with the trait active.",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/lulu"
+      "sourceUrl": "https://tft.ninja/sets/19/units/lulu",
+      "englishName": "Lulu",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_lux": {
       "id": "TFT19_lux",
       "sourceId": "lux",
       "sourceApiId": "ULux19",
       "sourceSlug": "lux",
-      "name": "Lux",
+      "name": "拉克絲",
       "tier": 2,
       "range": 4,
       "role": "Magic Caster",
@@ -637,14 +693,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/lux"
+      "sourceUrl": "https://tft.ninja/sets/19/units/lux",
+      "englishName": "Lux",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_nasus": {
       "id": "TFT19_nasus",
       "sourceId": "nasus",
       "sourceApiId": "UNasus19",
       "sourceSlug": "nasus",
-      "name": "Nasus",
+      "name": "納瑟斯",
       "tier": 2,
       "range": 1,
       "role": "Magic Tank",
@@ -659,19 +717,23 @@
         "bodyguard"
       ],
       "unlock": {
-        "description": "Equip the required number of items to a Classical champion.",
-        "minLevel": 1
+        "description": "讓古典樂英雄裝備所需數量的道具（來源未提供確切數量）。",
+        "minLevel": 1,
+        "englishDescription": "Equip the required number of items to a Classical champion.",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/nasus"
+      "sourceUrl": "https://tft.ninja/sets/19/units/nasus",
+      "englishName": "Nasus",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_qiyana": {
       "id": "TFT19_qiyana",
       "sourceId": "qiyana",
       "sourceApiId": "UQiyana19",
       "sourceSlug": "qiyana",
-      "name": "Qiyana",
+      "name": "姬亞娜",
       "tier": 2,
       "range": 1,
       "role": "Attack Fighter",
@@ -688,14 +750,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/qiyana"
+      "sourceUrl": "https://tft.ninja/sets/19/units/qiyana",
+      "englishName": "Qiyana",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_renata-glasc": {
       "id": "TFT19_renata-glasc",
       "sourceId": "renata-glasc",
       "sourceApiId": "URenataGlasc19",
       "sourceSlug": "renata-glasc",
-      "name": "Renata Glasc",
+      "name": "睿娜妲．格萊斯克",
       "tier": 2,
       "range": 4,
       "role": "Magic Caster",
@@ -710,19 +774,23 @@
         "choreographer"
       ],
       "unlock": {
-        "description": "Equip the required number of items to a Classical or Choreographer champion.",
-        "minLevel": 1
+        "description": "讓古典樂或編舞家英雄裝備所需數量的道具（來源未提供確切數量）。",
+        "minLevel": 1,
+        "englishDescription": "Equip the required number of items to a Classical or Choreographer champion.",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/renata-glasc"
+      "sourceUrl": "https://tft.ninja/sets/19/units/renata-glasc",
+      "englishName": "Renata Glasc",
+      "nameOrigin": "riot-s19-overview"
     },
     "TFT19_renekton": {
       "id": "TFT19_renekton",
       "sourceId": "renekton",
       "sourceApiId": "URenekton19",
       "sourceSlug": "renekton",
-      "name": "Renekton",
+      "name": "雷尼克頓",
       "tier": 2,
       "range": 1,
       "role": "Attack Tank",
@@ -739,14 +807,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/renekton"
+      "sourceUrl": "https://tft.ninja/sets/19/units/renekton",
+      "englishName": "Renekton",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_samira": {
       "id": "TFT19_samira",
       "sourceId": "samira",
       "sourceApiId": "USamira19",
       "sourceSlug": "samira",
-      "name": "Samira",
+      "name": "煞蜜拉",
       "tier": 2,
       "range": 4,
       "role": "Attack Caster",
@@ -762,19 +832,23 @@
         "trickshot"
       ],
       "unlock": {
-        "description": "2 items on a Classical, Renegade, or Trickshot champion.",
-        "minLevel": 1
+        "description": "讓古典樂、叛逆者或花式射手英雄裝備 2 件道具。",
+        "minLevel": 1,
+        "englishDescription": "2 items on a Classical, Renegade, or Trickshot champion.",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/samira"
+      "sourceUrl": "https://tft.ninja/sets/19/units/samira",
+      "englishName": "Samira",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_seraphine": {
       "id": "TFT19_seraphine",
       "sourceId": "seraphine",
       "sourceApiId": null,
       "sourceSlug": "seraphine",
-      "name": "Seraphine",
+      "name": "瑟菈紛",
       "tier": 2,
       "range": 4,
       "role": "Magic Caster",
@@ -788,19 +862,23 @@
         "indie"
       ],
       "unlock": {
-        "description": "Reroll 4 times before Stage 2 Carousel.",
-        "minLevel": 1
+        "description": "在第 2 階段選秀前刷新商店 4 次。",
+        "minLevel": 1,
+        "englishDescription": "Reroll 4 times before Stage 2 Carousel.",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/seraphine"
+      "sourceUrl": "https://tft.ninja/sets/19/units/seraphine",
+      "englishName": "Seraphine",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_tristana": {
       "id": "TFT19_tristana",
       "sourceId": "tristana",
       "sourceApiId": "UTristana19",
       "sourceSlug": "tristana",
-      "name": "Tristana",
+      "name": "崔絲塔娜",
       "tier": 2,
       "range": 4,
       "role": "Attack Caster",
@@ -815,19 +893,23 @@
         "hitmaker"
       ],
       "unlock": {
-        "description": "Get 5 kills with Hyperpop active.",
-        "minLevel": 1
+        "description": "啟用超流行時取得 5 次擊殺。",
+        "minLevel": 1,
+        "englishDescription": "Get 5 kills with Hyperpop active.",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/tristana"
+      "sourceUrl": "https://tft.ninja/sets/19/units/tristana",
+      "englishName": "Tristana",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_amumu": {
       "id": "TFT19_amumu",
       "sourceId": "amumu",
       "sourceApiId": "UAmumu19",
       "sourceSlug": "amumu",
-      "name": "Amumu",
+      "name": "阿姆姆",
       "tier": 3,
       "range": 1,
       "role": "Magic Tank",
@@ -843,14 +925,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/amumu"
+      "sourceUrl": "https://tft.ninja/sets/19/units/amumu",
+      "englishName": "Amumu",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_bard": {
       "id": "TFT19_bard",
       "sourceId": "bard",
       "sourceApiId": "UBard19",
       "sourceSlug": "bard",
-      "name": "Bard",
+      "name": "巴德",
       "tier": 3,
       "range": 4,
       "role": "Magic Marksman",
@@ -867,14 +951,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/bard"
+      "sourceUrl": "https://tft.ninja/sets/19/units/bard",
+      "englishName": "Bard",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_braum": {
       "id": "TFT19_braum",
       "sourceId": "braum",
       "sourceApiId": "UBraum19",
       "sourceSlug": "braum",
-      "name": "Braum",
+      "name": "布郎姆",
       "tier": 3,
       "range": 1,
       "role": "Magic Tank",
@@ -891,14 +977,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/braum"
+      "sourceUrl": "https://tft.ninja/sets/19/units/braum",
+      "englishName": "Braum",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_briar": {
       "id": "TFT19_briar",
       "sourceId": "briar",
       "sourceApiId": "UBriar19",
       "sourceSlug": "briar",
-      "name": "Briar",
+      "name": "布蕾爾",
       "tier": 3,
       "range": 1,
       "role": "Attack Assassin",
@@ -915,14 +1003,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/briar"
+      "sourceUrl": "https://tft.ninja/sets/19/units/briar",
+      "englishName": "Briar",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_draven": {
       "id": "TFT19_draven",
       "sourceId": "draven",
       "sourceApiId": "UDraven19",
       "sourceSlug": "draven",
-      "name": "Draven",
+      "name": "達瑞文",
       "tier": 3,
       "range": 4,
       "role": "Attack Caster",
@@ -939,14 +1029,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/draven"
+      "sourceUrl": "https://tft.ninja/sets/19/units/draven",
+      "englishName": "Draven",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_ekko": {
       "id": "TFT19_ekko",
       "sourceId": "ekko",
       "sourceApiId": "UEkko19",
       "sourceSlug": "ekko",
-      "name": "Ekko",
+      "name": "艾克",
       "tier": 3,
       "range": 1,
       "role": "Magic Tank",
@@ -964,14 +1056,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/ekko"
+      "sourceUrl": "https://tft.ninja/sets/19/units/ekko",
+      "englishName": "Ekko",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_evelynn": {
       "id": "TFT19_evelynn",
       "sourceId": "evelynn",
       "sourceApiId": "UEvelynn19",
       "sourceSlug": "evelynn",
-      "name": "Evelynn",
+      "name": "伊芙琳",
       "tier": 3,
       "range": 1,
       "role": "Magic Fighter",
@@ -986,19 +1080,23 @@
         "renegade"
       ],
       "unlock": {
-        "description": "3 unique K/DA or Renegade champions.",
-        "minLevel": 1
+        "description": "部署 3 位不重複的 K/DA 或叛逆者英雄。",
+        "minLevel": 1,
+        "englishDescription": "3 unique K/DA or Renegade champions.",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/evelynn"
+      "sourceUrl": "https://tft.ninja/sets/19/units/evelynn",
+      "englishName": "Evelynn",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_galio": {
       "id": "TFT19_galio",
       "sourceId": "galio",
       "sourceApiId": "UGalio19",
       "sourceSlug": "galio",
-      "name": "Galio",
+      "name": "加里歐",
       "tier": 3,
       "range": 1,
       "role": "Magic Tank",
@@ -1013,19 +1111,23 @@
         "frontman"
       ],
       "unlock": {
-        "description": "Have the required number of Bodyguard, Juggernaut, or Frontman traits active. Level 7",
-        "minLevel": 7
+        "description": "啟用所需數量的保鏢、重裝戰士或主唱特性（來源未提供確切數量）。等級 7 以上。",
+        "minLevel": 7,
+        "englishDescription": "Have the required number of Bodyguard, Juggernaut, or Frontman traits active. Level 7",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/galio"
+      "sourceUrl": "https://tft.ninja/sets/19/units/galio",
+      "englishName": "Galio",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_k-sante": {
       "id": "TFT19_k-sante",
       "sourceId": "k-sante",
       "sourceApiId": "UKSante19",
       "sourceSlug": "k-sante",
-      "name": "K'Sante",
+      "name": "卡桑帝",
       "tier": 3,
       "range": 1,
       "role": "Attack Tank",
@@ -1042,14 +1144,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/k-sante"
+      "sourceUrl": "https://tft.ninja/sets/19/units/k-sante",
+      "englishName": "K'Sante",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_kai-sa": {
       "id": "TFT19_kai-sa",
       "sourceId": "kai-sa",
       "sourceApiId": "UKaisa19",
       "sourceSlug": "kai-sa",
-      "name": "Kai'Sa",
+      "name": "凱莎",
       "tier": 3,
       "range": 5,
       "role": "Attack Marksman",
@@ -1066,14 +1170,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/kai-sa"
+      "sourceUrl": "https://tft.ninja/sets/19/units/kai-sa",
+      "englishName": "Kai'Sa",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_malzahar": {
       "id": "TFT19_malzahar",
       "sourceId": "malzahar",
       "sourceApiId": "UMalzahar19",
       "sourceSlug": "malzahar",
-      "name": "Malzahar",
+      "name": "馬爾札哈",
       "tier": 3,
       "range": 4,
       "role": "Magic Caster",
@@ -1090,14 +1196,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/malzahar"
+      "sourceUrl": "https://tft.ninja/sets/19/units/malzahar",
+      "englishName": "Malzahar",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_senna": {
       "id": "TFT19_senna",
       "sourceId": "senna",
       "sourceApiId": "USenna19",
       "sourceSlug": "senna",
-      "name": "Senna",
+      "name": "姍娜",
       "tier": 3,
       "range": 4,
       "role": "Attack Caster",
@@ -1114,14 +1222,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/senna"
+      "sourceUrl": "https://tft.ninja/sets/19/units/senna",
+      "englishName": "Senna",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_swain": {
       "id": "TFT19_swain",
       "sourceId": "swain",
       "sourceApiId": "USwain19",
       "sourceSlug": "swain",
-      "name": "Swain",
+      "name": "斯溫",
       "tier": 3,
       "range": 1,
       "role": "Magic Tank",
@@ -1139,14 +1249,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/swain"
+      "sourceUrl": "https://tft.ninja/sets/19/units/swain",
+      "englishName": "Swain",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_syndra": {
       "id": "TFT19_syndra",
       "sourceId": "syndra",
       "sourceApiId": "USyndra19",
       "sourceSlug": "syndra",
-      "name": "Syndra",
+      "name": "星朵拉",
       "tier": 3,
       "range": 4,
       "role": "Magic Caster",
@@ -1161,19 +1273,23 @@
         "choreographer"
       ],
       "unlock": {
-        "description": "Field the required number of unique star levels of Beach Pop or Choreographer.",
-        "minLevel": 1
+        "description": "部署海灘流行樂或編舞家英雄，讓不重複英雄的星等總和達到所需數量（來源未提供確切數量）。",
+        "minLevel": 1,
+        "englishDescription": "Field the required number of unique star levels of Beach Pop or Choreographer.",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/syndra"
+      "sourceUrl": "https://tft.ninja/sets/19/units/syndra",
+      "englishName": "Syndra",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_tibbers": {
       "id": "TFT19_tibbers",
       "sourceId": "tibbers",
       "sourceApiId": "UTibbers19",
       "sourceSlug": "tibbers",
-      "name": "Tibbers",
+      "name": "泰貝爾",
       "tier": 3,
       "range": 1,
       "role": "Attack Tank",
@@ -1188,19 +1304,23 @@
         "bodyguard"
       ],
       "unlock": {
-        "description": "2-star Annie holding 1 item.",
-        "minLevel": 1
+        "description": "讓二星安妮裝備 1 件道具。",
+        "minLevel": 1,
+        "englishDescription": "2-star Annie holding 1 item.",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/tibbers"
+      "sourceUrl": "https://tft.ninja/sets/19/units/tibbers",
+      "englishName": "Tibbers",
+      "nameOrigin": "riot-s19-overview"
     },
     "TFT19_viego": {
       "id": "TFT19_viego",
       "sourceId": "viego",
       "sourceApiId": "UViego19",
       "sourceSlug": "viego",
-      "name": "Viego",
+      "name": "維爾戈",
       "tier": 3,
       "range": 1,
       "role": "Attack Fighter",
@@ -1218,14 +1338,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/viego"
+      "sourceUrl": "https://tft.ninja/sets/19/units/viego",
+      "englishName": "Viego",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_ahri": {
       "id": "TFT19_ahri",
       "sourceId": "ahri",
       "sourceApiId": "UAhri",
       "sourceSlug": "ahri",
-      "name": "Ahri",
+      "name": "阿璃",
       "tier": 4,
       "range": 4,
       "role": "Magic Caster",
@@ -1242,14 +1364,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/ahri"
+      "sourceUrl": "https://tft.ninja/sets/19/units/ahri",
+      "englishName": "Ahri",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_alistar": {
       "id": "TFT19_alistar",
       "sourceId": "alistar",
       "sourceApiId": "UAlistar19",
       "sourceSlug": "alistar",
-      "name": "Alistar",
+      "name": "亞歷斯塔",
       "tier": 4,
       "range": 1,
       "role": "Magic Tank",
@@ -1263,19 +1387,23 @@
         "country"
       ],
       "unlock": {
-        "description": "A Chain Vest equipped to a Caster or Marksman. Level 7",
-        "minLevel": 7
+        "description": "讓施法者或射手裝備鎖子甲。等級 7 以上。",
+        "minLevel": 7,
+        "englishDescription": "A Chain Vest equipped to a Caster or Marksman. Level 7",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/alistar"
+      "sourceUrl": "https://tft.ninja/sets/19/units/alistar",
+      "englishName": "Alistar",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_alune": {
       "id": "TFT19_alune",
       "sourceId": "alune",
       "sourceApiId": "UAlune19",
       "sourceSlug": "alune",
-      "name": "Alune",
+      "name": "亞盧妮",
       "tier": 4,
       "range": 4,
       "role": "Magic Caster",
@@ -1291,19 +1419,23 @@
         "prodigy"
       ],
       "unlock": {
-        "description": "4 unique Heartsteel or Prodigy champions. Level 7",
-        "minLevel": 7
+        "description": "部署 4 位不重複的心鋼之聲或音樂神童英雄。等級 7 以上。",
+        "minLevel": 7,
+        "englishDescription": "4 unique Heartsteel or Prodigy champions. Level 7",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/alune"
+      "sourceUrl": "https://tft.ninja/sets/19/units/alune",
+      "englishName": "Alune",
+      "nameOrigin": "riot-s19-overview"
     },
     "TFT19_aurora": {
       "id": "TFT19_aurora",
       "sourceId": "aurora",
       "sourceApiId": "UAurora19",
       "sourceSlug": "aurora",
-      "name": "Aurora",
+      "name": "歐羅拉",
       "tier": 4,
       "range": 4,
       "role": "Magic Caster",
@@ -1320,14 +1452,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/aurora"
+      "sourceUrl": "https://tft.ninja/sets/19/units/aurora",
+      "englishName": "Aurora",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_garen": {
       "id": "TFT19_garen",
       "sourceId": "garen",
       "sourceApiId": "UGaren19",
       "sourceSlug": "garen",
-      "name": "Garen",
+      "name": "蓋倫",
       "tier": 4,
       "range": 1,
       "role": "Attack Tank",
@@ -1344,14 +1478,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/garen"
+      "sourceUrl": "https://tft.ninja/sets/19/units/garen",
+      "englishName": "Garen",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_graves": {
       "id": "TFT19_graves",
       "sourceId": "graves",
       "sourceApiId": "UGraves19",
       "sourceSlug": "graves",
-      "name": "Graves",
+      "name": "葛雷夫",
       "tier": 4,
       "range": 2,
       "role": "Attack Fighter",
@@ -1368,14 +1504,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/graves"
+      "sourceUrl": "https://tft.ninja/sets/19/units/graves",
+      "englishName": "Graves",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_jhin": {
       "id": "TFT19_jhin",
       "sourceId": "jhin",
       "sourceApiId": "UJhin19",
       "sourceSlug": "jhin",
-      "name": "Jhin",
+      "name": "燼",
       "tier": 4,
       "range": 5,
       "role": "Attack Specialist",
@@ -1392,14 +1530,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/jhin"
+      "sourceUrl": "https://tft.ninja/sets/19/units/jhin",
+      "englishName": "Jhin",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_jinx": {
       "id": "TFT19_jinx",
       "sourceId": "jinx",
       "sourceApiId": "UJinx19",
       "sourceSlug": "jinx",
-      "name": "Jinx",
+      "name": "吉茵珂絲",
       "tier": 4,
       "range": 4,
       "role": "Attack Marksman",
@@ -1414,19 +1554,23 @@
         "hitmaker"
       ],
       "unlock": {
-        "description": "3 items on an Ionic Spark or Hitmaker champion. Level 7",
-        "minLevel": 7
+        "description": "讓 Ionic Spark 或金曲製造者英雄裝備 3 件道具。等級 7 以上。",
+        "minLevel": 7,
+        "englishDescription": "3 items on an Ionic Spark or Hitmaker champion. Level 7",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/jinx"
+      "sourceUrl": "https://tft.ninja/sets/19/units/jinx",
+      "englishName": "Jinx",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_kayle": {
       "id": "TFT19_kayle",
       "sourceId": "kayle",
       "sourceApiId": "UKayle19",
       "sourceSlug": "kayle",
-      "name": "Kayle",
+      "name": "凱爾",
       "tier": 4,
       "range": 4,
       "role": "Magic Marksman",
@@ -1441,19 +1585,23 @@
         "swiftstriker"
       ],
       "unlock": {
-        "description": "4 unique Pentakill or Swiftstriker champions. Level 7",
-        "minLevel": 7
+        "description": "部署 4 位不重複的殺五社或疾速打手英雄。等級 7 以上。",
+        "minLevel": 7,
+        "englishDescription": "4 unique Pentakill or Swiftstriker champions. Level 7",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/kayle"
+      "sourceUrl": "https://tft.ninja/sets/19/units/kayle",
+      "englishName": "Kayle",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_leona": {
       "id": "TFT19_leona",
       "sourceId": "leona",
       "sourceApiId": "ULeona19",
       "sourceSlug": "leona",
-      "name": "Leona",
+      "name": "雷歐娜",
       "tier": 4,
       "range": 1,
       "role": "Magic Tank",
@@ -1471,14 +1619,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/leona"
+      "sourceUrl": "https://tft.ninja/sets/19/units/leona",
+      "englishName": "Leona",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_locke": {
       "id": "TFT19_locke",
       "sourceId": "locke",
       "sourceApiId": "ULocke19",
       "sourceSlug": "locke",
-      "name": "Locke",
+      "name": "洛克",
       "tier": 4,
       "range": 1,
       "role": "Magic Assassin",
@@ -1495,14 +1645,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/locke"
+      "sourceUrl": "https://tft.ninja/sets/19/units/locke",
+      "englishName": "Locke",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_mel": {
       "id": "TFT19_mel",
       "sourceId": "mel",
       "sourceApiId": "UMel19",
       "sourceSlug": "mel",
-      "name": "Mel",
+      "name": "梅爾",
       "tier": 4,
       "range": 4,
       "role": "Magic Caster",
@@ -1519,14 +1671,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/mel"
+      "sourceUrl": "https://tft.ninja/sets/19/units/mel",
+      "englishName": "Mel",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_shyvana": {
       "id": "TFT19_shyvana",
       "sourceId": "shyvana",
       "sourceApiId": "UShyvana19",
       "sourceSlug": "shyvana",
-      "name": "Shyvana",
+      "name": "希瓦娜",
       "tier": 4,
       "range": 1,
       "role": "Magic Tank",
@@ -1543,14 +1697,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/shyvana"
+      "sourceUrl": "https://tft.ninja/sets/19/units/shyvana",
+      "englishName": "Shyvana",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_thresh": {
       "id": "TFT19_thresh",
       "sourceId": "thresh",
       "sourceApiId": "UThresh19",
       "sourceSlug": "thresh",
-      "name": "Thresh",
+      "name": "瑟雷西",
       "tier": 4,
       "range": 1,
       "role": "Magic Tank",
@@ -1565,19 +1721,23 @@
         "frontman"
       ],
       "unlock": {
-        "description": "Enemies spend 275 seconds Captivated by Classical.",
-        "minLevel": 1
+        "description": "讓敵軍被古典樂迷惑的時間累計達到 275 秒。",
+        "minLevel": 1,
+        "englishDescription": "Enemies spend 275 seconds Captivated by Classical.",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/thresh"
+      "sourceUrl": "https://tft.ninja/sets/19/units/thresh",
+      "englishName": "Thresh",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_vayne": {
       "id": "TFT19_vayne",
       "sourceId": "vayne",
       "sourceApiId": "UVayne19",
       "sourceSlug": "vayne",
-      "name": "Vayne",
+      "name": "汎",
       "tier": 4,
       "range": 5,
       "role": "Attack Marksman",
@@ -1592,19 +1752,23 @@
         "trickshot"
       ],
       "unlock": {
-        "description": "5 unique star levels of Rock or Trickshot. Level 7",
-        "minLevel": 7
+        "description": "部署搖滾樂或花式射手英雄，不重複英雄的星等總和達到 5。等級 7 以上。",
+        "minLevel": 7,
+        "englishDescription": "5 unique star levels of Rock or Trickshot. Level 7",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/vayne"
+      "sourceUrl": "https://tft.ninja/sets/19/units/vayne",
+      "englishName": "Vayne",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_wukong": {
       "id": "TFT19_wukong",
       "sourceId": "wukong",
       "sourceApiId": "UWukong19",
       "sourceSlug": "wukong",
-      "name": "Wukong",
+      "name": "悟空",
       "tier": 4,
       "range": 1,
       "role": "Attack Tank",
@@ -1618,19 +1782,23 @@
         "gu-feng"
       ],
       "unlock": {
-        "description": "Allies deal 25000 damage while fielding Xayah.",
-        "minLevel": 1
+        "description": "部署剎雅期間，讓友軍累計造成 25000 傷害。",
+        "minLevel": 1,
+        "englishDescription": "Allies deal 25000 damage while fielding Xayah.",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/wukong"
+      "sourceUrl": "https://tft.ninja/sets/19/units/wukong",
+      "englishName": "Wukong",
+      "nameOrigin": "riot-s19-overview"
     },
     "TFT19_xayah": {
       "id": "TFT19_xayah",
       "sourceId": "xayah",
       "sourceApiId": "UXayah19",
       "sourceSlug": "xayah",
-      "name": "Xayah",
+      "name": "剎雅",
       "tier": 4,
       "range": 4,
       "role": "Attack Caster",
@@ -1647,14 +1815,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/xayah"
+      "sourceUrl": "https://tft.ninja/sets/19/units/xayah",
+      "englishName": "Xayah",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_yasuo": {
       "id": "TFT19_yasuo",
       "sourceId": "yasuo",
       "sourceApiId": "UYasuo19",
       "sourceSlug": "yasuo",
-      "name": "Yasuo",
+      "name": "犽宿",
       "tier": 4,
       "range": 1,
       "role": "Attack Fighter",
@@ -1669,19 +1839,23 @@
         "slayer"
       ],
       "unlock": {
-        "description": "6 unique star levels of True Damage or Slayer champions. Level 7",
-        "minLevel": 7
+        "description": "部署 True Damage 或殺手英雄，不重複英雄的星等總和達到 6。等級 7 以上。",
+        "minLevel": 7,
+        "englishDescription": "6 unique star levels of True Damage or Slayer champions. Level 7",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/yasuo"
+      "sourceUrl": "https://tft.ninja/sets/19/units/yasuo",
+      "englishName": "Yasuo",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_yone": {
       "id": "TFT19_yone",
       "sourceId": "yone",
       "sourceApiId": "UYone19",
       "sourceSlug": "yone",
-      "name": "Yone",
+      "name": "犽凝",
       "tier": 4,
       "range": 1,
       "role": "Attack Fighter",
@@ -1698,14 +1872,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/yone"
+      "sourceUrl": "https://tft.ninja/sets/19/units/yone",
+      "englishName": "Yone",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_yorick": {
       "id": "TFT19_yorick",
       "sourceId": "yorick",
       "sourceApiId": "UYorick19",
       "sourceSlug": "yorick",
-      "name": "Yorick",
+      "name": "約瑞科",
       "tier": 4,
       "range": 1,
       "role": "Magic Tank",
@@ -1722,14 +1898,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/yorick"
+      "sourceUrl": "https://tft.ninja/sets/19/units/yorick",
+      "englishName": "Yorick",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_yuumi": {
       "id": "TFT19_yuumi",
       "sourceId": "yuumi",
       "sourceApiId": "UYuumi19",
       "sourceSlug": "yuumi",
-      "name": "Yuumi",
+      "name": "悠咪",
       "tier": 4,
       "range": 4,
       "role": "Magic Caster",
@@ -1746,14 +1924,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/yuumi"
+      "sourceUrl": "https://tft.ninja/sets/19/units/yuumi",
+      "englishName": "Yuumi",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_zac": {
       "id": "TFT19_zac",
       "sourceId": "zac",
       "sourceApiId": "UZac19",
       "sourceSlug": "zac",
-      "name": "Zac",
+      "name": "札克",
       "tier": 4,
       "range": 1,
       "role": "Magic Tank",
@@ -1768,19 +1948,23 @@
         "juggernaut"
       ],
       "unlock": {
-        "description": "5 unique Beach Pop or Juggernaut champions. Level 7",
-        "minLevel": 7
+        "description": "部署 5 位不重複的海灘流行樂或重裝戰士英雄。等級 7 以上。",
+        "minLevel": 7,
+        "englishDescription": "5 unique Beach Pop or Juggernaut champions. Level 7",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/zac"
+      "sourceUrl": "https://tft.ninja/sets/19/units/zac",
+      "englishName": "Zac",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_akali-k-da": {
       "id": "TFT19_akali-k-da",
       "sourceId": "akali-k-da",
       "sourceApiId": "UAkaliKDA19",
       "sourceSlug": "akali-k-da",
-      "name": "Akali (K/DA)",
+      "name": "阿卡莉（K/DA）",
       "tier": 5,
       "range": 1,
       "role": "Attack Assassin",
@@ -1794,19 +1978,23 @@
         "k-da"
       ],
       "unlock": {
-        "description": "12 unique star levels of K/DA without True Damage Akali unlocked.",
-        "minLevel": 1
+        "description": "尚未解鎖 True Damage 阿卡莉時，讓不重複 K/DA 英雄的星等總和達到 12。",
+        "minLevel": 1,
+        "englishDescription": "12 unique star levels of K/DA without True Damage Akali unlocked.",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/akali-k-da"
+      "sourceUrl": "https://tft.ninja/sets/19/units/akali-k-da",
+      "englishName": "Akali (K/DA)",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_akali-true-damage": {
       "id": "TFT19_akali-true-damage",
       "sourceId": "akali-true-damage",
       "sourceApiId": "UTrueDamage19",
       "sourceSlug": "akali-true-damage",
-      "name": "Akali (True Damage)",
+      "name": "阿卡莉（True Damage）",
       "tier": 5,
       "range": 1,
       "role": "Magic Fighter",
@@ -1821,19 +2009,23 @@
         "freestyle"
       ],
       "unlock": {
-        "description": "Earn 320 True Damage Bling without K/DA Akali unlocked.",
-        "minLevel": 1
+        "description": "尚未解鎖 K/DA 阿卡莉時，累積取得 320 True Damage 閃光。",
+        "minLevel": 1,
+        "englishDescription": "Earn 320 True Damage Bling without K/DA Akali unlocked.",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/akali-true-damage"
+      "sourceUrl": "https://tft.ninja/sets/19/units/akali-true-damage",
+      "englishName": "Akali (True Damage)",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_aphelios": {
       "id": "TFT19_aphelios",
       "sourceId": "aphelios",
       "sourceApiId": "UAphelios19",
       "sourceSlug": "aphelios",
-      "name": "Aphelios",
+      "name": "亞菲利歐",
       "tier": 5,
       "range": 5,
       "role": "Attack Marksman",
@@ -1847,19 +2039,23 @@
         "heartsteel"
       ],
       "unlock": {
-        "description": "2-star Alune or Yone.",
-        "minLevel": 1
+        "description": "擁有二星亞盧妮或犽凝。",
+        "minLevel": 1,
+        "englishDescription": "2-star Alune or Yone.",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/aphelios"
+      "sourceUrl": "https://tft.ninja/sets/19/units/aphelios",
+      "englishName": "Aphelios",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_dr-mundo": {
       "id": "TFT19_dr-mundo",
       "sourceId": "dr-mundo",
       "sourceApiId": "UDrMundo19",
       "sourceSlug": "dr-mundo",
-      "name": "Dr. Mundo",
+      "name": "蒙多醫生",
       "tier": 5,
       "range": 1,
       "role": "Magic Tank",
@@ -1876,14 +2072,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/dr-mundo"
+      "sourceUrl": "https://tft.ninja/sets/19/units/dr-mundo",
+      "englishName": "Dr. Mundo",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_gwen": {
       "id": "TFT19_gwen",
       "sourceId": "gwen",
       "sourceApiId": "UGwen19",
       "sourceSlug": "gwen",
-      "name": "Gwen",
+      "name": "關",
       "tier": 5,
       "range": 2,
       "role": "Magic Fighter",
@@ -1898,19 +2096,23 @@
         "melodic-heart"
       ],
       "unlock": {
-        "description": "Ionic Spark fans cheer 250 times.",
-        "minLevel": 1
+        "description": "讓 Ionic Spark 粉絲歡呼 250 次。",
+        "minLevel": 1,
+        "englishDescription": "Ionic Spark fans cheer 250 times.",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/gwen"
+      "sourceUrl": "https://tft.ninja/sets/19/units/gwen",
+      "englishName": "Gwen",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_janna": {
       "id": "TFT19_janna",
       "sourceId": "janna",
       "sourceApiId": "UJanna19",
       "sourceSlug": "janna",
-      "name": "Janna",
+      "name": "珍娜",
       "tier": 5,
       "range": 4,
       "role": "Magic Caster",
@@ -1926,19 +2128,23 @@
         "prodigy"
       ],
       "unlock": {
-        "description": "Earn 25 interest while fielding Xayah.",
-        "minLevel": 1
+        "description": "部署剎雅期間，累計取得 25 金利息。",
+        "minLevel": 1,
+        "englishDescription": "Earn 25 interest while fielding Xayah.",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/janna"
+      "sourceUrl": "https://tft.ninja/sets/19/units/janna",
+      "englishName": "Janna",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_lee-sin": {
       "id": "TFT19_lee-sin",
       "sourceId": "lee-sin",
       "sourceApiId": "ULeeSin19",
       "sourceSlug": "lee-sin",
-      "name": "Lee Sin",
+      "name": "李星",
       "tier": 5,
       "range": 1,
       "role": "Attack Fighter",
@@ -1952,19 +2158,23 @@
         "gu-feng"
       ],
       "unlock": {
-        "description": "Deal 40 player damage while fielding Xayah.",
-        "minLevel": 1
+        "description": "部署剎雅期間，對玩家累計造成 40 傷害。",
+        "minLevel": 1,
+        "englishDescription": "Deal 40 player damage while fielding Xayah.",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/lee-sin"
+      "sourceUrl": "https://tft.ninja/sets/19/units/lee-sin",
+      "englishName": "Lee Sin",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_miss-fortune": {
       "id": "TFT19_miss-fortune",
       "sourceId": "miss-fortune",
       "sourceApiId": "UMissFortune19",
       "sourceSlug": "miss-fortune",
-      "name": "Miss Fortune",
+      "name": "好運姐",
       "tier": 5,
       "range": 4,
       "role": "Attack Caster",
@@ -1981,14 +2191,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/miss-fortune"
+      "sourceUrl": "https://tft.ninja/sets/19/units/miss-fortune",
+      "englishName": "Miss Fortune",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_mordekaiser": {
       "id": "TFT19_mordekaiser",
       "sourceId": "mordekaiser",
       "sourceApiId": "UMordekaiser19",
       "sourceSlug": "mordekaiser",
-      "name": "Mordekaiser",
+      "name": "魔鬥凱薩",
       "tier": 5,
       "range": 1,
       "role": "Magic Fighter",
@@ -2002,19 +2214,23 @@
         "pentakill"
       ],
       "unlock": {
-        "description": "9 unique star levels of Pentakill.",
-        "minLevel": 1
+        "description": "讓不重複殺五社英雄的星等總和達到 9。",
+        "minLevel": 1,
+        "englishDescription": "9 unique star levels of Pentakill.",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/mordekaiser"
+      "sourceUrl": "https://tft.ninja/sets/19/units/mordekaiser",
+      "englishName": "Mordekaiser",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_nidalee": {
       "id": "TFT19_nidalee",
       "sourceId": "nidalee",
       "sourceApiId": "UNidalee19",
       "sourceSlug": "nidalee",
-      "name": "Nidalee",
+      "name": "奈德麗",
       "tier": 5,
       "range": 6,
       "role": "Magic Fighter",
@@ -2031,14 +2247,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/nidalee"
+      "sourceUrl": "https://tft.ninja/sets/19/units/nidalee",
+      "englishName": "Nidalee",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_nunu-and-willump": {
       "id": "TFT19_nunu-and-willump",
       "sourceId": "nunu-and-willump",
       "sourceApiId": "UNunu19",
       "sourceSlug": "nunu-and-willump",
-      "name": "Nunu & Willump",
+      "name": "努努和威朗普",
       "tier": 5,
       "range": 1,
       "role": "Magic Specialist",
@@ -2055,14 +2273,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/nunu-and-willump"
+      "sourceUrl": "https://tft.ninja/sets/19/units/nunu-and-willump",
+      "englishName": "Nunu & Willump",
+      "nameOrigin": "riot-s19-overview"
     },
     "TFT19_pyke": {
       "id": "TFT19_pyke",
       "sourceId": "pyke",
       "sourceApiId": "UPyke19",
       "sourceSlug": "pyke",
-      "name": "Pyke",
+      "name": "派克",
       "tier": 5,
       "range": 1,
       "role": "Attack Fighter",
@@ -2077,19 +2297,23 @@
         "renegade"
       ],
       "unlock": {
-        "description": "Have 85 or more gold at the end of combat. Level 7",
-        "minLevel": 7
+        "description": "戰鬥結束時持有至少 85 金。等級 7 以上。",
+        "minLevel": 7,
+        "englishDescription": "Have 85 or more gold at the end of combat. Level 7",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/pyke"
+      "sourceUrl": "https://tft.ninja/sets/19/units/pyke",
+      "englishName": "Pyke",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_rell": {
       "id": "TFT19_rell",
       "sourceId": "rell",
       "sourceApiId": "URell19",
       "sourceSlug": "rell",
-      "name": "Rell",
+      "name": "銳兒",
       "tier": 5,
       "range": 1,
       "role": "Magic Tank",
@@ -2106,14 +2330,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/rell"
+      "sourceUrl": "https://tft.ninja/sets/19/units/rell",
+      "englishName": "Rell",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_taliyah": {
       "id": "TFT19_taliyah",
       "sourceId": "taliyah",
       "sourceApiId": "UTaliyah19",
       "sourceSlug": "taliyah",
-      "name": "Taliyah",
+      "name": "塔莉雅",
       "tier": 5,
       "range": 4,
       "role": "Magic Caster",
@@ -2128,19 +2354,23 @@
         "encore"
       ],
       "unlock": {
-        "description": "A champion of each cost starts in a Beach Pop hex.",
-        "minLevel": 1
+        "description": "讓每種費用各一位英雄，在海灘流行樂的格子上開始戰鬥。",
+        "minLevel": 1,
+        "englishDescription": "A champion of each cost starts in a Beach Pop hex.",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/taliyah"
+      "sourceUrl": "https://tft.ninja/sets/19/units/taliyah",
+      "englishName": "Taliyah",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_teemo": {
       "id": "TFT19_teemo",
       "sourceId": "teemo",
       "sourceApiId": "UTeemo19",
       "sourceSlug": "teemo",
-      "name": "Teemo",
+      "name": "提摩",
       "tier": 5,
       "range": 4,
       "role": "Magic Caster",
@@ -2155,19 +2385,23 @@
         "hype-man"
       ],
       "unlock": {
-        "description": "Collect 900 Hyperpop Hype.",
-        "minLevel": 1
+        "description": "收集 900 超流行熱潮。",
+        "minLevel": 1,
+        "englishDescription": "Collect 900 Hyperpop Hype.",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/teemo"
+      "sourceUrl": "https://tft.ninja/sets/19/units/teemo",
+      "englishName": "Teemo",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_twisted-fate": {
       "id": "TFT19_twisted-fate",
       "sourceId": "twisted-fate",
       "sourceApiId": "UTwistedFate19",
       "sourceSlug": "twisted-fate",
-      "name": "Twisted Fate",
+      "name": "逆命",
       "tier": 5,
       "range": 4,
       "role": "Magic Marksman",
@@ -2184,14 +2418,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/twisted-fate"
+      "sourceUrl": "https://tft.ninja/sets/19/units/twisted-fate",
+      "englishName": "Twisted Fate",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_vi": {
       "id": "TFT19_vi",
       "sourceId": "vi",
       "sourceApiId": "UVi19",
       "sourceSlug": "vi",
-      "name": "Vi",
+      "name": "菲艾",
       "tier": 5,
       "range": 1,
       "role": "Attack Fighter",
@@ -2208,14 +2444,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/vi"
+      "sourceUrl": "https://tft.ninja/sets/19/units/vi",
+      "englishName": "Vi",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_vladimir": {
       "id": "TFT19_vladimir",
       "sourceId": "vladimir",
       "sourceApiId": "UVladimir19",
       "sourceSlug": "vladimir",
-      "name": "Vladimir",
+      "name": "弗拉迪米爾",
       "tier": 5,
       "range": 2,
       "role": "Magic Fighter",
@@ -2230,19 +2468,23 @@
         "arcanist"
       ],
       "unlock": {
-        "description": "Only 1 champion in the 2 front rows of the battlefield. Level 8",
-        "minLevel": 8
+        "description": "戰場前兩排僅部署 1 位英雄。等級 8 以上。",
+        "minLevel": 8,
+        "englishDescription": "Only 1 champion in the 2 front rows of the battlefield. Level 8",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/vladimir"
+      "sourceUrl": "https://tft.ninja/sets/19/units/vladimir",
+      "englishName": "Vladimir",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_zeri": {
       "id": "TFT19_zeri",
       "sourceId": "zeri",
       "sourceApiId": "UZeri19",
       "sourceSlug": "zeri",
-      "name": "Zeri",
+      "name": "婕莉",
       "tier": 5,
       "range": 4,
       "role": "Attack Caster",
@@ -2259,14 +2501,16 @@
       "unlock": null,
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/zeri"
+      "sourceUrl": "https://tft.ninja/sets/19/units/zeri",
+      "englishName": "Zeri",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_baron-nashor": {
       "id": "TFT19_baron-nashor",
       "sourceId": "baron-nashor",
       "sourceApiId": "UBaronNashor19",
       "sourceSlug": "baron-nashor",
-      "name": "Baron Nashor",
+      "name": "巴龍納什",
       "tier": 7,
       "range": 2,
       "role": "Attack Fighter",
@@ -2280,19 +2524,23 @@
         "one-monster-band"
       ],
       "unlock": {
-        "description": "Collect all 5 members of Baron's ensemble. Deal 60000 damage with your strongest Malzahar.",
-        "minLevel": 1
+        "description": "收集巴龍樂團的全部 5 位成員，並讓最強的馬爾札哈累計造成 60000 傷害。",
+        "minLevel": 1,
+        "englishDescription": "Collect all 5 members of Baron's ensemble. Deal 60000 damage with your strongest Malzahar.",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 2,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/baron-nashor"
+      "sourceUrl": "https://tft.ninja/sets/19/units/baron-nashor",
+      "englishName": "Baron Nashor",
+      "nameOrigin": "riot-s19-overview"
     },
     "TFT19_rakan": {
       "id": "TFT19_rakan",
       "sourceId": "rakan",
       "sourceApiId": "URakan19",
       "sourceSlug": "rakan",
-      "name": "Rakan",
+      "name": "銳空",
       "tier": 7,
       "range": 2,
       "role": "Magic Assassin",
@@ -2307,19 +2555,23 @@
         "choreographer"
       ],
       "unlock": {
-        "description": "Win 4 combats in a row at Level 8+ or lose 3 combats in a row at Level 8+",
-        "minLevel": 8
+        "description": "等級 8 以上時，連續贏得 4 場戰鬥，或連續輸掉 3 場戰鬥。",
+        "minLevel": 8,
+        "englishDescription": "Win 4 combats in a row at Level 8+ or lose 3 combats in a row at Level 8+",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/rakan"
+      "sourceUrl": "https://tft.ninja/sets/19/units/rakan",
+      "englishName": "Rakan",
+      "nameOrigin": "riot-data-dragon"
     },
     "TFT19_smeech": {
       "id": "TFT19_smeech",
       "sourceId": "smeech",
       "sourceApiId": "USmeech19",
       "sourceSlug": "smeech",
-      "name": "Smeech",
+      "name": "斯米奇",
       "tier": 7,
       "range": 1,
       "role": "Attack Specialist",
@@ -2334,19 +2586,23 @@
         "slayer"
       ],
       "unlock": {
-        "description": "Activate 8 or more non-unique traits. Level 9",
-        "minLevel": 9
+        "description": "啟用至少 8 項非唯一特性。等級 9 以上。",
+        "minLevel": 9,
+        "englishDescription": "Activate 8 or more non-unique traits. Level 9",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/smeech"
+      "sourceUrl": "https://tft.ninja/sets/19/units/smeech",
+      "englishName": "Smeech",
+      "nameOrigin": "riot-s19-overview"
     },
     "TFT19_sona": {
       "id": "TFT19_sona",
       "sourceId": "sona",
       "sourceApiId": "USona19",
       "sourceSlug": "sona",
-      "name": "Sona",
+      "name": "索娜",
       "tier": 7,
       "range": 10,
       "role": "Magic Specialist",
@@ -2361,12 +2617,16 @@
         "collab"
       ],
       "unlock": {
-        "description": "Collab champions are inspired 15 times during player combat. Level 10",
-        "minLevel": 10
+        "description": "讓跨界合作英雄在玩家戰鬥中累計獲得 15 次靈感。等級 10 以上。",
+        "minLevel": 10,
+        "englishDescription": "Collab champions are inspired 15 times during player combat. Level 10",
+        "translation": "project-zh-TW"
       },
       "teamSlots": 1,
       "unitType": "champion",
-      "sourceUrl": "https://tft.ninja/sets/19/units/sona"
+      "sourceUrl": "https://tft.ninja/sets/19/units/sona",
+      "englishName": "Sona",
+      "nameOrigin": "riot-data-dragon"
     }
   }
 }

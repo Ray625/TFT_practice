@@ -1,6 +1,6 @@
 # S19 PBE 資料紀錄
 
-本次使用者已同意改用 [TFT Ninja 棋子表](https://tft.ninja/sets/19/units)與[羈絆表](https://tft.ninja/sets/19/traits)，保留英文名稱。來源自述為 2026-11-23 PBE build `19.1.0.6018196`，頁面更新日為 11/24。這是第三方資料，並非本專案直接從 Riot 遊戲檔案產生。
+本次使用者已同意改用 [TFT Ninja 棋子表](https://tft.ninja/sets/19/units)與[羈絆表](https://tft.ninja/sets/19/traits)。來源自述為 2026-11-23 PBE build `19.1.0.6018196`，頁面更新日為 11/24。這是第三方資料，並非本專案直接從 Riot 遊戲檔案產生。
 
 CommunityDragon 的 `pbe/latest` 繁中與英文資料在本次檢查均沒有 S19；詳見 `s19-source-audit/source-report.json`。
 
@@ -39,6 +39,14 @@ CommunityDragon 的 `pbe/latest` 繁中與英文資料在本次檢查均沒有 S
 本專案不模擬戰鬥、裝備、資源收益、傷害／擊殺／回合累積或任務自動追蹤；解鎖由使用者手動確認。Sona 的選團、K/DA 的星級計數與 Baron 的雙人口屬於練習棋盤所需規則，另行接入。
 
 ## 更新及驗證
+
+### 繁體中文
+
+使用者後續詢問中文名稱，本次已補上全部 94 位棋子的官方繁中名稱，保留 `englishName` 及英文原始解鎖條件。一般英雄名稱取自 Riot Data Dragon `16.23.1` 繁中英雄資料，戰棋專屬單位取自 [Riot S19 繁中總覽](https://teamfighttactics.leagueoflegends.com/zh-tw/news/media/tft-set-19-prismatic-tour-overview/)。兩份官方快照保存在 `s19-localization/`；名稱資料的版本與戰棋平衡數值來源版本分開記錄。
+
+36 份解鎖說明、47 份羈絆說明及任務選項已翻成繁中；這些是本專案依選定 PBE 快照製作的翻譯，不宣稱為官方完整遊戲譯文。官方總覽有列出的樂團名稱沿用官方用語；未列出的職業／獨有特性使用專案暫譯。Ionic Spark、K/DA、ILLBEATS、True Damage 等官方保留英文的樂團名稱也保留英文。
+
+來源較新的數值不被官方較早預告覆蓋，例如 True Damage 阿卡莉仍需 320 閃光，魔鬥凱薩仍需 9 星等。中英文名稱都能搜尋。翻譯檔為 `scripts/data/s19-zh-tw.json`，並記錄於來源清單；來源 build 改變時工具會停止，須先審核及更新翻譯，避免沿用舊數值。
 
 ```sh
 pnpm update:s19

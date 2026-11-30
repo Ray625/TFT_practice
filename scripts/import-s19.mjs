@@ -3,6 +3,7 @@ import { mkdir, writeFile, readFile, cp, mkdtemp } from "node:fs/promises"
 import path from "node:path"
 import os from "node:os"
 import { pathToFileURL } from "node:url"
+import { applyS19Localization } from "./localize-s19.mjs"
 
 const origin = "https://tft.ninja"
 const digest = buffer => createHash("sha256").update(buffer).digest("hex")
@@ -171,7 +172,8 @@ export async function importS19({ snapshotDir, root = process.cwd(), fetcher = f
     assetManifest.push({ ...asset, sha256: digest(buffer), bytes: buffer.length })
   }, 6)
   const version = required(text(rosterHtml).match(/build ([\d.]+)/)?.[1], "source build")
-  const metadata = { provider: "TFT Ninja", locale: "en", version, importedAt: new Date().toISOString(),
+  const localization = await applyS19Localization(data, traits, root, version)
+  const metadata = { provider: "TFT Ninja", locale: "zh-TW", localization, version, importedAt: new Date().toISOString(),
     idConvention: "TFT19_ + source slug (local ID, not Riot API name)",
     champions: units.length, traits: Object.keys(traits).length, images: assets.length,
     locked: units.filter(unit => unit.unlock).length,

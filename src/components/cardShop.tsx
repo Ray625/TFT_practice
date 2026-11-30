@@ -369,6 +369,7 @@ const Shop = () => {
               <h5 className="flex items-center justify-center gap-1 xl:gap-2 text-base xl:text-2xl/7 text-text-white text-center">
                 <img className="w-5 h-5" src="img/item/Gold.png" alt="icon" />
                 <input
+                  aria-label="目前金錢"
                   name="gold"
                   type="text"
                   inputMode="numeric"

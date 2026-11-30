@@ -1,8 +1,8 @@
 {
   "data": {
     "TFT19_arcanist": {
-      "name": "Arcanist",
-      "desc": "Your team gains Ability Power, Arcanists gain more. 2 12% AP, 25% AP for Arcanists 4 18% AP, 50% AP for Arcanists 6 30% AP, 75% AP for Arcanists",
+      "name": "奧術師",
+      "desc": "我方隊伍獲得魔攻，奧術師獲得更多。\n（2）全隊 12%，奧術師 25%。\n（4）全隊 18%，奧術師 50%。\n（6）全隊 30%，奧術師 75%。",
       "effects": [
         {
           "minUnits": 2,
@@ -28,8 +28,8 @@
       ]
     },
     "TFT19_beach-pop": {
-      "name": "Beach Pop",
-      "desc": "Gain placeable instruments that empower adjacent allies. Empowered allies regenerate 2% Health every 3 seconds. Empowered Beach Pop champions gain Attack Speed and also regenerate Mana every 3 seconds. 3 1 Instrument; bonus Attack Speed, Mana regeneration 5 2 Instruments; bonus Attack Speed, Mana regeneration 7 AND periodically, an ocean breeze heals Beach Pop champions and grants them Mana.",
+      "name": "海灘流行樂",
+      "desc": "獲得可部署的樂器，強化相鄰友軍。受強化友軍每 3 秒回復 2% 生命；海灘流行樂英雄另獲得攻速並每 3 秒回復魔力。\n（3）1 個樂器，額外攻速與魔力回復。\n（5）2 個樂器，額外攻速與魔力回復。\n（7）另定期以海風治療海灘流行樂英雄並回復魔力。",
       "effects": [
         {
           "minUnits": 3,
@@ -55,8 +55,8 @@
       ]
     },
     "TFT19_bodyguard": {
-      "name": "Bodyguard",
-      "desc": "While at least one Bodyguard is alive, your team gains 15 Armor and Magic Resist. Bodyguards gain more. 2 22 Armor/MR 4 55 Armor/MR 6 105 Armor/MR",
+      "name": "保鏢",
+      "desc": "至少一位保鏢存活時，全隊獲得 15 物防與魔防，保鏢獲得更多。\n（2）保鏢獲得 22 雙防。\n（4）55 雙防。\n（6）105 雙防。",
       "effects": [
         {
           "minUnits": 2,
@@ -82,8 +82,8 @@
       ]
     },
     "TFT19_choreographer": {
-      "name": "Choreographer",
-      "desc": "Allies who start in the front 2 rows gain Shield. All other allies gain Damage Amp. Choreographers gain double. 2 150 Shield; 6% Damage Amp 3 225 Shield; 10% Damage Amp 4 375 Shield; 15% Damage Amp 5 550 Shield; 20% Damage Amp",
+      "name": "編舞家",
+      "desc": "在前兩排開始戰鬥的友軍獲得護盾，其餘友軍獲得傷害增幅；編舞家獲得雙倍效果。\n（2）150 護盾、6% 傷害增幅。\n（3）225、10%。\n（4）375、15%。\n（5）550、20%。",
       "effects": [
         {
           "minUnits": 2,
@@ -116,8 +116,8 @@
       ]
     },
     "TFT19_classical": {
-      "name": "Classical",
-      "desc": "Classical champions Captivate enemies in unique ways. They gain Damage Amp, increased by 1% every 6 seconds an enemy is Captivated. 2 8% Damage Amp; the Captivated deal 10% reduced damage. 4 20% Damage Amp; the Captivated throw roses on death, healing a Classical champion for 10% Health 6 35% Damage Amp; the Captivated have a 15% chance to join your bench on death.",
+      "name": "古典樂",
+      "desc": "古典樂英雄以獨特方式迷惑敵軍；敵軍每累計被迷惑 6 秒，額外獲得 1% 傷害增幅。\n（2）8% 傷害增幅，被迷惑者造成傷害降低 10%。\n（4）20%；被迷惑者死亡時留下玫瑰，治療古典樂英雄 10% 生命。\n（6）35%；被迷惑者死亡時有 15% 機率加入備戰席。",
       "effects": [
         {
           "minUnits": 2,
@@ -143,8 +143,8 @@
       ]
     },
     "TFT19_edm": {
-      "name": "EDM",
-      "desc": "2 EDM Abilities become harder, better, faster, and stronger.",
+      "name": "電子舞曲",
+      "desc": "（2）電子舞曲英雄的技能變得更猛、更好、更快、更強。",
       "effects": [
         {
           "minUnits": 2,
@@ -156,8 +156,8 @@
       ]
     },
     "TFT19_encore": {
-      "name": "Encore",
-      "desc": "When Encore champions fire projectiles with their Abilities, they fire an extra one with reduced effectiveness. 2 25% effectiveness 4 50% effectiveness",
+      "name": "安可",
+      "desc": "安可英雄以技能發射投射物時，額外發射一枚效果較弱的投射物。\n（2）25% 效果。\n（4）50% 效果。",
       "effects": [
         {
           "minUnits": 2,
@@ -176,8 +176,8 @@
       ]
     },
     "TFT19_frontman": {
-      "name": "Frontman",
-      "desc": "Your team gains 100 Health. Frontmen gain more, which increases after the first time they cast. 2 15% Health, increased to 25% Health 4 22% Health, increased to 40% Health 6 35% Health, increased to 60% Health",
+      "name": "主唱",
+      "desc": "全隊獲得 100 生命。主唱獲得更多生命，且首次施放技能後再提升。\n（2）15% 生命，施法後提升至 25%。\n（4）22%，提升至 40%。\n（6）35%，提升至 60%。",
       "effects": [
         {
           "minUnits": 2,
@@ -203,8 +203,8 @@
       ]
     },
     "TFT19_gu-feng": {
-      "name": "Gu Feng",
-      "desc": "Gu Feng champions gain stats, scaling with your player level. 2 2% AD/AP and 2 Armor/MR per level. 3 and 2% Health per level. 4 Choose between two Scrolls that can be equipped by Gu Feng champions. One of the Scrolls opens a dangerous path to Level 11.",
+      "name": "古風",
+      "desc": "古風英雄獲得隨玩家等級提升的能力值。\n（2）每級 2% 物攻／魔攻與 2 雙防。\n（3）另獲得每級 2% 生命。\n（4）二選一卷軸供古風英雄裝備，其中一張能開啟通往等級 11 的道路。",
       "effects": [
         {
           "minUnits": 2,
@@ -230,8 +230,8 @@
       ]
     },
     "TFT19_heartsteel": {
-      "name": "Heartsteel",
-      "desc": "1 Heartsteel members grant your team bonuses. 3 Choose a Bias, empowering their Ability. 5 Choose a 2nd Bias. 7 Heartsteel champions gain an additional 120% of active Heartsteel bonuses. Prismatic: Buckle up—HEARTSTEEL IS BACK! Sett: 75 Health Kayn: 7% AD Ezreal: 10% Crit Chance K'Sante: 8 Armor/MR Alune: 7% AP Yone: 5% Omnivamp Aphelios: 6% AS Emblem: 3% Durability Sona: 5% increased Healing/Shielding",
+      "name": "心鋼之聲",
+      "desc": "（1）成員為全隊提供加成。\n（3）選擇一位偏好成員，強化其技能。\n（5）可選第二位偏好。\n（7）心鋼之聲英雄額外獲得 120% 已啟用加成。\n稜鏡任務：心鋼之聲回歸！\n賽特：75 生命；慨影：7% 物攻；伊澤瑞爾：10% 暴擊率；卡桑帝：8 雙防；亞盧妮：7% 魔攻；犽凝：5% 全能吸血；亞菲利歐：6% 攻速；徽章：3% 續戰力；索娜：5% 治療與護盾提升。",
       "effects": [
         {
           "minUnits": 1,
@@ -266,13 +266,14 @@
           "maxUnits": 999,
           "style": 4,
           "requiresQuest": true,
-          "description": "Buckle up—HEARTSTEEL IS BACK!"
+          "description": "稜鏡：心鋼之聲回歸",
+          "englishDescription": "Buckle up—HEARTSTEEL IS BACK!"
         }
       ]
     },
     "TFT19_hitmaker": {
-      "name": "Hitmaker",
-      "desc": "Hitmakers gain 12% Attack Damage. The Hitmakers with the most items become Big Shots, gaining even more Attack Damage. 2 1 Big Shot, 20% AD 4 2 Big Shots, 40% AD",
+      "name": "金曲製造者",
+      "desc": "金曲製造者獲得 12% 物攻。道具最多者成為大人物，獲得更多物攻。\n（2）1 位大人物，20% 物攻。\n（4）2 位大人物，40% 物攻。",
       "effects": [
         {
           "minUnits": 2,
@@ -291,8 +292,8 @@
       ]
     },
     "TFT19_hyperpop": {
-      "name": "Hyperpop",
-      "desc": "Hyperpop champions gain Health and Attack Speed. After player combat, they generate 3/6/12/40 Hype based on their star level + 1 Hype per takedown. Each time you hit a new Hype Level, gain special rewards! At higher trait tiers, gain more Hype! 2 100 Health, 10% AS 3 150 Health, 15% AS, 1.5x Hype 4 200 Health, 20% AS, 2.5x Hype 5 350 Health, 33% AS, 3x Hype",
+      "name": "超流行",
+      "desc": "成員獲得生命與攻速。玩家戰鬥後，依星等產生 3/6/12/40 熱潮，每次參與擊殺另得 1 熱潮；每達到新的熱潮等級可獲得獎勵。\n（2）100 生命、10% 攻速。\n（3）150 生命、15% 攻速、1.5 倍熱潮。\n（4）200 生命、20% 攻速、2.5 倍熱潮。\n（5）350 生命、33% 攻速、3 倍熱潮。",
       "effects": [
         {
           "minUnits": 2,
@@ -325,8 +326,8 @@
       ]
     },
     "TFT19_illbeats": {
-      "name": "Illbeats",
-      "desc": "Open the Illbeats Mixer to allocate Decibels. Illbeats champions receive different stats based on your mix. Your team gains 50% of the mix. 2 10 Decibels 3 15 Decibels 4 18 Decibels. The mix is 65% stronger.",
+      "name": "ILLBEATS",
+      "desc": "以混音器分配分貝，成員依混音獲得能力值，全隊獲得 50% 混音效果。\n（2）10 分貝。\n（3）15 分貝。\n（4）18 分貝，混音效果強化 65%。",
       "effects": [
         {
           "minUnits": 2,
@@ -353,7 +354,7 @@
     },
     "TFT19_ionic-spark": {
       "name": "Ionic Spark",
-      "desc": "Fans cheer on Ionic Spark members with gifts every 4 seconds. Ionic Spark members gain Health. 3 100 Health; Letters that restore 2% Health and grant 7% AS 5 225 Health; Personalized gifts that grant 22% AD or 22% AP 7 400 Health; Every 2 player combats, gain gold and a consumable! 10 Fans rush the stage!",
+      "desc": "粉絲每 4 秒送禮，成員獲得生命。\n（3）100 生命；信件回復 2% 生命並給予 7% 攻速。\n（5）225 生命；個人化禮物給予 22% 物攻或魔攻。\n（7）400 生命；每 2 場玩家戰鬥獲得金錢與消耗品。\n（10／任務）粉絲衝上舞台！",
       "effects": [
         {
           "minUnits": 3,
@@ -380,14 +381,15 @@
           "minUnits": 10,
           "maxUnits": 999,
           "style": 4,
-          "description": "Fans rush the stage!",
-          "requiresQuest": true
+          "description": "任務：粉絲衝上舞台",
+          "requiresQuest": true,
+          "englishDescription": "Fans rush the stage!"
         }
       ]
     },
     "TFT19_jazz": {
-      "name": "Jazz",
-      "desc": "For each active trait (except uniques), your team gains bonus Health and Damage Amp. 2 1.5% Health, 1% Damage Amp 3 2.5% Health, 1.5% Damage Amp 4 3% Health, 2% Damage Amp",
+      "name": "爵士樂",
+      "desc": "每啟用一項非唯一特性，全隊獲得額外生命與傷害增幅。\n（2）1.5% 生命、1% 傷害增幅。\n（3）2.5%、1.5%。\n（4）3%、2%。",
       "effects": [
         {
           "minUnits": 2,
@@ -413,8 +415,8 @@
       ]
     },
     "TFT19_juggernaut": {
-      "name": "Juggernaut",
-      "desc": "Juggernauts gain Durability, increasing based on their missing Health. 2 18% Durability to 25% Durability 4 28% Durability to 35% Durability 6 35% Durability to 48% Durability",
+      "name": "重裝戰士",
+      "desc": "獲得續戰力，隨已損失生命提高。\n（2）18%～25%。\n（4）28%～35%。\n（6）35%～48%。",
       "effects": [
         {
           "minUnits": 2,
@@ -441,7 +443,7 @@
     },
     "TFT19_k-da": {
       "name": "K/DA",
-      "desc": "K/DA champions release new songs based on their total star level. At combat start and after 8 seconds, they gain power for each of their songs. 3 POP/STARS: Abilities cost 10% less Mana. 5 DRUM GO DUM: 12% Health Shield for 8 seconds. 7 VILLAIN: 45% AS that decays over 8 seconds. 10 I'LL SHOW YOU: Boost all previous effects by 25%. 13 WATCH ME: Stun all enemies for 1 second. 15 FIRESTARTER: Enemies take 10% max Health magic damage over 8 seconds. 21 GIRLS: K/DA members ascend to 4-star.",
+      "desc": "依不重複成員的星等總和解鎖歌曲，於戰鬥開始及 8 秒後獲得效果。\n（3）POP/STARS：技能魔力消耗降低 10%。\n（5）DRUM GO DUM：12% 生命護盾，持續 8 秒。\n（7）VILLAIN：45% 攻速，於 8 秒內衰減。\n（10）I'LL SHOW YOU：先前效果提升 25%。\n（13）WATCH ME：暈眩全體敵軍 1 秒。\n（15）FIRESTARTER：8 秒內造成敵軍 10% 最大生命魔法傷害。\n（21／手動任務）GIRLS：成員升至四星；本練習器顯示門檻，不自動改變星級。",
       "effects": [
         {
           "minUnits": 3,
@@ -489,14 +491,15 @@
           "minUnits": 21,
           "maxUnits": 999,
           "style": 4,
-          "description": "GIRLS: K/DA members ascend to 4-star.",
-          "requiresQuest": true
+          "description": "GIRLS：四星舞台",
+          "requiresQuest": true,
+          "englishDescription": "GIRLS: K/DA members ascend to 4-star."
         }
       ]
     },
     "TFT19_manager": {
-      "name": "Manager",
-      "desc": "Gain a spotlight hex. The ally standing in it gains bonuses at combat start and every 5 seconds. 2 6% AD/AP 3 AND 8 Mana 4 AND they drop 1 Gold!",
+      "name": "經紀人",
+      "desc": "獲得聚光燈格子，站在其上的友軍於戰鬥開始及每 5 秒獲得加成。\n（2）6% 物攻／魔攻。\n（3）另回復 8 魔力。\n（4）另掉落 1 金。",
       "effects": [
         {
           "minUnits": 2,
@@ -522,8 +525,8 @@
       ]
     },
     "TFT19_pentakill": {
-      "name": "Pentakill",
-      "desc": "Pentakill members gain Attack Damage and Ability Power. The first few enemies to drop below 10% Health are executed and summon an allied ghoul in their place. 3 15% AD/AP, 2 enemies 5 30% AD/AP, 3 enemies 7 35% AD/AP, 4 enemies. The first enemy to die summons the Iron Maiden instead. 7 35% AD/AP. MOSH PIT!!!!!!!",
+      "name": "殺五社",
+      "desc": "成員獲得物攻與魔攻，最先低於 10% 生命的幾位敵軍遭到處決並召喚友方屍鬼。\n（3）15% 物攻／魔攻，處決 2 位。\n（5）30%，3 位。\n（7）35%，4 位；首位死亡敵軍改為召喚鐵娘子。\n（7／任務）35% 物攻／魔攻，開啟 MOSH PIT！",
       "effects": [
         {
           "minUnits": 3,
@@ -550,14 +553,15 @@
           "minUnits": 7,
           "maxUnits": 999,
           "style": 4,
-          "description": "35% AD/AP. MOSH PIT!!!!!!!",
-          "requiresQuest": true
+          "description": "任務：MOSH PIT",
+          "requiresQuest": true,
+          "englishDescription": "35% AD/AP. MOSH PIT!!!!!!!"
         }
       ]
     },
     "TFT19_prodigy": {
-      "name": "Prodigy",
-      "desc": "Your team gains 1 Mana Regen. Prodigies gain more. 2 2 Mana Regen 3 3 Mana Regen 4 5 Mana Regen 5 6 Mana Regen; The lowest Health ally heals for 10% of damage dealt by Prodigies' abilties.",
+      "name": "音樂神童",
+      "desc": "全隊獲得 1 魔力回復，音樂神童獲得更多。\n（2）2 魔力回復。\n（3）3。\n（4）5。\n（5）6；生命最低友軍另獲得相當於音樂神童技能傷害 10% 的治療。",
       "effects": [
         {
           "minUnits": 2,
@@ -590,8 +594,8 @@
       ]
     },
     "TFT19_r-and-b": {
-      "name": "R&B",
-      "desc": "1 Your team takes 6% less damage from Abilities. 2 Your strongest Mel and Rell are soul-linked. 70% of damage Mel takes is redirected to Rell. Rell heals for 25% of damage dealt by Mel.",
+      "name": "節奏藍調",
+      "desc": "（1）全隊受到的技能傷害降低 6%。\n（2）最強的梅爾與銳兒靈魂連結：梅爾受到的 70% 傷害轉移給銳兒；銳兒獲得相當於梅爾傷害 25% 的治療。",
       "effects": [
         {
           "minUnits": 1,
@@ -610,8 +614,8 @@
       ]
     },
     "TFT19_renegade": {
-      "name": "Renegade",
-      "desc": "Renegades gain Precision, Critical Strike Chance, and Critical Strike Damage. 2 15% Crit Chance, 12% Crit Damage 3 20% Crit Chance, 16% Crit Damage 4 25% Crit Chance, 20% Crit Damage 5 35% Crit Chance, 22% Crit Damage Additionally, Renegades gain 10% Durability.",
+      "name": "叛逆者",
+      "desc": "成員獲得精準、暴擊率與暴擊傷害，另獲得 10% 續戰力。\n（2）15% 暴擊率、12% 暴擊傷害。\n（3）20%、16%。\n（4）25%、20%。\n（5）35%、22%。",
       "effects": [
         {
           "minUnits": 2,
@@ -644,8 +648,8 @@
       ]
     },
     "TFT19_rock": {
-      "name": "Rock",
-      "desc": "3 Summon the Infernal Idol. 4 He heals for 10% of damage dealt by Rock champions. 5 On cast, he fires a massive blast through the most enemies! 7 Every 3 seconds he lives, 2 bolts blast nearby enemies, repeating 18% of damage dealt by Rock champions as magic damage. The Infernal Idol grows stronger based on the star level of your Rock champions.",
+      "name": "搖滾樂",
+      "desc": "（3）召喚煉獄偶像，強度隨搖滾樂英雄星等提升。\n（4）偶像獲得相當於搖滾樂英雄傷害 10% 的治療。\n（5）施法時朝最多敵軍的方向發射衝擊波。\n（7）每存活 3 秒，發射 2 道衝擊轟擊鄰近敵軍，重複造成搖滾樂英雄傷害 18% 的魔法傷害。",
       "effects": [
         {
           "minUnits": 3,
@@ -678,8 +682,8 @@
       ]
     },
     "TFT19_slayer": {
-      "name": "Slayer",
-      "desc": "Slayers gain Attack Speed and Omnivamp, which increases up to 100%, based on their missing Health. 2 20% AS, 8% Omnivamp 4 35% AS, 10% Omnivamp 6 55% AS, 12% Omnivamp",
+      "name": "殺手",
+      "desc": "獲得攻速與全能吸血；全能吸血隨已損失生命最多額外提升 100%。\n（2）20% 攻速、8% 全能吸血。\n（4）35%、10%。\n（6）55%、12%。",
       "effects": [
         {
           "minUnits": 2,
@@ -705,8 +709,8 @@
       ]
     },
     "TFT19_swiftstriker": {
-      "name": "Swiftstriker",
-      "desc": "Your team gains 10% Attack Speed. Swiftstrikers gain more every 2 seconds, up to 5 times. 2 5% AS per stack 3 8% AS per stack 4 15% AS per stack 5 22% AS per stack",
+      "name": "疾速打手",
+      "desc": "全隊獲得 10% 攻速。疾速打手每 2 秒獲得額外攻速，最多 5 層。\n（2）每層 5%。\n（3）8%。\n（4）15%。\n（5）22%。",
       "effects": [
         {
           "minUnits": 2,
@@ -739,8 +743,8 @@
       ]
     },
     "TFT19_trickshot": {
-      "name": "Trickshot",
-      "desc": "Trickshots' attacks and Abilities ricochet. Each ricochet deals a percentage of the previous bounce's damage. 2 1 richochet; 22% of previous damage 3 1 richochet; 33% of previous damage 4 2 richochets; 33% of previous damage",
+      "name": "花式射手",
+      "desc": "普攻與技能會彈射，依上一跳傷害的一定比例造成傷害。\n（2）彈射 1 次，22% 傷害。\n（3）彈射 1 次，33%。\n（4）彈射 2 次，33%。",
       "effects": [
         {
           "minUnits": 2,
@@ -767,7 +771,7 @@
     },
     "TFT19_true-damage": {
       "name": "True Damage",
-      "desc": "While on the A-Side, earn Bling for winning player combat. On the B-Side, earn Bling for losing. Every 4 rounds, choose to convert Bling into rewards or Keep Rising. A-Side: Win 3 True Damage members deal 18% bonus true damage. Gain 2 Bling on kill + 15 if you win combat. 5 30% true damage. 4 Bling on kill + 20 if you win combat. 5 67% true damage. 10 Bling on kill + 30 if you win combat. Prismatic: KNOW MY NAME blasts from the record player! True Damage members deal 99% bonus true damage and earn double the bling. B-Side: Lose 3 After losing, gain 20 Bling + 4 per consecutive loss on the B-Side. If you win, lose 20% of your Bling. 5 Each round after combat, heal 2 player Health and gain 2 XP. Prismatic: GIANTS blasts from the record player! True Damage members deal 99% bonus true damage and drop gold on kill.",
+      "desc": "A 面在玩家戰鬥獲勝時獲得閃光，B 面在落敗時獲得；每 4 輪選擇兌換獎勵或繼續累積。\nA 面：（3）18% 額外真實傷害，每擊殺 2 閃光、獲勝另得 15；（5）30%、每擊殺 4、獲勝另得 20；（5／任務）67%、每擊殺 10、獲勝另得 30。\nA 面稜鏡：KNOW MY NAME，99% 額外真實傷害，閃光加倍。\nB 面：（3）落敗獲得 20 閃光，每次連敗另加 4；獲勝會失去 20% 閃光。（5）每輪戰鬥後回復 2 玩家生命並獲得 2 經驗。\nB 面稜鏡：GIANTS，99% 額外真實傷害，擊殺掉落金錢。",
       "effects": [
         {
           "minUnits": 3,
@@ -787,21 +791,23 @@
           "minUnits": 5,
           "maxUnits": 999,
           "style": 4,
-          "description": "67% true damage. 10 Bling on kill + 30 if you win combat.",
-          "requiresQuest": true
+          "description": "任務：67% 真實傷害",
+          "requiresQuest": true,
+          "englishDescription": "67% true damage. 10 Bling on kill + 30 if you win combat."
         },
         {
           "minUnits": 5,
           "maxUnits": 999,
           "style": 4,
           "requiresQuest": true,
-          "description": "KNOW MY NAME blasts from the record player! True Damage members deal 99% bonus true damage and earn double the bling."
+          "description": "稜鏡：KNOW MY NAME／GIANTS",
+          "englishDescription": "KNOW MY NAME blasts from the record player! True Damage members deal 99% bonus true damage and earn double the bling."
         }
       ]
     },
     "TFT19_8-bit": {
-      "name": "8-Bit",
-      "desc": "1 Keep score of your team's damage dealt, with Miss Fortune’s damage contributing triple. When you beat a high score, get a prize.",
+      "name": "8-BIT",
+      "desc": "（1）記錄全隊造成的傷害，好運姐的傷害以三倍計算。每次突破高分可獲得獎勵。",
       "effects": [
         {
           "minUnits": 1,
@@ -813,8 +819,8 @@
       ]
     },
     "TFT19_beat-master": {
-      "name": "Beat Master",
-      "desc": "1 At 50% Health, Rell mounts up and fully heals over 1.5 seconds. While mounted, her max Mana is reduced by 45 and every 3rd attack deals 70%/105%/500% of her total Armor and Magic Resist as magic damage in a line.",
+      "name": "節拍大師",
+      "desc": "（1）銳兒生命降至 50% 時上馬，在 1.5 秒內回滿生命。上馬後最大魔力降低 45，每第 3 次普攻對直線敵軍造成總雙防 70%/105%/500% 的魔法傷害。",
       "effects": [
         {
           "minUnits": 1,
@@ -826,8 +832,8 @@
       ]
     },
     "TFT19_boy-band": {
-      "name": "Boy Band",
-      "desc": "1 Rakan is accompanied by 2/2/9 placeable clones that have 50% of his max Health, deal 30% damage, and copy his completed, Radiant, and Emblem items.",
+      "name": "男團",
+      "desc": "（1）銳空帶著 2/2/9 個可部署分身，分身擁有他 50% 最大生命、造成 30% 傷害，並複製完整、聖光與徽章道具。",
       "effects": [
         {
           "minUnits": 1,
@@ -839,8 +845,8 @@
       ]
     },
     "TFT19_collab": {
-      "name": "Collab",
-      "desc": "Collab champions become inspired after taking or dealing damage 8 times, gaining Attack Damage and Ability Power. Every 7 inspirations during player combat, gain copies of Collab champions. 3 12% AD/AP 5 22% AD/AP Each game a different set of champions gain the Collab trait!",
+      "name": "跨界合作",
+      "desc": "英雄造成或承受傷害 8 次後獲得靈感並提升物攻與魔攻。每在玩家戰鬥獲得 7 次靈感，可獲得跨界合作英雄的複製品。\n（3）12% 物攻／魔攻。\n（5）22%。\n每場遊戲的跨界合作成員不同，本練習器不自動分配名單。",
       "effects": [
         {
           "minUnits": 3,
@@ -859,8 +865,8 @@
       ]
     },
     "TFT19_composer": {
-      "name": "Composer",
-      "desc": "1 Mystical Instruments can appear in your Shop. There is one of each rarity. For each one you have, your team gains 3% Ability Power. Malzahar gains double. If he has dealt 60000 damage and you have all 5 instruments, Malzahar writes his masterpiece, unlocking Baron Nashor.",
+      "name": "作曲家",
+      "desc": "（1）商店可出現每種稀有度各一種的神祕樂器，每種樂器賦予全隊 3% 魔攻，馬爾札哈獲得雙倍。集齊全部 5 種樂器且馬爾札哈造成 60000 傷害後，解鎖巴龍納什。",
       "effects": [
         {
           "minUnits": 1,
@@ -872,8 +878,8 @@
       ]
     },
     "TFT19_country": {
-      "name": "Country",
-      "desc": "1 Combat start: If your strongest Alistar has over 450 bonus Health, he gains 15% Durability.",
+      "name": "鄉村音樂",
+      "desc": "（1）戰鬥開始時，最強的亞歷斯塔若有超過 450 額外生命，獲得 15% 續戰力。",
       "effects": [
         {
           "minUnits": 1,
@@ -885,8 +891,8 @@
       ]
     },
     "TFT19_disco": {
-      "name": "Disco",
-      "desc": "1 Your team heals for 0.8% max Health per second. Enter Disco Fever after casting 6 times, granting your team 125% Attack Speed.",
+      "name": "迪斯可",
+      "desc": "（1）全隊每秒回復 0.8% 最大生命。施放技能 6 次後進入迪斯可狂熱，賦予全隊 125% 攻速。",
       "effects": [
         {
           "minUnits": 1,
@@ -898,8 +904,8 @@
       ]
     },
     "TFT19_emo": {
-      "name": "Emo",
-      "desc": "1 Amumu gains 25/40/55 Armor and Magic Resist if he starts combat with no adjacent allies.",
+      "name": "情緒搖滾",
+      "desc": "（1）戰鬥開始時若沒有相鄰友軍，阿姆姆獲得 25/40/55 物防與魔防。",
       "effects": [
         {
           "minUnits": 1,
@@ -911,8 +917,8 @@
       ]
     },
     "TFT19_freestyle": {
-      "name": "Freestyle",
-      "desc": "1 Akali gains a different passive on each side of the True Damage record. A-Side prints gold. B-Side restores player health.",
+      "name": "即興發揮",
+      "desc": "（1）阿卡莉依 True Damage 唱片的 A／B 面獲得不同被動：A 面產生金錢，B 面回復玩家生命。",
       "effects": [
         {
           "minUnits": 1,
@@ -924,8 +930,8 @@
       ]
     },
     "TFT19_goth": {
-      "name": "Goth",
-      "desc": "1 The first time your strongest Zeri damages an enemy each combat, vampiric bats steal 8% Attack Damage from them, bringing it back to her.",
+      "name": "哥特",
+      "desc": "（1）每場戰鬥最強的婕莉首次對敵軍造成傷害時，吸血蝙蝠會竊取目標 8% 物攻並帶回給她。",
       "effects": [
         {
           "minUnits": 1,
@@ -937,8 +943,8 @@
       ]
     },
     "TFT19_hype-man": {
-      "name": "Hype Man",
-      "desc": "1 Whenever a Hyperpop champion deals 2500 damage or takes 2500 damage, store an extra Hyperpop Hype.",
+      "name": "炒熱高手",
+      "desc": "（1）每當超流行英雄造成或承受 2500 傷害，額外儲存一次超流行熱潮。",
       "effects": [
         {
           "minUnits": 1,
@@ -950,8 +956,8 @@
       ]
     },
     "TFT19_indie": {
-      "name": "Indie",
-      "desc": "1 After combat, Seraphine attracts new followers, granting you a random champion. When you 3-star a champion, she becomes a Rising Star, upgrading her Ability and granting you a special subscriber reward. After 3-starring 4 champions, she becomes a Superstar!",
+      "name": "硬地音樂",
+      "desc": "（1）戰鬥後吸引新粉絲，給予隨機英雄。擁有一位三星英雄時，瑟菈紛升為閃耀新星，強化技能並給予訂閱獎勵；擁有 4 位三星英雄後升為超級巨星。",
       "effects": [
         {
           "minUnits": 1,
@@ -963,8 +969,8 @@
       ]
     },
     "TFT19_mariachi": {
-      "name": "Mariachi",
-      "desc": "1 When Nidalee casts her Ability while above 75% Health, she transforms into Cougar Form and casts Pounce Party. Otherwise, she casts Dance of Life. Whenever she drops below 50% Health, she leaps away and transforms back to Human form.",
+      "name": "流浪樂手",
+      "desc": "（1）奈德麗在生命高於 75% 時施法，會變成美洲獅並施放技能；否則以人形施放生命之舞。生命低於 50% 時向後跳開並變回人形。",
       "effects": [
         {
           "minUnits": 1,
@@ -976,8 +982,8 @@
       ]
     },
     "TFT19_melodic-heart": {
-      "name": "Melodic Heart",
-      "desc": "1 For the first 12 seconds of combat, your strongest Gwen is surrounded by Mist and cannot be targeted by attacks. Allies gain 10% Durability while within the Mist.",
+      "name": "旋律之心",
+      "desc": "（1）戰鬥前 12 秒，最強的關被迷霧包圍，無法被普攻選為目標。霧中的友軍獲得 10% 續戰力。",
       "effects": [
         {
           "minUnits": 1,
@@ -989,8 +995,8 @@
       ]
     },
     "TFT19_one-monster-band": {
-      "name": "One Monster Band",
-      "desc": "1 Baron Nashor takes up 2 team slots and is unstoppable. After the first time Baron Nashor casts, he envelops the board in song, stealing 5%/5%/30% Attack Damage, Ability Power, Attack Speed, and Critical Strike Chance from all enemies.",
+      "name": "一怪樂團",
+      "desc": "（1）巴龍納什佔用 2 人口且無人能擋。首次施法後，以歌聲覆蓋棋盤，竊取所有敵軍 5%/5%/30% 的物攻、魔攻、攻速與暴擊率。",
       "effects": [
         {
           "minUnits": 1,
@@ -1002,8 +1008,8 @@
       ]
     },
     "TFT19_producer": {
-      "name": "Producer",
-      "desc": "1 When Sona is fielded, choose a band to feature, gaining their trait. Sona converts all bonus Attack Damage and Attack Speed into Ability Power.",
+      "name": "製作人",
+      "desc": "（1）索娜上場時選擇一個樂團，取得該樂團特性。索娜將額外物攻與攻速轉為魔攻。",
       "effects": [
         {
           "minUnits": 1,
@@ -1015,8 +1021,8 @@
       ]
     },
     "TFT19_record-mogul": {
-      "name": "Record Mogul",
-      "desc": "1 Gain a Record Contract now and every 4 rounds. Contracted champions gain 5% Damage Amp and their kills grant Dr. Mundo 25 permanent Health. The Record Contract is returned when the Recording Artist is sold or benched.",
+      "name": "音樂界巨頭",
+      "desc": "（1）立即及每 4 輪獲得唱片合約。簽約英雄獲得 5% 傷害增幅，其擊殺會賦予蒙多醫生 25 永久生命。簽約英雄被出售或放回備戰席時歸還合約。",
       "effects": [
         {
           "minUnits": 1,
@@ -1028,8 +1034,8 @@
       ]
     },
     "TFT19_synthwave": {
-      "name": "Synthwave",
-      "desc": "1 At 35% Health, gain Shield for 6 seconds equal to 50% of Healing and Shielding received this combat.",
+      "name": "合成電音",
+      "desc": "（1）生命降至 35% 時，獲得持續 6 秒的護盾，等於本次戰鬥所受治療與護盾的 50%。",
       "effects": [
         {
           "minUnits": 1,
@@ -1041,8 +1047,8 @@
       ]
     },
     "TFT19_tango": {
-      "name": "Tango",
-      "desc": "1 Twisted Fate marks the nearest ally as his Tango Partner. They ignite with passion, gaining 15% Attack Speed. Their damage 1% Burns and 33% Wounds enemies for 3 seconds. Burn: Deals a percent of the target’s max Health as true damage every second. Wound: Reduces healing received.",
+      "name": "探戈",
+      "desc": "（1）逆命指定最近友軍為舞伴，賦予 15% 攻速，其傷害會造成 1% 燃燒與 33% 重創，持續 3 秒。燃燒每秒造成目標最大生命一定比例的真實傷害，重創降低所受治療。",
       "effects": [
         {
           "minUnits": 1,
@@ -1054,8 +1060,8 @@
       ]
     },
     "TFT19_windblessed": {
-      "name": "Windblessed",
-      "desc": "1 Combat Start: Your strongest Janna releases a tornado that travels forward, knocking up enemies in its path for 1.25/1.75/99 seconds.",
+      "name": "風之祝福",
+      "desc": "（1）戰鬥開始時，最強的珍娜向前釋放龍捲風，擊飛路徑上的敵軍 1.25/1.75/99 秒。",
       "effects": [
         {
           "minUnits": 1,

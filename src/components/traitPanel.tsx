@@ -1,15 +1,11 @@
 import { useMemo, useState } from "react"
-import traitDescJSON_set17 from "../assets/tft-trait-desc-set17.json"
+import { traitDescriptions } from "../data/seasons"
 import { useShopStore } from "../store/shopStore"
 import { useSiteStore } from "../store/siteStore"
 import { SeasonKey } from "../types/shopStoreTypes"
 import { getDeployableUnitCount } from "../utils/boardUnits"
 import { activeTraitRowStyles, getTraitRows } from "../utils/traits"
 import { formatTraitDescription } from "../utils/traitDescription"
-
-const traitDescriptions: Record<string, Record<string, { desc: string; effects: Parameters<typeof formatTraitDescription>[1] }>> = {
-  set17: traitDescJSON_set17.data,
-}
 
 const inactiveStyle = "border-reroll-border bg-bg-black/85 text-text-white"
 const traitsPerPage = 6
@@ -23,10 +19,10 @@ type TooltipState = {
 const TraitPanel = () => {
   const [page, setPage] = useState(0)
   const [tooltip, setTooltip] = useState<TooltipState>(null)
-  const { season, level } = useShopStore()
+  const { season, level, sonaBand, questTiers } = useShopStore()
   const { space } = useSiteStore()
   const currentSeason = season as SeasonKey
-  const rows = useMemo(() => getTraitRows(currentSeason, space), [currentSeason, space])
+  const rows = useMemo(() => getTraitRows(currentSeason, space, { sonaBand, questTiers }), [currentSeason, space, sonaBand, questTiers])
   const unitCount = useMemo(
     () => getDeployableUnitCount(space),
     [space],
@@ -40,7 +36,7 @@ const TraitPanel = () => {
   )
 
   return (
-    <section className="flex flex-col w-full lg:w-58 h-86 xl:h-106 px-4 py-3 lg:mx-2 text-text-white bg-reroll-bg border-2 border-reroll-border">
+    <section className="flex flex-col w-full lg:w-58 min-h-28 lg:h-86 xl:h-106 px-4 py-3 text-text-white bg-reroll-bg border-2 border-reroll-border">
       <div className="flex items-center justify-between mb-3">
         <div className="flex items-center gap-2">
           <h3 className="text-xl font-bold">羈絆</h3>
@@ -66,10 +62,11 @@ const TraitPanel = () => {
             const style = row.activeEffect
               ? activeTraitRowStyles[String(row.activeEffect.style)] ?? activeTraitRowStyles["3"]
               : inactiveStyle
-            const description = currentSeason === "set17" && traitDescriptions.set17[row.id]?.desc
+            const entry = traitDescriptions[currentSeason]?.[row.id]
+            const description = entry?.desc
               ? formatTraitDescription(
-                  traitDescriptions.set17[row.id].desc,
-                  traitDescriptions.set17[row.id].effects,
+                  entry.desc,
+                  entry.effects,
                 )
               : ""
 
@@ -104,13 +101,13 @@ const TraitPanel = () => {
                   </div>
                   {row.effects.length > 0 && (
                     <div className="flex items-center gap-1 mt-1">
-                      {row.effects.map((effect) => (
+                      {row.effects.map((effect, index) => (
                         <span
                           className={`h-1.5 rounded-full ${
-                            row.count >= effect.minUnits ? "w-5 bg-current" : "w-3 bg-text-white/30"
+                            row.count >= effect.minUnits && (!effect.requiresQuest || questTiers.includes(`${row.id}:${index}`)) ? "w-5 bg-current" : "w-3 bg-text-white/30"
                           }`}
-                          key={effect.minUnits}
-                          title={`${effect.minUnits}`}
+                          key={index}
+                          title={`${effect.minUnits}${effect.requiresQuest ? " · 需手動確認任務" : ""}`}
                         />
                       ))}
                     </div>

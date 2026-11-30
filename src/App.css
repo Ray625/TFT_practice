@@ -16,6 +16,9 @@
   --color-three-cost: #44C4FD;
   --color-four-cost: #C825F0;
   --color-five-cost: #FD9A29;
+  --color-seven-cost: #ff53a4;
+  --color-seven-cost-card-dark: #521638;
+  --color-seven-cost-card-light: #ff53a4;
   --color-one-cost-card-dark: #152432;
   --color-one-cost-card-light: #26323B;
   --color-two-cost-card-dark: #14362E;
@@ -127,3 +130,23 @@
   margin: 0 auto;
   text-align: center;
 }
+/* S19 practice settings remain usable without widening the game board. */
+.s19-controls { width: min(92vw, 1440px); margin: 0 auto 1rem; padding: 1rem; color: #eee; background: #172632; border: 1px solid #607681; }
+.game-scroll { width: 100%; overflow-x: auto; }
+.battle-layout { width: min(100%, 1440px); margin: 0 auto 1rem; display: grid; grid-template-columns: 14.5rem minmax(0, 1fr) 14.5rem; gap: 1rem; align-items: start; }
+.battle-session { justify-self: end; }
+@media (max-width: 1023px) {
+  .battle-layout { display: flex; flex-direction: column; align-items: center; }
+  .battle-traits, .battle-session { width: 92vw; }
+  .battle-board { width: 100%; }
+}
+.practice-button { border: 1px solid #a89b68; background: #283946; color: #fff; padding: .45rem .7rem; cursor: pointer; }
+.practice-button:disabled { opacity: .45; cursor: default; }
+.practice-input { max-width: 100%; margin-left: .4rem; padding: .35rem; background: #0f1c26; color: #fff; border: 1px solid #607681; }
+.s19-controls label { min-width: 0; max-width: 100%; }
+.unlock-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: .5rem; max-height: 22rem; overflow-y: auto; }
+.unlock-row { display: flex; align-items: center; gap: .6rem; padding: .5rem; background: #233541; font-size: .85rem; }
+.unlock-row img { flex-shrink: 0; width: 36px; height: 36px; }
+.special-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: .75rem; }
+.special-card { display: flex; flex-direction: column; gap: .4rem; padding: .6rem; border: 1px solid #ff53a4; }
+.special-card img { width: 100%; aspect-ratio: 580/258; object-fit: cover; }

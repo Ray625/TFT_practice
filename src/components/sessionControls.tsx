@@ -3,7 +3,7 @@ import { useShopStore } from "../store/shopStore"
 import { set17TransitionBoards } from "../data/transitionBoards"
 
 const SessionControls = () => {
-  const { level, total, resetRun, loadRandomTransitionBoard, loadTransitionBoardById } = useShopStore()
+  const { season, level, total, resetRun, loadRandomTransitionBoard, loadTransitionBoardById } = useShopStore()
   const [initialLevel, setInitialLevel] = useState(String(level))
   const [initialGold, setInitialGold] = useState(String(total))
   const [timerSetting, setTimerSetting] = useState("30")
@@ -18,7 +18,7 @@ const SessionControls = () => {
     const nextGold = Number.isFinite(parsedGold) ? parsedGold : Number(total)
 
     resetRun(nextLevel, nextGold)
-    setInitialLevel(String(Math.min(10, Math.max(1, nextLevel))))
+    setInitialLevel(String(Math.min(season === "set19" ? 11 : 10, Math.max(1, Math.floor(nextLevel)))))
     setInitialGold(String(Math.min(999, Math.max(0, nextGold))))
   }
 
@@ -64,6 +64,7 @@ const SessionControls = () => {
 
   useEffect(() => {
     const handlePressKey = (event: KeyboardEvent) => {
+      if (event.target instanceof HTMLElement && event.target.closest("input, select, textarea, [contenteditable=true]")) return
       if (event.code === "KeyR" && event.shiftKey) {
         event.preventDefault()
         commitReset()
@@ -89,7 +90,7 @@ const SessionControls = () => {
   }, [isTransitionMenuOpen])
 
   return (
-    <section className="flex flex-col gap-3 w-52 px-3 py-3 text-text-white bg-reroll-bg/95 border-2 border-reroll-border shadow-[0_8px_20px_rgba(0,0,0,0.28)] backdrop-blur-[2px]">
+    <section className="flex flex-col gap-3 w-full lg:w-52 px-3 py-3 text-text-white bg-reroll-bg/95 border-2 border-reroll-border shadow-[0_8px_20px_rgba(0,0,0,0.28)] backdrop-blur-[2px]">
       <h3 className="text-base font-semibold text-left">開局設定</h3>
       <label className="flex flex-col gap-1.5 text-left">
         <span className="text-xs text-text-white/75">初始等級</span>
@@ -165,7 +166,7 @@ const SessionControls = () => {
           </div>
         </div>
       </div>
-      <div className="mt-1 border-t border-reroll-border/80 pt-3">
+      {season === "set17" && <div className="mt-1 border-t border-reroll-border/80 pt-3">
         <div className="relative">
           <div className="grid grid-cols-[1fr_2.25rem] gap-2">
             <button
@@ -225,7 +226,7 @@ const SessionControls = () => {
             </div>
           )}
         </div>
-      </div>
+      </div>}
     </section>
   )
 }

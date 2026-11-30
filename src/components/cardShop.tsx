@@ -1,11 +1,7 @@
+import { costName } from "../data/seasons"
+import { champions as champion, traits as traitJSON } from "../data/seasons"
 import { useEffect, useRef, useState } from "react"
 import gsap from "gsap"
-import champion_set13 from "../assets/tft-champion-set13.json"
-import champion_set14 from "../assets/tft-champion-set14.json"
-import champion_set17 from "../assets/tft-champion-set17.json"
-import traitJSON_set13 from "../assets/tft-trait-set13.json"
-import traitJSON_set14 from "../assets/tft-trait-set14.json"
-import traitJSON_set17 from "../assets/tft-trait-set17.json"
 import shopRates from "../assets/tft-shop-drop-rates-data.json"
 import useThrottle from "../hooks/useThrottle"
 import LevelUpBorder from "./levelUpBorder"
@@ -13,19 +9,9 @@ import LevelUpHint from "./levelUpHint"
 import { useShopStore } from "../store/shopStore"
 import { useSiteStore } from "../store/siteStore"
 import { TraitData, SeasonKey } from "../types/shopStoreTypes"
-import { ChampionData, ChampionJSON } from "../types/shopStoreTypes"
+import { ChampionData } from "../types/shopStoreTypes"
 
-const champion: Record<SeasonKey, ChampionJSON> = {
-  set13: champion_set13,
-  set14: champion_set14,
-  set17: champion_set17
-}
 
-const traitJSON = {
-  set13: traitJSON_set13,
-  set14: traitJSON_set14,
-  set17: traitJSON_set17
-}
 
 const Shop = () => {
   const {
@@ -48,7 +34,7 @@ const Shop = () => {
   } = useShopStore()
   const { playerSide, hoverCard, dragOver } = useSiteStore()
   const xpList = [2, 2, 6, 10, 20, 36, 48, 68, 84, 0]
-  const levelNeededXp = xpList[level - 1]
+  const levelNeededXp = xpList[level - 1] ?? 0
   const levelRate = shopRates.data.Shop[`${level - 1}`].dropRatesByTier
   const xpPerLamp = 4
   const xpLampCount = levelNeededXp > 0 ? Math.ceil(levelNeededXp / xpPerLamp) : 0
@@ -153,6 +139,7 @@ const Shop = () => {
   // 設立監聽器，當使用者按下F時購買經驗，D刷新商店，E販賣hover卡牌
   useEffect(() => {
     const handlePressKey = (event: KeyboardEvent) => {
+      if (event.target instanceof HTMLElement && event.target.closest("input, select, textarea, [contenteditable=true]")) return
       switch (event.code) {
         case "KeyF":
           if (!canBuyXp) return
@@ -312,7 +299,7 @@ const Shop = () => {
                     <button
                       className="w-4 h-4 m-0 p-0 border border-white rounded-full bg-bg-black text-white hover:cursor-pointer hover:opacity-80"
                       onClick={() => {
-                        if (level >= 10) return
+                        if (level >= (season === "set19" ? 11 : 10)) return
                         setLevel(prev => prev + 1)
                       }}
                       title="Level up"
@@ -530,7 +517,7 @@ const Shop = () => {
             const canIncreaseThreeStars = (item.id && playerSide[item.id]?.owned) === 8
 
             // 不同費用外框不同顏色
-            const cost = (item.tier && ["one", "two", "three", "four", "five"][item.tier - 1])
+            const cost = (item.tier && costName(item.tier))
 
             const borderColors: Record<string,string> = {
               one: "border-one-cost-card-light",
@@ -538,6 +525,7 @@ const Shop = () => {
               three: "border-three-cost-card-light",
               four: "border-four-cost-card-light",
               five: "border-five-cost-card-light",
+              seven: "border-seven-cost-card-light",
             }
 
             const cardFooterColorFrom: Record<string,string> = {
@@ -546,6 +534,7 @@ const Shop = () => {
               three: "from-three-cost-card-dark",
               four: "from-four-cost-card-dark",
               five: "from-five-cost-card-dark",
+              seven: "from-seven-cost-card-dark",
             }
 
             const cardFooterColorTo: Record<string,string> = {
@@ -554,10 +543,16 @@ const Shop = () => {
               three: "to-three-cost-card-light",
               four: "to-four-cost-card-light",
               five: "to-five-cost-card-light",
+              seven: "to-seven-cost-card-light",
             }
 
             const body = (
               <div
+                role="button"
+                tabIndex={0}
+                aria-label={`購買 ${item.name}（${item.tier} 金）`}
+                data-testid="shop-card"
+                onKeyDown={event => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); buyCard(item, index) } }}
                 draggable={false}
                 onMouseDown={(e) => handleMouseDown(e, item, index)}
               >
@@ -571,7 +566,7 @@ const Shop = () => {
                     <img
                       className="w-full aspect-[69/40]"
                       src={`img/champion/${season}/${item.image.full}`}
-                      alt="champion"
+                      alt={item.name}
                     />
                   </div>
                   <div className="absolute top-0 left-0 flex flex-col justify-end pl-1 w-full h-full">

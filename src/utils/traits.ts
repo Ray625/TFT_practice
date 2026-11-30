@@ -1,14 +1,7 @@
-import traitJSON_set13 from "../assets/tft-trait-set13.json"
-import traitJSON_set14 from "../assets/tft-trait-set14.json"
-import traitJSON_set17 from "../assets/tft-trait-set17.json"
+import { traits as traitJSON, sonaBands } from "../data/seasons"
 import { TraitData, SeasonKey, ChampionData } from "../types/shopStoreTypes"
 import { isSummonUnit } from "./boardUnits"
 
-const traitJSON = {
-  set13: traitJSON_set13,
-  set14: traitJSON_set14,
-  set17: traitJSON_set17,
-}
 
 export type TraitEffect = NonNullable<TraitData["data"][string]["effects"]>[number]
 
@@ -40,18 +33,27 @@ const getTraitData = (season: SeasonKey) => traitJSON[season].data as TraitData[
 export const getTraitRows = (
   season: SeasonKey,
   space: (ChampionData | null)[],
+  options: { sonaBand?: string; questTiers?: string[] } = {},
 ): TraitRow[] => {
   const traitData = getTraitData(season)
-  const countedChampions = new Set<string>()
+  const countedChampions = new Map<string, ChampionData>()
   const traitCounts = new Map<string, number>()
 
   space.forEach((champion) => {
-    if (!champion || isSummonUnit(champion) || countedChampions.has(champion.id)) return
+    if (!champion || isSummonUnit(champion)) return
+    const previous = countedChampions.get(champion.id)
+    if (!previous || (champion.star ?? 1) > (previous.star ?? 1)) countedChampions.set(champion.id, champion)
+  })
 
-    countedChampions.add(champion.id)
-    champion.trait.forEach((traitName) => {
+  countedChampions.forEach(champion => {
+    const unitTraits = [...champion.trait]
+    if (season === "set19" && champion.id === "TFT19_sona" && sonaBands.includes(options.sonaBand ?? "")) {
+      unitTraits.push(options.sonaBand!)
+    }
+    new Set(unitTraits).forEach((traitName) => {
       const traitId = `TFT${season.slice(-2)}_${traitName}`
-      traitCounts.set(traitId, (traitCounts.get(traitId) ?? 0) + 1)
+      const increment = traitData[traitId]?.countMode === "stars" ? champion.star ?? 1 : 1
+      traitCounts.set(traitId, (traitCounts.get(traitId) ?? 0) + increment)
     })
   })
 
@@ -61,8 +63,9 @@ export const getTraitRows = (
       if (!trait) return []
 
       const effects = [...(trait.effects ?? [])].sort((a, b) => a.minUnits - b.minUnits)
-      const activeEffect = effects.filter((effect) => count >= effect.minUnits).at(-1) ?? null
-      const nextEffect = effects.find((effect) => count < effect.minUnits) ?? null
+      const enabled = (effect: TraitEffect) => !effect.requiresQuest || options.questTiers?.includes(`${traitId}:${trait.effects!.indexOf(effect)}`)
+      const activeEffect = effects.filter((effect) => count >= effect.minUnits && enabled(effect)).at(-1) ?? null
+      const nextEffect = effects.find((effect) => count < effect.minUnits || !enabled(effect)) ?? null
 
       return [{
         id: trait.id,
@@ -83,10 +86,11 @@ export const getTraitRows = (
 export const getActiveTraitStyleMap = (
   season: SeasonKey,
   space: (ChampionData | null)[],
+  options: { sonaBand?: string; questTiers?: string[] } = {},
 ) => {
   const activeStyleMap = new Map<string, number>()
 
-  getTraitRows(season, space).forEach((row) => {
+  getTraitRows(season, space, options).forEach((row) => {
     if (row.activeEffect) {
       activeStyleMap.set(row.id, row.activeEffect.style)
     }

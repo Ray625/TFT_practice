@@ -3,7 +3,11 @@ import { ChampionData } from "../types/shopStoreTypes"
 export const isSummonUnit = (unit: ChampionData | null | undefined) => Boolean(unit?.isSummon)
 
 export const getDeployableUnitCount = (space: (ChampionData | null)[]) =>
-  space.reduce((count, unit) => (unit && !isSummonUnit(unit) ? count + 1 : count), 0)
+  space.reduce((count, unit) => (unit && !isSummonUnit(unit) ? count + (unit.teamSlots ?? 1) : count), 0)
+
+export const canDeploy = (space: (ChampionData | null)[], unit: ChampionData, level: number, replacing: ChampionData | null = null) =>
+  getDeployableUnitCount(space) + (unit.isSummon ? 0 : unit.teamSlots ?? 1) -
+    (replacing && !replacing.isSummon ? replacing.teamSlots ?? 1 : 0) <= level
 
 export const getBaseBoard = (space: (ChampionData | null)[]) =>
   space.map((unit) => (isSummonUnit(unit) ? null : unit))

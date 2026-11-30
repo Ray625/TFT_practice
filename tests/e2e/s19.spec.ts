@@ -1,0 +1,98 @@
+import { test, expect } from "@playwright/test"
+import { readFileSync } from "node:fs"
+import type { Page } from "@playwright/test"
+const source = JSON.parse(readFileSync(new URL("../../src/assets/tft-source-set19.json", import.meta.url), "utf8")) as { assets: { file: string }[] }
+const errors = new WeakMap<Page, string[]>()
+
+test.beforeEach(async ({ page }) => {
+  errors.set(page, [])
+  page.on("pageerror", error => errors.get(page)!.push(error.message))
+  await page.goto("./")
+})
+test.afterEach(async ({ page }) => { expect(errors.get(page)).toEqual([]) })
+
+test("default S19 renders and all 235 local images decode", async ({ page }) => {
+  await expect(page.getByLabel("賽季", { exact: true })).toHaveValue("set19")
+  await expect(page.getByText("練習用機率／卡池", { exact: false })).toBeVisible()
+  const failures = await page.evaluate(async paths => {
+    return (await Promise.all(paths.map(async path => {
+      const img = new Image()
+      img.src = path.replace(/^public\//, "")
+      try { await img.decode(); return img.naturalWidth > 0 && img.naturalHeight > 0 ? null : path }
+      catch { return path }
+    }))).filter(Boolean)
+  }, source.assets.map(asset => asset.file))
+  expect(failures).toEqual([])
+})
+
+test("unlock, buy seven-cost copies, merge and deploy Sona", async ({ page }) => {
+  await page.getByLabel("初始等級").fill("10")
+  await page.getByLabel("初始金額").fill("100")
+  await page.getByRole("button", { name: "重置版面 (Shift+R)", exact: true }).click()
+  await page.getByText("解鎖與特殊規則設定", { exact: false }).click()
+  await page.getByRole("checkbox", { name: /^Sona/ }).check()
+  await page.getByLabel("Sona 樂團", { exact: false }).selectOption("k-da")
+  await page.getByText("7 費棋子購買區", { exact: true }).click()
+  const buy = page.getByRole("button", { name: "購買 Sona（7 金）", exact: true })
+  await expect(buy).toBeEnabled()
+  for (let count = 0; count < 3; count++) await buy.click()
+  const seat = page.getByLabel("備戰席 Sona", { exact: true })
+  await expect(seat).toHaveCount(1)
+  await seat.hover()
+  await page.keyboard.press("w")
+  await expect(page.getByLabel("備戰席 Sona", { exact: true })).toHaveCount(0)
+  await expect(page.locator('[data-testid^="space-"]').filter({ hasText: "Sona" })).toHaveCount(1)
+  await expect(page.getByText("K/DA", { exact: true }).last()).toBeVisible()
+})
+
+test("normal shop purchase and sale, empty gold rejection, reset", async ({ page }) => {
+  await page.getByLabel("初始金額").fill("100")
+  await page.getByRole("button", { name: "重置版面 (Shift+R)", exact: true }).click()
+  const card = page.getByTestId("shop-card").first()
+  const name = (await card.getAttribute("aria-label"))!.match(/^購買 (.*)（/)![1]
+  await card.click()
+  const bench = page.getByLabel(`備戰席 ${name}`, { exact: true })
+  await expect(bench).toHaveCount(1)
+  await bench.hover()
+  await page.keyboard.press("e")
+  await expect(bench).toHaveCount(0)
+  await page.getByLabel("初始金額").fill("0")
+  await page.getByRole("button", { name: "重置版面 (Shift+R)", exact: true }).click()
+  await page.getByTestId("shop-card").first().click()
+  await expect(page.locator('[aria-label^="備戰席 "]')).toHaveCount(0)
+})
+
+test("season switching keeps old seasons usable and hides S17 boards in S19", async ({ page }) => {
+  const season = page.getByLabel("賽季", { exact: true })
+  for (const key of ["set17", "set14", "set13", "set19"]) {
+    await season.selectOption(key)
+    await expect(season).toHaveValue(key)
+    if (key === "set17") await expect(page.getByText("過渡盤面", { exact: true })).toBeVisible()
+    else await expect(page.getByText("過渡盤面", { exact: true })).toHaveCount(0)
+  }
+  await expect(page.getByLabel("S19 練習設定", { exact: true })).toBeVisible()
+})
+
+test("settings fit mobile viewport and typing does not trigger game hotkeys", async ({ page }) => {
+  await page.getByText("解鎖與特殊規則設定", { exact: false }).click()
+  await page.getByLabel("搜尋棋子", { exact: false }).pressSequentially("gwen")
+  await expect(page.getByRole("checkbox", { name: /^Gwen/ })).toBeVisible()
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1)
+  expect(overflow).toBe(false)
+  const controlsBox = await page.getByLabel("初始等級").boundingBox()
+  expect(controlsBox!.x).toBeGreaterThanOrEqual(0)
+  expect(controlsBox!.x + controlsBox!.width).toBeLessThanOrEqual(page.viewportSize()!.width)
+  await page.screenshot({ path: `test-results/s19-${test.info().project.name}.png`, fullPage: true })
+})
+
+test("native dragging moves a seven-cost from bench to board", async ({ page }, info) => {
+  test.skip(info.project.name === "mobile", "Native HTML drag uses mouse; mobile keyboard placement is covered above")
+  await page.getByText("解鎖與特殊規則設定", { exact: false }).click()
+  await page.getByRole("checkbox", { name: /^Baron Nashor/ }).check()
+  await page.getByText("7 費棋子購買區", { exact: true }).click()
+  await page.getByRole("button", { name: "購買 Baron Nashor（7 金）", exact: true }).click()
+  await expect(page.getByLabel("備戰席 Baron Nashor", { exact: true })).toHaveCSS("border-top-color", "rgb(255, 83, 164)")
+  await page.getByLabel("備戰席 Baron Nashor", { exact: true }).dragTo(page.getByTestId("space-0"))
+  await expect(page.getByTestId("space-0")).toContainText("Baron Nashor")
+  await expect(page.getByText("2/7", { exact: true })).toBeVisible()
+})

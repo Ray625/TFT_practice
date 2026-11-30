@@ -1,6 +1,6 @@
 import { create } from "zustand"
 import { ChampionData } from "../types/shopStoreTypes"
-import { getDeployableUnitCount } from "../utils/boardUnits"
+import { canDeploy } from "../utils/boardUnits"
 import { useShopStore } from "./shopStore"
 
 export type BoardUnit = ChampionData | null
@@ -126,17 +126,13 @@ export const useSiteStore = create<SiteStore>((set, get) => {
           const { space } = get()
           const { level } = useShopStore.getState()
           // 若移至戰區則須考慮戰區卡牌上限，最高和等級相同，只能與戰區卡牌交換，不可放至空格
-          if (space[endIndex] === null) {
-            const spaceCount = getDeployableUnitCount(space)
-
-            if (spaceCount >= level) {
+          if (space[endIndex]?.isSummon || !canDeploy(space, item, level, space[endIndex])) {
               setBlockedSeatIndex(startIndex)
               setTimeout(() => {
                 setBlockedSeatIndex((prev) => (prev === startIndex ? null : prev))
               }, 260)
               setIsDragging(false)
               return
-            }
           }
           set((state) => {
             const newSeat = [...state.seat]
@@ -152,6 +148,11 @@ export const useSiteStore = create<SiteStore>((set, get) => {
       if (startPlace === "space") {
         if (endPlace === "seat") {
           if (item?.isSummon) {
+            setIsDragging(false)
+            return
+          }
+          const { space, seat } = get()
+          if (seat[endIndex] && !canDeploy(space, seat[endIndex], useShopStore.getState().level, item)) {
             setIsDragging(false)
             return
           }

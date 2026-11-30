@@ -1,6 +1,5 @@
-import traitJSON_set13 from "../assets/tft-trait-set13.json"
-import traitJSON_set14 from "../assets/tft-trait-set14.json"
-import traitJSON_set17 from "../assets/tft-trait-set17.json"
+import { costName } from "../data/seasons"
+import { traits as traitJSON } from "../data/seasons"
 import { useMemo } from "react"
 import { useSiteStore } from "../store/siteStore"
 import { useShopStore } from "../store/shopStore"
@@ -16,17 +15,12 @@ interface OneGrid {
   activeTraitStyles: Map<string, number>
 }
 
-const traitJSON = {
-  set13: traitJSON_set13,
-  set14: traitJSON_set14,
-  set17: traitJSON_set17
-}
 
 const OneGrid: React.FC<OneGrid> = ({ cardData, hideStars = false, activeTraitStyles }) => {
   const { season } = useShopStore()
 
   const cost = cardData?.tier
-    ? ["one", "two", "three", "four", "five"][cardData.tier - 1]
+    ? costName(cardData.tier)
     : undefined
 
   return (
@@ -199,10 +193,10 @@ const OneGrid: React.FC<OneGrid> = ({ cardData, hideStars = false, activeTraitSt
 const Space = () => {
   const { space, spaceAnimate, setHoverCard, dragStart, drop, dragOver } = useSiteStore()
   const { setIsDragging } = useShopStore()
-  const { season } = useShopStore()
+  const { season, sonaBand, questTiers } = useShopStore()
   const activeTraitStyles = useMemo(
-    () => getActiveTraitStyleMap(season as SeasonKey, space),
-    [season, space],
+    () => getActiveTraitStyleMap(season as SeasonKey, space, { sonaBand, questTiers }),
+    [season, space, sonaBand, questTiers],
   )
 
   return (
@@ -225,6 +219,7 @@ const Space = () => {
 
               return item ? (
                 <div
+                  data-testid={`space-${boardIndex}`}
                   key={boardIndex}
                   onMouseEnter={() =>
                     setHoverCard({
@@ -252,6 +247,7 @@ const Space = () => {
                 </div>
               ) : (
                   <div
+                    data-testid={`space-${boardIndex}`}
                     key={boardIndex}
                     onDragOver={(e) => dragOver(e)}
                     onDrop={(e) => drop(e, boardIndex, "space")}

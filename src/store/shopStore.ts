@@ -1,11 +1,10 @@
+import { isUnlocked } from "../utils/s19Rules"
+import { champions as champion, poolSize, sonaBands } from "../data/seasons"
 import { create } from "zustand";
-import champion_set13 from "../assets/tft-champion-set13.json";
-import champion_set14 from "../assets/tft-champion-set14.json";
-import champion_set17 from "../assets/tft-champion-set17.json";
 import shopRates from "../assets/tft-shop-drop-rates-data.json";
 import { set17TransitionBoards } from "../data/transitionBoards";
 import { useSiteStore } from "./siteStore";
-import { getDeployableUnitCount } from "../utils/boardUnits";
+import { canDeploy } from "../utils/boardUnits";
 import {
   ChampionData,
   ChampionJSON,
@@ -15,20 +14,10 @@ import {
   SeasonKey,
 } from "../types/shopStoreTypes";
 
-const champion = {
-  set13: champion_set13,
-  set14: champion_set14,
-  set17: champion_set17,
-};
 
-const initializeBanner = (season: SeasonKey): Record<string, ChampionData> => {
-  // 將json資料複製出來，並給角色加上卡池張數，再存於state中備用
-  const championList = { ...champion[season].data } as ChampionJSON["data"];
-  Object.values(championList).forEach((item) => {
-    (item as ChampionData).count = [30, 25, 18, 10, 9, 9][item.tier - 1];
-  });
-  return championList as Record<string, ChampionData>;
-};
+const initializeBanner = (season: SeasonKey): Record<string, ChampionData> =>
+  Object.fromEntries(Object.values(champion[season].data).map(unit =>
+    [unit.id, { ...unit, trait: [...unit.trait], count: poolSize(unit.tier) }]))
 
 const preferredRowsByRange = (range?: number) => {
   if (!range || range <= 1) return [0, 1, 2, 3];
@@ -62,82 +51,33 @@ const shuffle = <T>(items: T[]) => {
   return next;
 };
 
-const rollShopCards = (
+export const rollShopCards = (
   level: number,
   banner: Record<string, ChampionData>,
   playerSide: Record<string, { owned: number }>,
+  season: SeasonKey = "set17",
+  unlockedIds: string[] = [],
 ) => {
-  const costs: number[] = [];
-  const shop: ChampionData[] = [];
-  const tempBanner = { ...banner };
-  const levelRate = shopRates.data.Shop[`${level - 1}`].dropRatesByTier;
-
-  const availableLevels = levelRate.filter((rateTier) =>
-    Object.values(tempBanner).some(
-      (card) => card.tier === rateTier.cost && card.count > 0,
-    ),
-  );
-
-  const totalRate = availableLevels.reduce(
-    (sum, rateTier) => sum + rateTier.rate,
-    0,
-  );
-  const finalRate =
-    totalRate === 100
-      ? levelRate
-      : availableLevels.map((rateTier) => ({
-          cost: rateTier.cost,
-          rate: (rateTier.rate / totalRate) * 100,
-        }));
-
-  for (let i = 0; i < 5; i += 1) {
-    let rateSum = 0;
-    const tierIndex = Math.floor(Math.random() * 100);
-
-    for (const rateTier of finalRate) {
-      rateSum += rateTier.rate;
-      if (tierIndex < rateSum) {
-        costs.push(rateTier.cost);
-        break;
-      }
-    }
+  const nextBanner = { ...banner }
+  const shop: (ChampionData | null)[] = []
+  const rates = shopRates.data.Shop[Math.min(11, Math.max(1, level)) - 1].dropRatesByTier
+  for (let slot = 0; slot < 5; slot++) {
+    const eligible = Object.values(nextBanner).filter(card => card.count > 0 &&
+      (playerSide[card.id]?.owned ?? 0) < 9 &&
+      (season !== "set19" || (card.tier <= 5 && isUnlocked(card, unlockedIds, level))))
+    const availableRates = rates.filter(rate => rate.rate > 0 && eligible.some(card => card.tier === rate.cost))
+    let tierRoll = Math.random() * availableRates.reduce((sum, rate) => sum + rate.rate, 0)
+    const rate = availableRates.find(rate => { tierRoll -= rate.rate; return tierRoll < 0 })
+    if (!rate) { shop.push(null); continue }
+    const candidates = eligible.filter(card => card.tier === rate.cost)
+    let cardRoll = Math.random() * candidates.reduce((sum, card) => sum + card.count, 0)
+    const card = candidates.find(card => { cardRoll -= card.count; return cardRoll < 0 })
+    if (!card) { shop.push(null); continue }
+    nextBanner[card.id] = { ...card, count: card.count - 1 }
+    shop.push({ ...card, star: 1 })
   }
-
-  costs.forEach((cardTier) => {
-    let bannerTotal = 0;
-
-    Object.entries(tempBanner).forEach(([key, cardData]) => {
-      if (cardData.tier === cardTier) {
-        if (playerSide[key]?.owned >= 9) return;
-        bannerTotal += cardData.count;
-      }
-    });
-
-    let cardTotal = 0;
-    const cardIndex = Math.floor(Math.random() * bannerTotal);
-
-    for (const [key, cardData] of Object.entries(tempBanner)) {
-      if (cardData.tier !== cardTier) continue;
-      if (cardData.count === 0) continue;
-      if (playerSide[key]?.owned >= 9) continue;
-      cardTotal += cardData.count;
-
-      if (cardIndex < cardTotal) {
-        tempBanner[key] = {
-          ...tempBanner[key],
-          count: tempBanner[key].count - 1,
-        };
-        shop.push(cardData);
-        break;
-      }
-    }
-  });
-
-  return {
-    banner: tempBanner,
-    shop,
-  };
-};
+  return { banner: nextBanner, shop }
+}
 
 const getCopiesByStar = (star = 1) => [1, 3, 9][star - 1] ?? 1;
 
@@ -430,9 +370,9 @@ export const useShopStore = create<ShopStore>((set, get) => {
     level: 7,
     xp: 0,
     total: 80,
-    season: "set17",
+    season: "set19",
     shopList: Array(5).fill(null),
-    banner: initializeBanner("set17"),
+    banner: initializeBanner("set19"),
     isOutside: false,
     startPosition: { x: 0, y: 0 },
     lastPosition: { x: 0, y: 0 },
@@ -440,10 +380,12 @@ export const useShopStore = create<ShopStore>((set, get) => {
     dragTargetIndex: null,
     isDragging: false,
     lastTransitionBoardId: null,
+    unlockedIds: [], sonaBand: "", questTiers: [],
 
     setLevel: (updater) => {
       set((state) => ({
-        level: typeof updater === "function" ? updater(state.level) : updater,
+        level: Math.min(state.season === "set19" ? 11 : 10, Math.max(1, Math.floor(typeof updater === "function" ? updater(state.level) : updater))),
+        xp: 0,
       }));
     },
 
@@ -456,6 +398,8 @@ export const useShopStore = create<ShopStore>((set, get) => {
     setSeason: (updater: SeasonKey) => {
       set(() => ({
         season: updater,
+        unlockedIds: [], sonaBand: "", questTiers: [], lastTransitionBoardId: null,
+        isDragging: false, dragTargetIndex: null, isOutside: false,
         banner: initializeBanner(updater),
         shopList: Array(5).fill(null),
         level: 8,
@@ -465,11 +409,14 @@ export const useShopStore = create<ShopStore>((set, get) => {
       setSeat(Array(9).fill(null));
       setSpace(Array(28).fill(null));
       setPlayerSide({});
+      setHoverCard(null); setBlockedSeatIndex(null);
+      setSeatAnimate(new Map()); setSpaceAnimate(new Map());
     },
 
     resetRun: (initialLevel: number, initialTotal: number) => {
-      const { season, shopList } = get();
-      const normalizedLevel = Math.min(10, Math.max(1, initialLevel));
+      const { season } = get();
+      const shopList: (ChampionData | null)[] = Array(5).fill(null);
+      const normalizedLevel = Math.min(season === "set19" ? 11 : 10, Math.max(1, Math.floor(initialLevel)));
       const normalizedTotal = Math.min(999, Math.max(0, initialTotal));
       const shouldRefillShop = shopList.every((card) => !card);
       const resetBanner = deductShopCardsFromBanner(
@@ -477,11 +424,12 @@ export const useShopStore = create<ShopStore>((set, get) => {
         shopList,
       );
       const nextShopResult = shouldRefillShop
-        ? rollShopCards(normalizedLevel, resetBanner, {})
+        ? rollShopCards(normalizedLevel, resetBanner, {}, season as SeasonKey, [])
         : null;
 
       set(() => ({
         level: normalizedLevel,
+        unlockedIds: [], sonaBand: "", questTiers: [], lastTransitionBoardId: null,
         xp: 0,
         total: normalizedTotal,
         shopList: shouldRefillShop
@@ -511,13 +459,34 @@ export const useShopStore = create<ShopStore>((set, get) => {
       loadTransitionBoardFromTemplate(templateId);
     },
 
+    setUnlockedIds: (ids) => {
+      if (get().season !== "set19") return;
+      let unlockedIds = [...new Set(ids)].filter(id => champion.set19.data[id]?.unlock);
+      const akalis = unlockedIds.filter(id => id.startsWith("TFT19_akali-"));
+      if (akalis.length > 1) unlockedIds = unlockedIds.filter(id => !id.startsWith("TFT19_akali-") || id === akalis.at(-1));
+      const { shopList, banner, level } = get();
+      let nextBanner = { ...banner };
+      const nextShop = shopList.map(card => {
+        if (!card || isUnlocked(card, unlockedIds, level)) return card;
+        nextBanner = adjustBannerCount(nextBanner, card, 1);
+        return null;
+      });
+      set({ unlockedIds, banner: nextBanner, shopList: nextShop });
+    },
+    setSonaBand: (band) => set({ sonaBand: sonaBands.includes(band) ? band : "" }),
+    setQuestTiers: (tiers) => set({ questTiers: [...new Set(tiers)] }),
+    buySpecialCard: (id) => {
+      const card = get().banner[id];
+      if (card) get().buyCard(card, -1);
+    },
+
     setIsOutside: (updater) => set({ isOutside: updater }),
     setDragTargetIndex: (updater) => set({ dragTargetIndex: updater }),
     setIsDragging: (updater) => set({ isDragging: updater }),
 
     // 刷新商店
     drawCard: () => {
-      const { level, total, shopList, banner } = get();
+      const { level, total, shopList, banner, season, unlockedIds } = get();
       const { playerSide } = useSiteStore.getState();
       const numberTotal = Number(total);
       if (numberTotal < 2) return;
@@ -528,7 +497,7 @@ export const useShopStore = create<ShopStore>((set, get) => {
       shopList.forEach((card) => {
         if (!card) return;
         const key = Object.keys(tempBanner).find(
-          (key) => tempBanner[key].name === card.name,
+          (key) => key === card.id,
         );
         if (key) {
           tempBanner[key] = {
@@ -537,7 +506,7 @@ export const useShopStore = create<ShopStore>((set, get) => {
           };
         }
       });
-      const nextShopResult = rollShopCards(level, tempBanner, playerSide);
+      const nextShopResult = rollShopCards(level, tempBanner, playerSide, season as SeasonKey, unlockedIds);
 
       set({
         banner: nextShopResult.banner,
@@ -576,12 +545,16 @@ export const useShopStore = create<ShopStore>((set, get) => {
 
     // 購買卡牌
     buyCard: (card, index) => {
-      const { total, shopList } = get();
+      const { total, shopList, banner, season, unlockedIds, level } = get();
+      const special = index === -1;
+      if (special ? season !== "set19" || card.tier !== 7 || !banner[card.id] || banner[card.id].count <= 0 || !isUnlocked(card, unlockedIds, level) : shopList[index]?.id !== card.id) return;
+      if (season === "set19" && !isUnlocked(card, unlockedIds, level)) return;
       const { playerSide, setPlayerSide, seat, setSeat } =
         useSiteStore.getState();
       const numberTotal = Number(total);
 
       const cost = card.tier;
+      if ((playerSide[card.id]?.owned ?? 0) >= 9) return;
       if (numberTotal < cost) return;
 
       // 檢查購買後是否升星
@@ -604,6 +577,7 @@ export const useShopStore = create<ShopStore>((set, get) => {
       // 以下開始購買流程，從商店將牌取出
       set({
         shopList: shopList.map((item, i) => (i === index ? null : item)),
+        ...(special ? { banner: { ...banner, [card.id]: { ...banner[card.id], count: banner[card.id].count - 1 } } } : {}),
       });
 
       // 若購買卡牌後可升至二星
@@ -668,7 +642,7 @@ export const useShopStore = create<ShopStore>((set, get) => {
       // 增加卡池該卡牌數量
       if (hoverCard) {
         const key = Object.keys(banner).find(
-          (key) => banner[key].name === hoverCard.cardData.name,
+          (key) => key === hoverCard.cardData.id,
         );
 
         if (key)
@@ -723,10 +697,10 @@ export const useShopStore = create<ShopStore>((set, get) => {
       // 對著備戰區卡牌使用時
       if (hoverCard.place === "seat") {
         // 檢查戰區位置是否已達等級上限(可放置張數與等級相同)
-        const spaceCount = getDeployableUnitCount(space);
+
 
         // 若戰區已滿則return
-        if (spaceCount >= level) {
+        if (!canDeploy(space, hoverCard.cardData, level)) {
           setBlockedSeatIndex(hoverCard.index);
           setTimeout(() => {
             setBlockedSeatIndex((prev) =>

@@ -16,6 +16,9 @@ export interface ChampionData {
   isSummon?: boolean
   summonTraitId?: string
   summonBreakpoint?: number
+  unlock?: { description: string; minLevel: number } | null
+  teamSlots?: number
+  sourceSlug?: string
 }
 
 export interface ChampionJSON {
@@ -38,7 +41,10 @@ export interface TraitData {
         minUnits: number
         maxUnits: number
         style: number
+        requiresQuest?: boolean
+        description?: string
       }[]
+      countMode?: string
     }
   }
 }
@@ -46,7 +52,7 @@ export interface TraitData {
 export type MatchesTuple = ["space" | "seat", number]
 export type MatchesType = MatchesTuple[]
 
-export type SeasonKey = "set13" | "set14" | "set17"
+export type SeasonKey = "set13" | "set14" | "set17" | "set19"
 
 type Updater<T> = T | ((prev: T) => T)
 
@@ -61,6 +67,13 @@ export interface ShopStore {
   dragTargetIndex: number | null
   isDragging: boolean
   lastTransitionBoardId?: string | null
+  unlockedIds: string[]
+  sonaBand: string
+  questTiers: string[]
+  setUnlockedIds: (ids: string[]) => void
+  setSonaBand: (band: string) => void
+  setQuestTiers: (tiers: string[]) => void
+  buySpecialCard: (id: string) => void
 
   setLevel: (updater: Updater<number>) => void
   setTotal: (updater: Updater<number | string>) => void

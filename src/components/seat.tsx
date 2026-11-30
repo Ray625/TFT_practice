@@ -1,3 +1,4 @@
+import { costName } from "../data/seasons"
 import gsap from "gsap"
 import { useEffect, useRef } from "react"
 import { useSiteStore } from "../store/siteStore"
@@ -44,7 +45,7 @@ const Seat = () => {
     <div className="flex flex-row items-center justify-center gap-0.5 w-fit h-fit mx-auto mb-4 border-2 border-bg-black bg-bg-black/30">
       {seat.map((item, index) => {
         let cost = ""
-        if (item && item.tier) cost = ["one", "two", "three", "four", "five"][item.tier - 1]
+        if (item && item.tier) cost = costName(item.tier)
         const levelUpStar = seatAnimate.get(index)
         const isLevelingUp = levelUpStar === 2 || levelUpStar === 3
 
@@ -54,10 +55,12 @@ const Seat = () => {
           three: "border-three-cost-card-light",
           four: "border-four-cost-card-light",
           five: "border-five-cost-card-light",
+              seven: "border-seven-cost-card-light",
         }
 
         return (
           <div
+            data-testid={`seat-${index}`}
             className="w-25.5 h-25.5 bg-seat-bg p-2 hover:opacity-80"
             key={index}
             onDragOver={(e) => dragOver(e)}
@@ -65,6 +68,7 @@ const Seat = () => {
           >
             {item && item.name && (
               <div
+                aria-label={`備戰席 ${item.name}`}
                 ref={(element) => {
                   seatCardRefs.current[index] = element
                 }}

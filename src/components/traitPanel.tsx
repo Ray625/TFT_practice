@@ -1,7 +1,4 @@
 import { useMemo, useState } from "react"
-import traitJSON_set13 from "../assets/tft-trait-set13.json"
-import traitJSON_set14 from "../assets/tft-trait-set14.json"
-import traitJSON_set17 from "../assets/tft-trait-set17.json"
 import traitDescJSON_set17 from "../assets/tft-trait-desc-set17.json"
 import { useShopStore } from "../store/shopStore"
 import { useSiteStore } from "../store/siteStore"
@@ -10,13 +7,7 @@ import { getDeployableUnitCount } from "../utils/boardUnits"
 import { activeTraitRowStyles, getTraitRows } from "../utils/traits"
 import { formatTraitDescription } from "../utils/traitDescription"
 
-const traitJSON = {
-  set13: traitJSON_set13,
-  set14: traitJSON_set14,
-  set17: traitJSON_set17,
-}
-
-const traitDescriptions = {
+const traitDescriptions: Record<string, Record<string, { desc: string; effects: Parameters<typeof formatTraitDescription>[1] }>> = {
   set17: traitDescJSON_set17.data,
 }
 

@@ -328,7 +328,7 @@ export const useShopStore = create<ShopStore>((set, get) => {
     );
 
     const boardUnits = template.unitIds
-      .map((unitId) => {
+      .map((unitId): ChampionData | null => {
         const championData = seasonChampions[unitId];
         if (!championData) return null;
 

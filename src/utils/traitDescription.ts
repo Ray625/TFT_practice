@@ -2,7 +2,7 @@ type TraitEffectLike = {
   minUnits: number
   maxUnits: number
   style: number
-  variables?: Record<string, number | string | null>
+  variables?: Record<string, number | string | null | undefined>
 }
 
 const formatValue = (value: number | string | null | undefined, multiplier = 1) => {
@@ -19,7 +19,7 @@ const formatValue = (value: number | string | null | undefined, multiplier = 1) 
 
 const replaceTemplateVars = (
   text: string,
-  variables: Record<string, number | string | null> = {},
+  variables: Record<string, number | string | null | undefined> = {},
   fallbackMinUnits?: number,
 ) =>
   text.replace(/@([^@]+?)@/g, (_, rawToken: string) => {

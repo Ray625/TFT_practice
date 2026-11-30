@@ -13,9 +13,9 @@ import LevelUpHint from "./levelUpHint"
 import { useShopStore } from "../store/shopStore"
 import { useSiteStore } from "../store/siteStore"
 import { TraitData, SeasonKey } from "../types/shopStoreTypes"
-import { ChampionData } from "../types/shopStoreTypes"
+import { ChampionData, ChampionJSON } from "../types/shopStoreTypes"
 
-const champion = {
+const champion: Record<SeasonKey, ChampionJSON> = {
   set13: champion_set13,
   set14: champion_set14,
   set17: champion_set17

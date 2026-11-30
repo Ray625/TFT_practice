@@ -1,0 +1,83 @@
+{
+  "season": "set19",
+  "checkedAt": "2026-11-30T08:13:16.260Z",
+  "readyBranches": [],
+  "sources": [
+    {
+      "branch": "pbe",
+      "locale": "zh_tw",
+      "url": "https://raw.communitydragon.org/pbe/cdragon/tft/zh_tw.json",
+      "sha256": "adff307401df99975d49638c4d85065a2c5e2848c76c8bfa6cabf3bd05de76db",
+      "availableSets": [
+        "1",
+        "3",
+        "7",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "ready": false,
+      "error": "Set 19 unavailable; available sets: 1, 3, 7, 13, 14, 15, 16, 17, 18"
+    },
+    {
+      "branch": "pbe",
+      "locale": "en_us",
+      "url": "https://raw.communitydragon.org/pbe/cdragon/tft/en_us.json",
+      "sha256": "caed07e9b1602557b8bce09ed2c80a29d67a1d3fa83c676d85592a52b11c3a9e",
+      "availableSets": [
+        "1",
+        "3",
+        "7",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "ready": false,
+      "error": "Set 19 unavailable; available sets: 1, 3, 7, 13, 14, 15, 16, 17, 18"
+    },
+    {
+      "branch": "latest",
+      "locale": "zh_tw",
+      "url": "https://raw.communitydragon.org/latest/cdragon/tft/zh_tw.json",
+      "sha256": "adff307401df99975d49638c4d85065a2c5e2848c76c8bfa6cabf3bd05de76db",
+      "availableSets": [
+        "1",
+        "3",
+        "7",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "ready": false,
+      "error": "Set 19 unavailable; available sets: 1, 3, 7, 13, 14, 15, 16, 17, 18"
+    },
+    {
+      "branch": "latest",
+      "locale": "en_us",
+      "url": "https://raw.communitydragon.org/latest/cdragon/tft/en_us.json",
+      "sha256": "caed07e9b1602557b8bce09ed2c80a29d67a1d3fa83c676d85592a52b11c3a9e",
+      "availableSets": [
+        "1",
+        "3",
+        "7",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "ready": false,
+      "error": "Set 19 unavailable; available sets: 1, 3, 7, 13, 14, 15, 16, 17, 18"
+    }
+  ]
+}

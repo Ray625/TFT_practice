@@ -12,6 +12,9 @@
     "update:tft": "node scripts/update-tft-assets.mjs",
     "check:tft-source": "node scripts/check-tft-source.mjs",
     "test:source": "node --test scripts/check-tft-source.test.mjs",
+    "typecheck": "tsc -b",
+    "update:s19": "node scripts/import-s19.mjs",
+    "test:data": "node --test scripts/check-tft-source.test.mjs scripts/import-s19.test.mjs",
     "preddeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },

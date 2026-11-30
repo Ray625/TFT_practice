@@ -1,0 +1,1905 @@
+{
+  "provider": "TFT Ninja",
+  "locale": "en",
+  "version": "19.1.0.6018196",
+  "importedAt": "2026-11-30T09:16:15.946Z",
+  "idConvention": "TFT19_ + source slug (local ID, not Riot API name)",
+  "champions": 94,
+  "traits": 47,
+  "images": 235,
+  "locked": 36,
+  "sources": [
+    {
+      "url": "https://tft.ninja/sets/19/traits",
+      "snapshot": "docs/s19-source-snapshot/traits.html",
+      "sha256": "735f65805ff6e581e821a80240fa03063d00968098f69e51480c8663369ad767"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units",
+      "snapshot": "docs/s19-source-snapshot/units.html",
+      "sha256": "ce261f86e034fe1d9b7ac129fa5107e6177ecd387983589189abb4730c875131"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/ahri",
+      "snapshot": "docs/s19-source-snapshot/ahri.html",
+      "sha256": "80b8cf9a1c755560358053a56e92b4e4de8a6706d978252fc14025aac12afd96"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/akali-k-da",
+      "snapshot": "docs/s19-source-snapshot/akali-k-da.html",
+      "sha256": "c5295f57c580e8497070da517a3b2fed7a4c917ce22ade299719bcb641ad6856"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/akali-true-damage",
+      "snapshot": "docs/s19-source-snapshot/akali-true-damage.html",
+      "sha256": "6cd56dd3d7a44e0f0efebe95bdb835ec12759228e00cc9a8aa354c63e069ad1d"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/alistar",
+      "snapshot": "docs/s19-source-snapshot/alistar.html",
+      "sha256": "785e9592a0e6b1d70de2c6cf74b765ebc7802a511eb7d790e2420ebf87d6b6f2"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/alune",
+      "snapshot": "docs/s19-source-snapshot/alune.html",
+      "sha256": "d7116830924a810e9c73992cc5e5e9b28be4e3750b7408ae1e3bb16a0c962761"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/amumu",
+      "snapshot": "docs/s19-source-snapshot/amumu.html",
+      "sha256": "2d35dcda19f949635296a09178e78fdfb303ee113073c19c3cd08dc2dff63917"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/annie",
+      "snapshot": "docs/s19-source-snapshot/annie.html",
+      "sha256": "e715ebe22dacd3d5c36348cc9952eda5de9dcbfe005c90b1ae44b60936287153"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/aphelios",
+      "snapshot": "docs/s19-source-snapshot/aphelios.html",
+      "sha256": "ff327e3a3ee030982b19dc1f99155275866d1a8890f7200565f12ae16c1337ce"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/ashe",
+      "snapshot": "docs/s19-source-snapshot/ashe.html",
+      "sha256": "1969d5fbcf1b6773a421d5e54e0709a7a5b12c50967114b88b6953f5387260dd"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/aurora",
+      "snapshot": "docs/s19-source-snapshot/aurora.html",
+      "sha256": "aac81a4a9075dd0774641120ad57028a64cbda9105f9c9b60e58415bd738e889"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/bard",
+      "snapshot": "docs/s19-source-snapshot/bard.html",
+      "sha256": "ac4e4ef6ef2c3fb07b3fd071e30a3bb3ca0d702e0ba9ee0cb3af9dadb9ce1561"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/baron-nashor",
+      "snapshot": "docs/s19-source-snapshot/baron-nashor.html",
+      "sha256": "1a67456cd5e9974efe50386575323e4327c891f1088b88ed6671e639eb2d27c2"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/braum",
+      "snapshot": "docs/s19-source-snapshot/braum.html",
+      "sha256": "7b255e9e6356ece7cfe955975380b641500d1cd2750a8cbccff7c1310e0bf71d"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/briar",
+      "snapshot": "docs/s19-source-snapshot/briar.html",
+      "sha256": "434b9987e34ce462ca04eeabb264afef93aedc092ac03ae7838c3914735e2e18"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/camille",
+      "snapshot": "docs/s19-source-snapshot/camille.html",
+      "sha256": "56056a31de92a52f887db7337171801dd4beaeeb3911df292c03d0ed4af865cb"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/dr-mundo",
+      "snapshot": "docs/s19-source-snapshot/dr-mundo.html",
+      "sha256": "5c7753ff1c2100859edf6cec4c21b0d6c50faff65defd802cc8e1c2ffef4e138"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/draven",
+      "snapshot": "docs/s19-source-snapshot/draven.html",
+      "sha256": "a1945590be54d1460333b5a89be537242a1215a972590f8c1d8c50c2f0b0963e"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/ekko",
+      "snapshot": "docs/s19-source-snapshot/ekko.html",
+      "sha256": "81fe3bd3830ec217a49e579c045d4ef72a75ab7684ce680506911ea77bf28593"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/elise",
+      "snapshot": "docs/s19-source-snapshot/elise.html",
+      "sha256": "3f9036eb5db32904045706841296f9db51e8c328bc468bc6ee722c71249f9fd4"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/evelynn",
+      "snapshot": "docs/s19-source-snapshot/evelynn.html",
+      "sha256": "488630058f7980bf9a4bda28891c84a4cba8bb70aa20959a545c0988681b4965"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/ezreal",
+      "snapshot": "docs/s19-source-snapshot/ezreal.html",
+      "sha256": "dcf25d98f958507b04fc51f50b60ac1f12322d97486fa947ce432f3df4bc1998"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/galio",
+      "snapshot": "docs/s19-source-snapshot/galio.html",
+      "sha256": "dd78a9f28eeb223b21a2b472e9630879ab1e794e4894fe7bb6614b4e4570e7c2"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/garen",
+      "snapshot": "docs/s19-source-snapshot/garen.html",
+      "sha256": "ad9eb21ad4cb20bd478a3b82285834da64f66d9e6f8f95887250ffbb99d30923"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/gnar",
+      "snapshot": "docs/s19-source-snapshot/gnar.html",
+      "sha256": "53a00ccb817e40e15c050d9ba97d09195c773fbe4a6333f9ff9dd353c118a074"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/gragas",
+      "snapshot": "docs/s19-source-snapshot/gragas.html",
+      "sha256": "3bff327d3cc5e764a741297b12de4e914f3778edbd2dff610b34c7e5849eac0b"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/graves",
+      "snapshot": "docs/s19-source-snapshot/graves.html",
+      "sha256": "10dbf57204b25be8ed3f716e1911be0925d733b0912d902481fcd4d32312b388"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/gwen",
+      "snapshot": "docs/s19-source-snapshot/gwen.html",
+      "sha256": "815cc470fd114af9d4fea0696c5b99caa5a7776d940244879913ffb8cce8f8a1"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/illaoi",
+      "snapshot": "docs/s19-source-snapshot/illaoi.html",
+      "sha256": "665b2c67545cf744fbda6674d51a3821ae7996f6075247313ba92cf8c09c87df"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/janna",
+      "snapshot": "docs/s19-source-snapshot/janna.html",
+      "sha256": "bd33ff1944ffe63c0fbf596d9fee40cbbf60488f1d8fe0ccd08e22367303a797"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/jax",
+      "snapshot": "docs/s19-source-snapshot/jax.html",
+      "sha256": "5fb37f039ee96bebf1176c1a8ac56a08772eb6b897293af419b8df6137377829"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/jhin",
+      "snapshot": "docs/s19-source-snapshot/jhin.html",
+      "sha256": "3df980390efbb51205662054da9d6532ccb8a0a3dbc13d8956dbee0673eab09a"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/jinx",
+      "snapshot": "docs/s19-source-snapshot/jinx.html",
+      "sha256": "b51ad6283e4bcfddc759a85306f1852b7ad394e7cccfc0f506ca3cc8d44f2cfc"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/k-sante",
+      "snapshot": "docs/s19-source-snapshot/k-sante.html",
+      "sha256": "110a70a5223a12d7a0fe2bee71789f92639b487b624929e7073912a7a667b739"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/kai-sa",
+      "snapshot": "docs/s19-source-snapshot/kai-sa.html",
+      "sha256": "82984e6841229d526fd9404f35938ef4d8c4d207b2f1b6b759b68b0b739c0a10"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/karthus",
+      "snapshot": "docs/s19-source-snapshot/karthus.html",
+      "sha256": "023456820d62e4e3f6ebd69a80920158e894723414c55c0250972ac4b0830b12"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/katarina",
+      "snapshot": "docs/s19-source-snapshot/katarina.html",
+      "sha256": "a0c778efe8dda777ca21663b1b4e1a610311d3af25b171c4e3d6e943c852ff28"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/kayle",
+      "snapshot": "docs/s19-source-snapshot/kayle.html",
+      "sha256": "bbd73aea6683ba3efa4c1cb009180fe4a549ccef0aa0aa3c69ddbf40a79a18bb"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/kayn",
+      "snapshot": "docs/s19-source-snapshot/kayn.html",
+      "sha256": "0c7d60e510ec9e8e0fe9ee5091fc2dcc156ab8b5628206e2a0125cef34710df4"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/kennen",
+      "snapshot": "docs/s19-source-snapshot/kennen.html",
+      "sha256": "f9a6c60476d231bcb5a490482ed7d0c55e16d468c8701278280b008c5d52fc02"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/kobuko",
+      "snapshot": "docs/s19-source-snapshot/kobuko.html",
+      "sha256": "f5f8c95ce575acc3e42c59b0ae38fde4a0c00d10bf3b55d1fe019074b0d5f552"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/lee-sin",
+      "snapshot": "docs/s19-source-snapshot/lee-sin.html",
+      "sha256": "4886eaf57827f77513003b6f0cbe1db3802f24a8ae3693b2a12c03e2131633a5"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/leona",
+      "snapshot": "docs/s19-source-snapshot/leona.html",
+      "sha256": "94b8dcf28bc33dd40355baa8d85837b8b4be4e2b1ca8cee509e235fcc7e5885f"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/lillia",
+      "snapshot": "docs/s19-source-snapshot/lillia.html",
+      "sha256": "5d98bd3d0788bdfaaa1d7c0908e960c5700b4818e4fb8743d3ae9d76e66c35d9"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/locke",
+      "snapshot": "docs/s19-source-snapshot/locke.html",
+      "sha256": "1b2908a5523b4ed87403faba6bbfa1904e18157efc9a984252f58dcbaebd9ec2"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/lucian",
+      "snapshot": "docs/s19-source-snapshot/lucian.html",
+      "sha256": "cc942ac41970068fb282ce96e901d3811a6f1b6a569912645505a82040047737"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/lulu",
+      "snapshot": "docs/s19-source-snapshot/lulu.html",
+      "sha256": "f1a9045124f57972024eafd4c81fc7f326ae46b13cace8aa2f692aac7f5786d1"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/lux",
+      "snapshot": "docs/s19-source-snapshot/lux.html",
+      "sha256": "58ae4f8460fdb0e190a4d97f5a4ca56cb7cb3a948062edec087d40078e7fb7ea"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/malzahar",
+      "snapshot": "docs/s19-source-snapshot/malzahar.html",
+      "sha256": "8171fcd9eb870f4a2728f04023e42907ad3351ca3660c8885df384225f8aa956"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/mel",
+      "snapshot": "docs/s19-source-snapshot/mel.html",
+      "sha256": "e498b5cc4738b325090a9660913a8eb681da8d25691310de05d524e5f8837cb1"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/miss-fortune",
+      "snapshot": "docs/s19-source-snapshot/miss-fortune.html",
+      "sha256": "f54cf954b1210978c3bcdf6e4b9132620a2603ed8fa0cce98c7b626cb6a04a47"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/mordekaiser",
+      "snapshot": "docs/s19-source-snapshot/mordekaiser.html",
+      "sha256": "c9bf068ff6b5904974be751d0ace00b6fd3365d938ac542cb2e0f5f1d9e4f1c7"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/nasus",
+      "snapshot": "docs/s19-source-snapshot/nasus.html",
+      "sha256": "35b61a801a0e30a9e597198d8b3776f2cc128550ecca1570515184727331981d"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/neeko",
+      "snapshot": "docs/s19-source-snapshot/neeko.html",
+      "sha256": "cb06495b1068d8dfcc4287d25fe32432abc52cd1d07396e6724e768baa3afca4"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/nidalee",
+      "snapshot": "docs/s19-source-snapshot/nidalee.html",
+      "sha256": "893819fb608f0ac6503ae0cf74b4a336ff3b0aaa240d1f38738d290e81c28ddf"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/nunu-and-willump",
+      "snapshot": "docs/s19-source-snapshot/nunu-and-willump.html",
+      "sha256": "d180f14476f95c4a9850c7bee6f612c9ecb6296a5063d243020f0b8b45fe4da3"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/olaf",
+      "snapshot": "docs/s19-source-snapshot/olaf.html",
+      "sha256": "7346496c36cef091fbc095e571999d8c68f8c2c2482c27606252c891ef123057"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/pyke",
+      "snapshot": "docs/s19-source-snapshot/pyke.html",
+      "sha256": "4696dc34b1a1438c0d62ac62ffd0afcd61ef754a639a1f5173038b70e7ed1a01"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/qiyana",
+      "snapshot": "docs/s19-source-snapshot/qiyana.html",
+      "sha256": "a5f3dd4603000f2bc413410a5bf935d8be5ec63d4985a7a8438229a23c178039"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/rakan",
+      "snapshot": "docs/s19-source-snapshot/rakan.html",
+      "sha256": "f41ff2d36e32e16cd8dba64a93fe2f7fb8f5ef6b9b3d679aae2a7b72c0c8d159"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/rell",
+      "snapshot": "docs/s19-source-snapshot/rell.html",
+      "sha256": "3575d145b4662bef2ab56d828b3cec49f5403561de758dafaf74d69db7519625"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/renata-glasc",
+      "snapshot": "docs/s19-source-snapshot/renata-glasc.html",
+      "sha256": "e027ea4565e7c737162db1ffccf192075d657f112f8d0532d76e811d5f9e4340"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/renekton",
+      "snapshot": "docs/s19-source-snapshot/renekton.html",
+      "sha256": "6ca3c58ecae9012738c173b9ee04439a0aead3b22683456d3801f48390e47f43"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/samira",
+      "snapshot": "docs/s19-source-snapshot/samira.html",
+      "sha256": "dcd95772faa0aaf1371ff0db93c17aa5619213e3ff0db2bf2421db3bfdee23ac"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/senna",
+      "snapshot": "docs/s19-source-snapshot/senna.html",
+      "sha256": "1a51c36af59e4d38d6864b28640f9856a2c2501ebbc9401c67134447b2583477"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/seraphine",
+      "snapshot": "docs/s19-source-snapshot/seraphine.html",
+      "sha256": "4c1114eb3a5f67bed7086f6ab3d85892095e1b009255d8af6b5eca3364b060a1"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/sett",
+      "snapshot": "docs/s19-source-snapshot/sett.html",
+      "sha256": "d0c80bd8a1e6db77ae3816297ffa50f05871b1fed045e7cd8f714b0efcefffdc"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/shyvana",
+      "snapshot": "docs/s19-source-snapshot/shyvana.html",
+      "sha256": "f659ef8075040875cbaff0c0327bbe004ff797333b73d4391a584092b8ad214d"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/smeech",
+      "snapshot": "docs/s19-source-snapshot/smeech.html",
+      "sha256": "b5be641f2f606cd91cd7ca1fe124a79471be2e6c6a8d741e2735a79ee7e23059"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/sona",
+      "snapshot": "docs/s19-source-snapshot/sona.html",
+      "sha256": "eccd62e4e2756b159d6d075b5daf049f0884e3749aab2c05e83ad41dba57de4a"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/swain",
+      "snapshot": "docs/s19-source-snapshot/swain.html",
+      "sha256": "feb96895ebe552ac31050a6aa9cbbc1bbaa0c168ad5b4f055d512cf64f730544"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/syndra",
+      "snapshot": "docs/s19-source-snapshot/syndra.html",
+      "sha256": "4c93aafb8e58576ad57bd7906b11f02712a05953ef228c80c4ec80227326ecc8"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/taliyah",
+      "snapshot": "docs/s19-source-snapshot/taliyah.html",
+      "sha256": "63c0caafc2060a4adecf6da73eabc576099fe701e7bb85ade7846ecc397ccb79"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/taric",
+      "snapshot": "docs/s19-source-snapshot/taric.html",
+      "sha256": "998e36148a9d53cb683625fc908506ce7a7410fd2099bf2d02b092c3b0fc3ed2"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/teemo",
+      "snapshot": "docs/s19-source-snapshot/teemo.html",
+      "sha256": "9b07e440071172390abfbea3a15a1a141a18b6269b76713a15f91fae7b03a4d8"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/thresh",
+      "snapshot": "docs/s19-source-snapshot/thresh.html",
+      "sha256": "216936cce0ec56eb247120d7221e4d2039e14f01b187eb1937c10f6815e29db2"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/tibbers",
+      "snapshot": "docs/s19-source-snapshot/tibbers.html",
+      "sha256": "696342401741db7f16d70de171bac668b91abddc8c874f3a86ae8c07de70ab6b"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/tristana",
+      "snapshot": "docs/s19-source-snapshot/tristana.html",
+      "sha256": "5a763a7489edc2b38f7632e932a9cf31a8a9a2f0b2bfd29f49f546f8a22077ad"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/twisted-fate",
+      "snapshot": "docs/s19-source-snapshot/twisted-fate.html",
+      "sha256": "91018507c3910d23e55f1fd313a964dbe7f6fe6c48f8a4675469aa57b119296f"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/varus",
+      "snapshot": "docs/s19-source-snapshot/varus.html",
+      "sha256": "8b139b646c70fb53fd7c3950d91e2d5b286feca0b0e45a8948a62bd86d7bd8a9"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/vayne",
+      "snapshot": "docs/s19-source-snapshot/vayne.html",
+      "sha256": "ee2543c7f16a311e179859afb7a624bd8f0724bd831a1ec924f92b92da86733e"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/vi",
+      "snapshot": "docs/s19-source-snapshot/vi.html",
+      "sha256": "5bc62fc43449b08a54b75b4ccedf6e0b6112ad336ec863541b6b07658b2aecef"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/viego",
+      "snapshot": "docs/s19-source-snapshot/viego.html",
+      "sha256": "d0c02e192a7ac8d34b7c783f11a87ce940cd4eed379262465e8e7c2ee28f9e2a"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/vladimir",
+      "snapshot": "docs/s19-source-snapshot/vladimir.html",
+      "sha256": "701c1daff6dca7a6bab0a6f819e962cb012fdac3b338afb92e4456d940042fc4"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/wukong",
+      "snapshot": "docs/s19-source-snapshot/wukong.html",
+      "sha256": "77f45fb1fd13a6b6bf722612d3b4408f58a5b4269d00edab5d211799a47707fe"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/xayah",
+      "snapshot": "docs/s19-source-snapshot/xayah.html",
+      "sha256": "17525f7d332bc63ce3dfb052cfde95b3c15254dd2bdeea5778ef8d2a46d32728"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/yasuo",
+      "snapshot": "docs/s19-source-snapshot/yasuo.html",
+      "sha256": "8558742903e63a50748f9119b0a4f16a58e4333bac842fd9d3c8899ca56cacec"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/yone",
+      "snapshot": "docs/s19-source-snapshot/yone.html",
+      "sha256": "f17b00c0737d52ee809bbdf85c7b1abf7f1f2c82fc4f72d99cf3e957ce5542df"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/yorick",
+      "snapshot": "docs/s19-source-snapshot/yorick.html",
+      "sha256": "3bc228551c930da93c5d815f021982f01f2c43b4acd32bc71c4cb59d0094f86e"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/yunara",
+      "snapshot": "docs/s19-source-snapshot/yunara.html",
+      "sha256": "c9e20d32459e809a96547db05d895f20c04cded03a62e7930df828bc88bb6687"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/yuumi",
+      "snapshot": "docs/s19-source-snapshot/yuumi.html",
+      "sha256": "9bb2e6c298c014b19d5e8a0de82a83311aba0526e5658021449e95f42e4d1fe7"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/zac",
+      "snapshot": "docs/s19-source-snapshot/zac.html",
+      "sha256": "4bceb7fa825532900ffe5a5666b2ed7ed52dbc3e219712083d98af60103165c5"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/zeri",
+      "snapshot": "docs/s19-source-snapshot/zeri.html",
+      "sha256": "17ce56ff742261d9b8266e61a942085f4454dededca709708cc9cc9ac53fb570"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/ziggs",
+      "snapshot": "docs/s19-source-snapshot/ziggs.html",
+      "sha256": "e365387f4f49da4bd5520f553a41de4642cebc5a93239fc1896d6692d06d683e"
+    },
+    {
+      "url": "https://tft.ninja/sets/19/units/zoe",
+      "snapshot": "docs/s19-source-snapshot/zoe.html",
+      "sha256": "3835a427b92f586d0eadff8fa71f729574b746a98d1ca3adbd768ac143e0318b"
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/ahri.webp",
+      "file": "public/img/champion/set19/ahri.webp",
+      "sha256": "7f247e8311dd92d0f71ee1b1332e46e0062097f1dff741c5dd0b2c7835755abb",
+      "bytes": 20784
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/akali-k-da.webp",
+      "file": "public/img/champion/set19/akali-k-da.webp",
+      "sha256": "532805aa354b644ede17c291ba7940bd54d380a22405170cf49dc296d2ace2df",
+      "bytes": 29908
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/akali-true-damage.webp",
+      "file": "public/img/champion/set19/akali-true-damage.webp",
+      "sha256": "f8dd384c5ca8e86fd0cc26aec6afbd7db544d3e6995acb161d43822c5d880842",
+      "bytes": 25546
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/alistar.webp",
+      "file": "public/img/champion/set19/alistar.webp",
+      "sha256": "5a5df726c4c066aac8da35713cb634c3fff00322ae5eba46a76e06a8a4299fa0",
+      "bytes": 24386
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/alune.webp",
+      "file": "public/img/champion/set19/alune.webp",
+      "sha256": "111d7c6f53c80e14d3b441ae3b21949dea7d4397b68aa2e5b533a7414cc112cb",
+      "bytes": 24494
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/amumu.webp",
+      "file": "public/img/champion/set19/amumu.webp",
+      "sha256": "c6b882becd8fc4cd2eff32f42fefcea8204708c637be71559e26834556bb671e",
+      "bytes": 22354
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/annie.webp",
+      "file": "public/img/champion/set19/annie.webp",
+      "sha256": "2b74aec142ebe881d1eef9fdccf19f284a774797ac83ee63a30da40ae680f498",
+      "bytes": 16064
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/aphelios.webp",
+      "file": "public/img/champion/set19/aphelios.webp",
+      "sha256": "6cbfb6dd21e869c84cb9da4110593cab7b49b666d436f187bf31e8c069df2b4d",
+      "bytes": 24368
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/ashe.webp",
+      "file": "public/img/champion/set19/ashe.webp",
+      "sha256": "d6f6798f65c336b45c57b8f9446b9fb2ddaf573a8401281193b9f3aa4f9aeb16",
+      "bytes": 20438
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/aurora.webp",
+      "file": "public/img/champion/set19/aurora.webp",
+      "sha256": "6216d844ea0fab2265a37feaaa88757b008cc99a25cc9256c4666af14e4636a7",
+      "bytes": 20954
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/bard.webp",
+      "file": "public/img/champion/set19/bard.webp",
+      "sha256": "d1d228babd879f8f8cda4058e07c95c45d5d8278c2a601da6d4134e182027a7c",
+      "bytes": 30926
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/baron-nashor.webp",
+      "file": "public/img/champion/set19/baron-nashor.webp",
+      "sha256": "088d73792811f09c02bd3cc41114b84eeb6ce3d0859499f4d7d66a93a2151871",
+      "bytes": 13748
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/braum.webp",
+      "file": "public/img/champion/set19/braum.webp",
+      "sha256": "b5a3fe7a639924ca6295183fd0902b360440d958d526ca5a076042cd5d258c77",
+      "bytes": 19674
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/briar.webp",
+      "file": "public/img/champion/set19/briar.webp",
+      "sha256": "eacf64457c90ca401b6da14a2e599c920e66c3f2558951515f45674f0f045c27",
+      "bytes": 24462
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/camille.webp",
+      "file": "public/img/champion/set19/camille.webp",
+      "sha256": "51a441214cebd91ef5512963bf780105a009ed35f24a142d1121aa1a92203cb1",
+      "bytes": 21166
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/dr-mundo.webp",
+      "file": "public/img/champion/set19/dr-mundo.webp",
+      "sha256": "bd1466301ce5bd50d7439978f6e17023160862cbe8a17915f6f55102f1483412",
+      "bytes": 14370
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/draven.webp",
+      "file": "public/img/champion/set19/draven.webp",
+      "sha256": "c5c5e698fa9fb2c5cc5fdb41fc3a85e24b70d7d9694c69d186cf9c3cf179a54f",
+      "bytes": 23438
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/ekko.webp",
+      "file": "public/img/champion/set19/ekko.webp",
+      "sha256": "2e419a9cb1662f8de6a6fdff5076d3541a388835ae500713928d57c6659790ba",
+      "bytes": 28686
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/elise.webp",
+      "file": "public/img/champion/set19/elise.webp",
+      "sha256": "cd5ac0dd5049021f65512a85257b030f3615fa92e0c04614d0979a1ea9a240e1",
+      "bytes": 25116
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/evelynn.webp",
+      "file": "public/img/champion/set19/evelynn.webp",
+      "sha256": "98baa2883298d9cefb0d38cfe1fc170f6423cd364972a295098a5640d4470c45",
+      "bytes": 14890
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/ezreal.webp",
+      "file": "public/img/champion/set19/ezreal.webp",
+      "sha256": "934fd8decaee50a966406594165a6f4875fc072cc41ce1ce4bf188989946542f",
+      "bytes": 24286
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/galio.webp",
+      "file": "public/img/champion/set19/galio.webp",
+      "sha256": "0592caa6da873afb2622ef3fb5cac92ad67f3d18e187ea404792606c2ebfe5ec",
+      "bytes": 21312
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/garen.webp",
+      "file": "public/img/champion/set19/garen.webp",
+      "sha256": "b00e7bc2fb4b056b05e349b136775b4f1fa70848776cde3572f705fe412eec39",
+      "bytes": 17212
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/gnar.webp",
+      "file": "public/img/champion/set19/gnar.webp",
+      "sha256": "0ae28e945e29fcec2ced663fa9d60b7e013bb71376eb5187ccc4260778a1772a",
+      "bytes": 16112
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/gragas.webp",
+      "file": "public/img/champion/set19/gragas.webp",
+      "sha256": "4af8156aede990056f191fd60480f1b5d8736ef4339853266b292265d6ce951c",
+      "bytes": 18976
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/graves.webp",
+      "file": "public/img/champion/set19/graves.webp",
+      "sha256": "7a16d29c9a5b86553807649276e0fc8b3ab3c56014cdc0439aa192d1b2f014f3",
+      "bytes": 13998
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/gwen.webp",
+      "file": "public/img/champion/set19/gwen.webp",
+      "sha256": "bce3031806765953157378f5c503d35fb682be86aada4812a7cc819f5f7ba90f",
+      "bytes": 29470
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/illaoi.webp",
+      "file": "public/img/champion/set19/illaoi.webp",
+      "sha256": "015c735f5e7c4506ace5210c6ae2c71dce7cb941d434be2ec393273849776ea0",
+      "bytes": 29040
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/janna.webp",
+      "file": "public/img/champion/set19/janna.webp",
+      "sha256": "9482f4a00576839ba846790a64633b25a818c6dacb7cafc296d2c6e6d296818c",
+      "bytes": 24604
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/jax.webp",
+      "file": "public/img/champion/set19/jax.webp",
+      "sha256": "ef353c3e75b9bd8333883ae5b81d14dcb87b6e2a919819dc2e4638801703b46c",
+      "bytes": 21176
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/jhin.webp",
+      "file": "public/img/champion/set19/jhin.webp",
+      "sha256": "32dcd81727b1a01626fa8b625cae90357025d71f89dc22e27c2761fdedc07455",
+      "bytes": 23874
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/jinx.webp",
+      "file": "public/img/champion/set19/jinx.webp",
+      "sha256": "cf82c459dc38ce40319a9430c6fc91dbba5235faae01ec60ee07aee22b83e00d",
+      "bytes": 28704
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/k-sante.webp",
+      "file": "public/img/champion/set19/k-sante.webp",
+      "sha256": "c40b98bba3438f921e52bee4ef8f4c4ea23ea7b0ec62c14e80da299743c14c27",
+      "bytes": 26012
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/kai-sa.webp",
+      "file": "public/img/champion/set19/kai-sa.webp",
+      "sha256": "329f7caf213536d1131b532c94d9374857fb9aadf6c722eef38f4609e54aeed1",
+      "bytes": 18750
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/karthus.webp",
+      "file": "public/img/champion/set19/karthus.webp",
+      "sha256": "aa0a0fd22488383ae57ed51e6d734c2ddead9401a4eb9eede6efcf2ba7178ea4",
+      "bytes": 16712
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/katarina.webp",
+      "file": "public/img/champion/set19/katarina.webp",
+      "sha256": "f95a51a79b9bd14171dfc8f210b632b4865006f51db90664e52e9d843cb1a478",
+      "bytes": 28660
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/kayle.webp",
+      "file": "public/img/champion/set19/kayle.webp",
+      "sha256": "94e6065901e60fbeeb6b23f3f3c48b6af0a46e3d6063c9d28fd4aeed75f0ae59",
+      "bytes": 15666
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/kayn.webp",
+      "file": "public/img/champion/set19/kayn.webp",
+      "sha256": "65fc37c5514cc26258faf825de738b938cf531f87e158d218030d65d8ac8abea",
+      "bytes": 28258
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/kennen.webp",
+      "file": "public/img/champion/set19/kennen.webp",
+      "sha256": "049e7e1eb0d6a7f808c0a0492ab9031db7e972a0996cb363baf0679ecbcd8e6f",
+      "bytes": 23808
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/kobuko.webp",
+      "file": "public/img/champion/set19/kobuko.webp",
+      "sha256": "7c64ea7087684ac8fdd570a129002cb8c3872c20c92daa689e1bc77e55654eb0",
+      "bytes": 22478
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/lee-sin.webp",
+      "file": "public/img/champion/set19/lee-sin.webp",
+      "sha256": "cfdcd9c48f6a22c52fb8b502632c31d7c553b0c393ae2dc7cdd6d876f635492b",
+      "bytes": 23644
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/leona.webp",
+      "file": "public/img/champion/set19/leona.webp",
+      "sha256": "c7f6610c7c80c11f762d1f9105505f77a1e91291e3275f0a43b09a97f228be01",
+      "bytes": 18620
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/lillia.webp",
+      "file": "public/img/champion/set19/lillia.webp",
+      "sha256": "0babf4c5e5e805a6f51cec110aff5f526907ce0ac3be3f5314f695681e84b806",
+      "bytes": 17568
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/locke.webp",
+      "file": "public/img/champion/set19/locke.webp",
+      "sha256": "8eeebb25e9eb9bfea9f7d8c30621170a039a7b21dc8325a4b546b4d92695cae2",
+      "bytes": 16816
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/lucian.webp",
+      "file": "public/img/champion/set19/lucian.webp",
+      "sha256": "9fb91f84c7acd7dcf6c69e4b419cbc4f21637cfb861e4134bd50684112a3ef30",
+      "bytes": 19206
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/lulu.webp",
+      "file": "public/img/champion/set19/lulu.webp",
+      "sha256": "82f4db0842c100e8a8b4943e7f3210adf9de66c9d833a33becf1622eaa9c232b",
+      "bytes": 33000
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/lux.webp",
+      "file": "public/img/champion/set19/lux.webp",
+      "sha256": "752ef77261465f18b336997f33cfbb5657535fed68f455418feb199ea2811589",
+      "bytes": 17764
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/malzahar.webp",
+      "file": "public/img/champion/set19/malzahar.webp",
+      "sha256": "218da1bff2b554f272e62b0de23b35be1caa7c44ece74a89d8ed62fdd600d537",
+      "bytes": 12030
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/mel.webp",
+      "file": "public/img/champion/set19/mel.webp",
+      "sha256": "13313589790fa9cb394fbfd939ffb259476667065326c928cf9ac66e4f20cf15",
+      "bytes": 17650
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/miss-fortune.webp",
+      "file": "public/img/champion/set19/miss-fortune.webp",
+      "sha256": "36665318a064c0d673145bb7ebf3f4a260207bb806af7c54c3cdb83ecccae73b",
+      "bytes": 22438
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/mordekaiser.webp",
+      "file": "public/img/champion/set19/mordekaiser.webp",
+      "sha256": "a7a27acfdf686433566b611edb52df821a094a0506b7dc9a33f61e5817c2a9de",
+      "bytes": 20712
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/nasus.webp",
+      "file": "public/img/champion/set19/nasus.webp",
+      "sha256": "8db3b92bf4214baf8eb6aeade7377473ef05a0e815ef0a4e406d1cc18e0c6877",
+      "bytes": 14404
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/neeko.webp",
+      "file": "public/img/champion/set19/neeko.webp",
+      "sha256": "9713068ff4c947214025ea5277fa5e51e46121b75f5d72764a2c5e5563901694",
+      "bytes": 22398
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/nidalee.webp",
+      "file": "public/img/champion/set19/nidalee.webp",
+      "sha256": "50b82436f607462668be0f1a4b40903379dc6bd5408ab99f6e87381e5b465da3",
+      "bytes": 15834
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/nunu-and-willump.webp",
+      "file": "public/img/champion/set19/nunu-and-willump.webp",
+      "sha256": "70445c2700479bd7756e40543a38084b39718569e4ba33de996b23528973e8dc",
+      "bytes": 18654
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/olaf.webp",
+      "file": "public/img/champion/set19/olaf.webp",
+      "sha256": "49265b3f28cc0fc0b46a8f7940ee0f7f96a330de650b54747758364b45e0b456",
+      "bytes": 11414
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/pyke.webp",
+      "file": "public/img/champion/set19/pyke.webp",
+      "sha256": "9246bf546ec34071134c248b3eb9bf8341ec2032c4dc746688c5b5658415f774",
+      "bytes": 25308
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/qiyana.webp",
+      "file": "public/img/champion/set19/qiyana.webp",
+      "sha256": "8ff6301f005da3754f116dcb81a1e374feac8cad84f7a63047c5c352d1c5fa14",
+      "bytes": 31310
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/rakan.webp",
+      "file": "public/img/champion/set19/rakan.webp",
+      "sha256": "0dc26325e4f7f7f683847e71382c219dceca4bd07d1dd8a8fbfedd529f56ada8",
+      "bytes": 21010
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/rell.webp",
+      "file": "public/img/champion/set19/rell.webp",
+      "sha256": "43024327adfed9c2392cf3ae2308afdbebc685accbd99efca2d2ce21852a13b1",
+      "bytes": 14582
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/renata-glasc.webp",
+      "file": "public/img/champion/set19/renata-glasc.webp",
+      "sha256": "fa80988e77748ccb465b9ac52ae6ab1c0bfeeb3cad17dd071d86a79007f7846a",
+      "bytes": 23886
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/renekton.webp",
+      "file": "public/img/champion/set19/renekton.webp",
+      "sha256": "8981678e93dda31d0d6aa44235d4f9338e0d3d46f50bcccc5ce42da9471f9a57",
+      "bytes": 18080
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/samira.webp",
+      "file": "public/img/champion/set19/samira.webp",
+      "sha256": "965dd6dc63e7be8117149ac764b7fa24881e3005049c3511330114fd5614e7c6",
+      "bytes": 20358
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/senna.webp",
+      "file": "public/img/champion/set19/senna.webp",
+      "sha256": "56bb2b0a76a1a26428b743eec68f06f6d2f286d98f0928d878c6df02bd28b8e6",
+      "bytes": 23250
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/seraphine.webp",
+      "file": "public/img/champion/set19/seraphine.webp",
+      "sha256": "680a79693a2c13a702f7e68bea3923a64eb7e67a59d8d9ffe3ad3e951da910ba",
+      "bytes": 17912
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/sett.webp",
+      "file": "public/img/champion/set19/sett.webp",
+      "sha256": "45684eb3a62bb79eb952ef0afdaeb48067735b84f1c39149c995227d6688ab13",
+      "bytes": 24032
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/shyvana.webp",
+      "file": "public/img/champion/set19/shyvana.webp",
+      "sha256": "794b576469c1f14f1218386b21b6025c50c2d7c159b6e0831dc7eadfc28d919e",
+      "bytes": 21058
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/smeech.webp",
+      "file": "public/img/champion/set19/smeech.webp",
+      "sha256": "6fb14984099ec3310a302ceaa05c9a22cdb4134585eaa03bc960623d1a67b99b",
+      "bytes": 23336
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/sona.webp",
+      "file": "public/img/champion/set19/sona.webp",
+      "sha256": "a6c1d3812adaadc2e5cf291fbe8f3c8253998db79de8564dea418edd759d2444",
+      "bytes": 25322
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/swain.webp",
+      "file": "public/img/champion/set19/swain.webp",
+      "sha256": "f08df59c468c81e495c451cf65e839ffcba996ee7cd5237dc41fc0c33b0bbd2d",
+      "bytes": 26058
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/syndra.webp",
+      "file": "public/img/champion/set19/syndra.webp",
+      "sha256": "c9f8cedf2a4c8e419b82f49cc8db4af1491bea885feeacb7e5b72c85aabfa132",
+      "bytes": 21430
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/taliyah.webp",
+      "file": "public/img/champion/set19/taliyah.webp",
+      "sha256": "8dd0a5b744ff02ba62f783c612a43ee59edf125eadf9367e687a9182cf920614",
+      "bytes": 19084
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/taric.webp",
+      "file": "public/img/champion/set19/taric.webp",
+      "sha256": "bf54559060aec12a4d134e376e60a4b20993f914f22befbf903ebff16c04c596",
+      "bytes": 15278
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/teemo.webp",
+      "file": "public/img/champion/set19/teemo.webp",
+      "sha256": "df32563180424ae239fad7ed46f9e2144c83e5f1e511dc09eab5c0c34e11566c",
+      "bytes": 24044
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/thresh.webp",
+      "file": "public/img/champion/set19/thresh.webp",
+      "sha256": "63eec715cfbf7515b8999d148dde926677544f92c6ad9b0381e90b92f86285e5",
+      "bytes": 22926
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/tibbers.webp",
+      "file": "public/img/champion/set19/tibbers.webp",
+      "sha256": "ebae9351bb08de8b795ff4271775001a3a5f14dc45bb4e62591e065c85b8f8fe",
+      "bytes": 19656
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/tristana.webp",
+      "file": "public/img/champion/set19/tristana.webp",
+      "sha256": "af3ca8567c95a4b64adf59462a75d6dcb86f5aa3bc6787c93e1992c4da0839e2",
+      "bytes": 24810
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/twisted-fate.webp",
+      "file": "public/img/champion/set19/twisted-fate.webp",
+      "sha256": "da286f6a8c1739bfd6ae63548bfdc69855094625f3913b713bb10160b613f8af",
+      "bytes": 16450
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/varus.webp",
+      "file": "public/img/champion/set19/varus.webp",
+      "sha256": "235731f68b464bec9f4d7e492cf316e2ab3674f11b60b64ad11a826d4d402444",
+      "bytes": 22380
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/vayne.webp",
+      "file": "public/img/champion/set19/vayne.webp",
+      "sha256": "03be60b93eaac1e0a26b61b4bf6258c41e4ea0d427bf33cd4cb7228b44447f5a",
+      "bytes": 25612
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/vi.webp",
+      "file": "public/img/champion/set19/vi.webp",
+      "sha256": "d54c05c785fcebceb68640568593970269fdcf964c9ab0a979a24b60c23450be",
+      "bytes": 20522
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/viego.webp",
+      "file": "public/img/champion/set19/viego.webp",
+      "sha256": "1e27699764729f19116da7a5ffaf587b4c47e03f19b577e7277ed4d7fd34177f",
+      "bytes": 21734
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/vladimir.webp",
+      "file": "public/img/champion/set19/vladimir.webp",
+      "sha256": "706581249749e0a3ba0588f0f8e531a464dc48720c59c80a386767bf8f43717c",
+      "bytes": 22788
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/wukong.webp",
+      "file": "public/img/champion/set19/wukong.webp",
+      "sha256": "481f7ac51727be319f05144b512045a751f46cfa7a5b09125c679334b8bd0678",
+      "bytes": 24610
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/xayah.webp",
+      "file": "public/img/champion/set19/xayah.webp",
+      "sha256": "4d079f456a81d789a742cee185c32e2438d2c4143cc16d9a6e6aecc58cd32dc6",
+      "bytes": 23908
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/yasuo.webp",
+      "file": "public/img/champion/set19/yasuo.webp",
+      "sha256": "a31510964f48aa629e68e23e100d519824e6594bef327c5e57485fc6936a6769",
+      "bytes": 20766
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/yone.webp",
+      "file": "public/img/champion/set19/yone.webp",
+      "sha256": "02a1d411c3b966f86507f62dcb4606e0c0e7ac7dd5e4bbd60b5adc490d3243eb",
+      "bytes": 22978
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/yorick.webp",
+      "file": "public/img/champion/set19/yorick.webp",
+      "sha256": "1c2acf664cd2867a528b9c794eade28b2d746ee9b68d39087d19464161355fb6",
+      "bytes": 15572
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/yunara.webp",
+      "file": "public/img/champion/set19/yunara.webp",
+      "sha256": "d7bd747c37720cf0903058def20576e95328fd3643ce755816f07585d8c29719",
+      "bytes": 18708
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/yuumi.webp",
+      "file": "public/img/champion/set19/yuumi.webp",
+      "sha256": "e216ca875304aa382ab0d8d6d24740788e012bcc7e37bc6737f17e34dd275486",
+      "bytes": 25674
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/zac.webp",
+      "file": "public/img/champion/set19/zac.webp",
+      "sha256": "944b7c2065c3a1e764af4305e63bbed63d2a9ba1e2ea7801c6dc41374a03a351",
+      "bytes": 20974
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/zeri.webp",
+      "file": "public/img/champion/set19/zeri.webp",
+      "sha256": "c5db6e2471ef7f9b26f4c7aad04317a6cd51311a9e4c6ec075029537b00c837a",
+      "bytes": 24524
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/ziggs.webp",
+      "file": "public/img/champion/set19/ziggs.webp",
+      "sha256": "7b03c1f79639c7223a9ad790528f2d648212b634f376c71f35aa6a070d49af36",
+      "bytes": 27334
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/splash/zoe.webp",
+      "file": "public/img/champion/set19/zoe.webp",
+      "sha256": "e1e8c677610fce67f507a7dc7a13d3aab8c84c7191dd278041f5815705c11b76",
+      "bytes": 21898
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/ahri.webp",
+      "file": "public/img/face/set19/ahri.webp",
+      "sha256": "e24bd90a7122d3918dd87a4be0fd3ab9984a19eb34e59cda6d31218d614f7915",
+      "bytes": 4202
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/akali-k-da.webp",
+      "file": "public/img/face/set19/akali-k-da.webp",
+      "sha256": "b294584f79e6b4012473c2403191a173a8e8f695b0895557b8536eb418c73a8a",
+      "bytes": 5052
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/akali-true-damage.webp",
+      "file": "public/img/face/set19/akali-true-damage.webp",
+      "sha256": "b70c5e5e1c07accefa53c8d607363a692f6bd91f3be1d9eb3cc875605c49a182",
+      "bytes": 4552
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/alistar.webp",
+      "file": "public/img/face/set19/alistar.webp",
+      "sha256": "d3fb153b8ad11cd93d3b26c941e8380bdae03473426616637af36e6c5d56fd16",
+      "bytes": 4744
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/alune.webp",
+      "file": "public/img/face/set19/alune.webp",
+      "sha256": "1a5746e2342ffbbd18a2f6dfaddc297b2f95ec508c7a7662bcffe8975706d128",
+      "bytes": 5004
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/amumu.webp",
+      "file": "public/img/face/set19/amumu.webp",
+      "sha256": "58310dc9737fb8188142bb7afafc9c764a48ad0be82f6308ea43ba434af0154e",
+      "bytes": 4560
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/annie.webp",
+      "file": "public/img/face/set19/annie.webp",
+      "sha256": "e22e269bec1a39c336e0fb825d71cecfad67bb00439aaf4451d2cb832848d0f5",
+      "bytes": 4292
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/aphelios.webp",
+      "file": "public/img/face/set19/aphelios.webp",
+      "sha256": "932704b9dc4e792c44f2627c58f334c8fc99a98cb65cb97775cf9009d1297293",
+      "bytes": 5162
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/ashe.webp",
+      "file": "public/img/face/set19/ashe.webp",
+      "sha256": "d53ec151fd787562511930ad3ae4676820136102c411446bdd740db7ffe85715",
+      "bytes": 5318
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/aurora.webp",
+      "file": "public/img/face/set19/aurora.webp",
+      "sha256": "b223a22ab112ed2827a93edff4c1a525472c98666763372de60e7de9e214c649",
+      "bytes": 4594
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/bard.webp",
+      "file": "public/img/face/set19/bard.webp",
+      "sha256": "153d978be237db419885b31b66a76a1cc09cc801d0ea14d78cb2a1f33c6f9d85",
+      "bytes": 5206
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/baron-nashor.webp",
+      "file": "public/img/face/set19/baron-nashor.webp",
+      "sha256": "7e15a73ccfcde1646fa7324fed334c7f6d83745d2d5734d9ab2f2ee17ea98efe",
+      "bytes": 3534
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/braum.webp",
+      "file": "public/img/face/set19/braum.webp",
+      "sha256": "0f157b11d451af76dbdcdf9f54f00e52fdd3ed94b0b9c5fce0a498de34ea9cbd",
+      "bytes": 3652
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/briar.webp",
+      "file": "public/img/face/set19/briar.webp",
+      "sha256": "6c44d640e3eac97973875e0a9d8b394a44cacfe96098497646b573af8f4a8cd2",
+      "bytes": 3848
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/camille.webp",
+      "file": "public/img/face/set19/camille.webp",
+      "sha256": "e55b03e02c3d871fdc527c840a42bf23d5fa79c94b044b01f886513fffad0f4f",
+      "bytes": 4636
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/dr-mundo.webp",
+      "file": "public/img/face/set19/dr-mundo.webp",
+      "sha256": "a3d20ee219c8f2b93bcb00f1d6eaab58847fd62d1637dec47d7a9381194494fb",
+      "bytes": 4450
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/draven.webp",
+      "file": "public/img/face/set19/draven.webp",
+      "sha256": "038f5c082eb8a30c1fc4bd02f2264fb1c140d6cbe1f4fbe923117c7d30a2fb24",
+      "bytes": 5266
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/ekko.webp",
+      "file": "public/img/face/set19/ekko.webp",
+      "sha256": "4dacdf82d0fc44f5cd160a7202e7bd596ab6fb7b9da11ec67678bf6227f30103",
+      "bytes": 5378
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/elise.webp",
+      "file": "public/img/face/set19/elise.webp",
+      "sha256": "9c77f954865fcd03b67fff5f1e185b9ecfa7f6129d6f44ff70057f85a4a2c40c",
+      "bytes": 4364
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/evelynn.webp",
+      "file": "public/img/face/set19/evelynn.webp",
+      "sha256": "2f72dc4cc1c1827a0d310d4a910b6d79e77d572a0d3ee042a93f1b3d75fb54f0",
+      "bytes": 4246
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/ezreal.webp",
+      "file": "public/img/face/set19/ezreal.webp",
+      "sha256": "7e9e164430cbddb2d4ed1b04616f8b14d4c6e98e922d3e5611c5aaa63ca8fe8d",
+      "bytes": 4018
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/galio.webp",
+      "file": "public/img/face/set19/galio.webp",
+      "sha256": "bfeef07d1254b38b066ec193e28deeffc9a76a5e18329d7b2a5e2b2727821288",
+      "bytes": 4454
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/garen.webp",
+      "file": "public/img/face/set19/garen.webp",
+      "sha256": "21633c610c785ac1b2eb63498284d6f30e89823edc0edd29b258ffb56386bfa0",
+      "bytes": 3680
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/gnar.webp",
+      "file": "public/img/face/set19/gnar.webp",
+      "sha256": "8e0edec0099e47db3ea4ebb8a31ae0cf7f00f1ef73d01e8592f8303a527efd07",
+      "bytes": 5130
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/gragas.webp",
+      "file": "public/img/face/set19/gragas.webp",
+      "sha256": "e84be6928ad7191c3b812749a274076a437ef6b45dbe22a4d67251f41d8af9d9",
+      "bytes": 4200
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/graves.webp",
+      "file": "public/img/face/set19/graves.webp",
+      "sha256": "49e52982de63b86aabaf823fb8ae5b1dabba407cf578609c7066f095a0ae06b6",
+      "bytes": 5332
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/gwen.webp",
+      "file": "public/img/face/set19/gwen.webp",
+      "sha256": "440e074e159332a4b39df9d7c68bb7cfd879bffe57ac7c3a3ba50cb95c28097b",
+      "bytes": 5754
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/illaoi.webp",
+      "file": "public/img/face/set19/illaoi.webp",
+      "sha256": "d7d5586213cee23a027556e67afe33e4a3bda529518fb737b129be6c05965356",
+      "bytes": 4960
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/janna.webp",
+      "file": "public/img/face/set19/janna.webp",
+      "sha256": "bb94ee856975b403a2edfcecc4f8337e8cf5f77e1f565ba49d842f9f9f1cd019",
+      "bytes": 4698
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/jax.webp",
+      "file": "public/img/face/set19/jax.webp",
+      "sha256": "cb1aba6862d275b29eef46e82b6bd410831f0ce0ca15a3e2f3cdfc509c43b776",
+      "bytes": 5002
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/jhin.webp",
+      "file": "public/img/face/set19/jhin.webp",
+      "sha256": "b8f6538779d173adeabef7d59c07e34c9f55f4de6e4bf5b551a777ced4499889",
+      "bytes": 4276
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/jinx.webp",
+      "file": "public/img/face/set19/jinx.webp",
+      "sha256": "3dbfa704e35dd78702837800146c9abc4046bd87503d78db23e7167b9c76ef9e",
+      "bytes": 6150
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/k-sante.webp",
+      "file": "public/img/face/set19/k-sante.webp",
+      "sha256": "3af2815fa8936862a73005c1cff645bc96f05192495904a15cb42517ad6b2aa9",
+      "bytes": 4630
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/kai-sa.webp",
+      "file": "public/img/face/set19/kai-sa.webp",
+      "sha256": "ef58fa304b2744bf12ed9c122822ca2cabf8bbded15b2941fefe2eaa68a39002",
+      "bytes": 3890
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/karthus.webp",
+      "file": "public/img/face/set19/karthus.webp",
+      "sha256": "a8811f813d49027826ec71edc4ddbc8390e010212a10ff1eb38e13f4711a4f05",
+      "bytes": 4082
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/katarina.webp",
+      "file": "public/img/face/set19/katarina.webp",
+      "sha256": "9d023db28eff06a1706d1817f452c63c0d8b463fb22efe20b9bdef3fe89da6bd",
+      "bytes": 5530
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/kayle.webp",
+      "file": "public/img/face/set19/kayle.webp",
+      "sha256": "dc73ed6d72067fc3c4cbe88c228fa782ce691f71560afa420c4f275cbde52e49",
+      "bytes": 3910
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/kayn.webp",
+      "file": "public/img/face/set19/kayn.webp",
+      "sha256": "ef2c0ce166dbec5cad0577ecc99dc46706ef23668ed56eca0c26c261bdd45741",
+      "bytes": 4766
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/kennen.webp",
+      "file": "public/img/face/set19/kennen.webp",
+      "sha256": "2569c0ce6979c570f8b100dd1aca63e5b1b4e55c54d9a440959c8be2d56d61c3",
+      "bytes": 5148
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/kobuko.webp",
+      "file": "public/img/face/set19/kobuko.webp",
+      "sha256": "e65c547b54117518398e89de86c4497de84c09f6874df15560da974a1c8371d3",
+      "bytes": 5190
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/lee-sin.webp",
+      "file": "public/img/face/set19/lee-sin.webp",
+      "sha256": "a41fea53530c73489c7fba80af4e6ae207e3f343c67c425444eaee7980b449de",
+      "bytes": 4616
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/leona.webp",
+      "file": "public/img/face/set19/leona.webp",
+      "sha256": "0e9a28dddb61c3e744e0e24b20d7e19f4a5e715d31a7ead67c50c499fa75bbe6",
+      "bytes": 4242
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/lillia.webp",
+      "file": "public/img/face/set19/lillia.webp",
+      "sha256": "39453a908ad5a96568de6dfc44486306b0ead280f5f23920cf8ab803bbbec6ad",
+      "bytes": 4620
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/locke.webp",
+      "file": "public/img/face/set19/locke.webp",
+      "sha256": "407813acc2987bdc53ed320b822048271cf11dc85dce5b601791ab15677b26fc",
+      "bytes": 4146
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/lucian.webp",
+      "file": "public/img/face/set19/lucian.webp",
+      "sha256": "b92aba1fa56637bd2ca93353b556920e17f8bd0f1233ecadaa2038d1398a7181",
+      "bytes": 3954
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/lulu.webp",
+      "file": "public/img/face/set19/lulu.webp",
+      "sha256": "bfacb79f317b4fa9d1a3def9aca35df60eb83aed9c064d7a278e94e8f144ce2d",
+      "bytes": 6522
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/lux.webp",
+      "file": "public/img/face/set19/lux.webp",
+      "sha256": "cca09c11ca250bb91b867f85e3dc5f808b5dd0b2c31fe30bfd8b2c3f73874d54",
+      "bytes": 3930
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/malzahar.webp",
+      "file": "public/img/face/set19/malzahar.webp",
+      "sha256": "9fb4ef53db8d596d9bbe472de2bad8fac2e6d976acadf8ad2e7880b08b78a546",
+      "bytes": 2910
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/mel.webp",
+      "file": "public/img/face/set19/mel.webp",
+      "sha256": "66a2f3905dd8c39b6363a7977ebbed8862ea29974736aa52f99125d492d929ca",
+      "bytes": 2886
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/miss-fortune.webp",
+      "file": "public/img/face/set19/miss-fortune.webp",
+      "sha256": "ce4c7ad2968283789ad8512286c4d899bbc31d4dd537f2d1d1306b85380fe044",
+      "bytes": 3504
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/mordekaiser.webp",
+      "file": "public/img/face/set19/mordekaiser.webp",
+      "sha256": "05c7504e6051e2bd9ddd432d84be7dfc6fc11ad4b6ad3138a6b7ef796138850d",
+      "bytes": 4922
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/nasus.webp",
+      "file": "public/img/face/set19/nasus.webp",
+      "sha256": "5e57583236151fa1b2fc8690768c3eb34216445a1e92a6ebc6da7fcc22a292ac",
+      "bytes": 3730
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/neeko.webp",
+      "file": "public/img/face/set19/neeko.webp",
+      "sha256": "ebf3f8c97120c622b7c8f7542bb148e6ba1be46fa68b9620ac7d8ed4e2a04391",
+      "bytes": 5030
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/nidalee.webp",
+      "file": "public/img/face/set19/nidalee.webp",
+      "sha256": "280bb9690d2768d93e0abaadb650462c3b5568d9142e916045987799b0eb4fff",
+      "bytes": 3438
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/nunu-and-willump.webp",
+      "file": "public/img/face/set19/nunu-and-willump.webp",
+      "sha256": "aefa8d7b9a5c8f77ac2a248565d6f3f77333531501671e5dd2d0e4e99f415554",
+      "bytes": 3880
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/olaf.webp",
+      "file": "public/img/face/set19/olaf.webp",
+      "sha256": "01592a694ee7d4e4fbb47bb4266d0c8007d9eeaac3e2176103769c1a250f3e87",
+      "bytes": 3830
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/pyke.webp",
+      "file": "public/img/face/set19/pyke.webp",
+      "sha256": "ae63df240e604cdb2370d6a1a030f413e42f3705030e0720ffcb7b11592faca2",
+      "bytes": 4154
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/qiyana.webp",
+      "file": "public/img/face/set19/qiyana.webp",
+      "sha256": "aaf715684f26ebd861167c9e04631af67799b846176bac8a7374ce001fdc0b3d",
+      "bytes": 6362
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/rakan.webp",
+      "file": "public/img/face/set19/rakan.webp",
+      "sha256": "dcaf85b665d586be24eddd85673142741168a59d51e30c2d39e68bf0857e612f",
+      "bytes": 3340
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/rell.webp",
+      "file": "public/img/face/set19/rell.webp",
+      "sha256": "63bb7ce95457822b1c0cf6d77b1ff0e0c102dfb24681beaa9dcb6dc23232f445",
+      "bytes": 3092
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/renata-glasc.webp",
+      "file": "public/img/face/set19/renata-glasc.webp",
+      "sha256": "b6eb39f663d31aeec8fddae1a185cfe8795d27daaf56aca08563f677f24d82ef",
+      "bytes": 4562
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/renekton.webp",
+      "file": "public/img/face/set19/renekton.webp",
+      "sha256": "a585a8ffc4ac7c1fb44bac829289d1486de9ec17b1e6c24022d9804fbc7adae8",
+      "bytes": 3860
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/samira.webp",
+      "file": "public/img/face/set19/samira.webp",
+      "sha256": "d4ce47c228e737b4c77a0e6b814c36540c7f59c1646ae683ec4259a7f0afedb0",
+      "bytes": 4838
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/senna.webp",
+      "file": "public/img/face/set19/senna.webp",
+      "sha256": "e76e065d244993708f29366d3ca188915f1df639ca52d8bd5d6a88f0c7be99ae",
+      "bytes": 4660
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/seraphine.webp",
+      "file": "public/img/face/set19/seraphine.webp",
+      "sha256": "c6dd32a11325fd673a4e58651acb2d4bdc0c1da270d836a222327dabb2c441c5",
+      "bytes": 3404
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/sett.webp",
+      "file": "public/img/face/set19/sett.webp",
+      "sha256": "bcbafb81b22e797bbd5dfec9c5c939d058244b156f0c1ed1e6358d573c8cd20d",
+      "bytes": 4530
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/shyvana.webp",
+      "file": "public/img/face/set19/shyvana.webp",
+      "sha256": "a3064554d47cfe6361c464b136224d97cc933e6db40d21c8ba4f4be31e8798ff",
+      "bytes": 4606
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/smeech.webp",
+      "file": "public/img/face/set19/smeech.webp",
+      "sha256": "4c8a4ff71e10a0a202fa984ba32186e2cc63330fe86ffad9c9d1932b0dfb766f",
+      "bytes": 4594
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/sona.webp",
+      "file": "public/img/face/set19/sona.webp",
+      "sha256": "012bf4adf77775d444db3675aec06f7deabe97538b81407f608d921f003c7640",
+      "bytes": 4600
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/swain.webp",
+      "file": "public/img/face/set19/swain.webp",
+      "sha256": "a004f67cdf7350218cd7924f8b76a30640a214a3e543eb9c70ad38c5c4276607",
+      "bytes": 4812
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/syndra.webp",
+      "file": "public/img/face/set19/syndra.webp",
+      "sha256": "6e78267980cb4829b84607f016bde92328f91b8611d9b8be51838a4006d26d56",
+      "bytes": 4062
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/taliyah.webp",
+      "file": "public/img/face/set19/taliyah.webp",
+      "sha256": "c52a3af485f58d6ec0474738b69dd9ff513d9041c23593db1dc64586e9c2fcb3",
+      "bytes": 3580
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/taric.webp",
+      "file": "public/img/face/set19/taric.webp",
+      "sha256": "8104c98ee9ba93d6982bc67ec61a5f4daf7a625ec0153a8591f140f65d2b6a9a",
+      "bytes": 3310
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/teemo.webp",
+      "file": "public/img/face/set19/teemo.webp",
+      "sha256": "98dad1b65a4e3b2ff6c689eff16127e2422151e73b2604e4c12e1c6b58a6dfc2",
+      "bytes": 5460
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/thresh.webp",
+      "file": "public/img/face/set19/thresh.webp",
+      "sha256": "9f938a65321f99805d9dd4287d76e55d93633f6bb3e8c18c6b134f68c26d236d",
+      "bytes": 3636
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/tibbers.webp",
+      "file": "public/img/face/set19/tibbers.webp",
+      "sha256": "7f52e503417e1baafc3f040b7fd0ab3fe21448bf1475873c17004ae456b59fd0",
+      "bytes": 3684
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/tristana.webp",
+      "file": "public/img/face/set19/tristana.webp",
+      "sha256": "41b367dddefd7d82d7592ef94f62084bb175e6c8738c379c50ea965ea6e76dbd",
+      "bytes": 4628
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/twisted-fate.webp",
+      "file": "public/img/face/set19/twisted-fate.webp",
+      "sha256": "0c1407f0bf2ff93273c0240700418836a481e2f75af9b7c7c494f5cdcb83fd7f",
+      "bytes": 2796
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/varus.webp",
+      "file": "public/img/face/set19/varus.webp",
+      "sha256": "3cce9a2809d714899c15cb85050898d2f3886120fe55a0089457d6ed5b18148d",
+      "bytes": 4742
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/vayne.webp",
+      "file": "public/img/face/set19/vayne.webp",
+      "sha256": "4d93f3666bc527499d3b849f8808ef0c346fa2acb34e732b94f9d63da0bf2b1f",
+      "bytes": 4676
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/vi.webp",
+      "file": "public/img/face/set19/vi.webp",
+      "sha256": "185a7708118de7d102c86d13ed19fb2abaa300ad10cd75c9b16dc501baffc959",
+      "bytes": 4114
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/viego.webp",
+      "file": "public/img/face/set19/viego.webp",
+      "sha256": "bb964c297b66b34f298b08f88835e05fb40d9e959b85ead57e802a7dd5d39cde",
+      "bytes": 4874
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/vladimir.webp",
+      "file": "public/img/face/set19/vladimir.webp",
+      "sha256": "f05b053c2a1d68d644da2a732db26da44485f9738ecf5d1d4950c7c4519fa4f9",
+      "bytes": 3962
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/wukong.webp",
+      "file": "public/img/face/set19/wukong.webp",
+      "sha256": "c16a070821b6833a369c3270df7cdf8d70a98e3285d8dd1a749dfeaa5717b8cc",
+      "bytes": 4702
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/xayah.webp",
+      "file": "public/img/face/set19/xayah.webp",
+      "sha256": "f15745e6a174d7fb3643c0411163fbb08437915105839c3bb90935249edb562c",
+      "bytes": 4668
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/yasuo.webp",
+      "file": "public/img/face/set19/yasuo.webp",
+      "sha256": "8e884f434511b0fb69df8761ad5b24d6309fa39a79b25a1936a6ad02dacd5401",
+      "bytes": 4570
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/yone.webp",
+      "file": "public/img/face/set19/yone.webp",
+      "sha256": "59f2f7ee5146cb2ed1c9962c494d725006009b02057bbd2f9f913e48a5669fe2",
+      "bytes": 3834
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/yorick.webp",
+      "file": "public/img/face/set19/yorick.webp",
+      "sha256": "004486dd8aea4db4823b6ced1df25519166c75e950bd75d75f42a4067a377937",
+      "bytes": 4270
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/yunara.webp",
+      "file": "public/img/face/set19/yunara.webp",
+      "sha256": "6441e2dcb59bd80ebb2c7d3281097f5a80783134e0a4279af018baa4c665100e",
+      "bytes": 4154
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/yuumi.webp",
+      "file": "public/img/face/set19/yuumi.webp",
+      "sha256": "84803d3ccd129bc93d95bd53b2682ee3c78dd6c012dc3b1499b1c0a9150e2794",
+      "bytes": 5172
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/zac.webp",
+      "file": "public/img/face/set19/zac.webp",
+      "sha256": "7234dbb4eecedc4ab126135317b4ea823b655e8b11ba7e4ca0e9099994302cfa",
+      "bytes": 4674
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/zeri.webp",
+      "file": "public/img/face/set19/zeri.webp",
+      "sha256": "998c71777ae61f816217afc4dade1869aef6fe52e4ad01aa0949e37e2134b848",
+      "bytes": 4874
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/ziggs.webp",
+      "file": "public/img/face/set19/ziggs.webp",
+      "sha256": "22040a1bb5c637e2c672139055935efef40760a96b0e2a778c60a9cf93e712ad",
+      "bytes": 6304
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/champions/zoe.webp",
+      "file": "public/img/face/set19/zoe.webp",
+      "sha256": "48a3d23cf27a8d483d63b0ed5e4bb4326222b486f1dffc04011618120741f115",
+      "bytes": 6048
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/8-bit.svg",
+      "file": "public/img/trait/set19/8-bit.svg",
+      "sha256": "d4500764c1c8feaae2d42f5b1a549f2bb63e4b6d9926735e51788a60c9a8bd20",
+      "bytes": 514
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/arcanist.svg",
+      "file": "public/img/trait/set19/arcanist.svg",
+      "sha256": "c5a289c14ba4749bbee7262da82c190dcf3b554dcc9b66a1705ad4cdea23e7df",
+      "bytes": 1137
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/beach-pop.svg",
+      "file": "public/img/trait/set19/beach-pop.svg",
+      "sha256": "173180b992f17c66840b8ad1c8502a1d749d9181e392a28b5f70246bdc3f6b69",
+      "bytes": 1214
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/beat-master.svg",
+      "file": "public/img/trait/set19/beat-master.svg",
+      "sha256": "5d6eca81eb1b5aa200e28d408c539344dde998cc740d47d813f4762960dd85df",
+      "bytes": 494
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/bodyguard.svg",
+      "file": "public/img/trait/set19/bodyguard.svg",
+      "sha256": "871c26a05433a0a21e36b0c6f3cb3ef74d0bd4fbf13c113ab0ab8bc7239102fb",
+      "bytes": 788
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/boy-band.svg",
+      "file": "public/img/trait/set19/boy-band.svg",
+      "sha256": "aeba4130a728dd90bcbcdad595d234080f2c275875824ca12219ff4ff7dc457b",
+      "bytes": 1595
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/choreographer.svg",
+      "file": "public/img/trait/set19/choreographer.svg",
+      "sha256": "d79c778158762921d19c48cf9d0baf8f6c327077971bb80fae180a4b26c7720a",
+      "bytes": 818
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/classical.svg",
+      "file": "public/img/trait/set19/classical.svg",
+      "sha256": "efaf7872dce4f9c62b01a5f6fb6319397f9a82f4cbe20ff0245bf09b0a73aaac",
+      "bytes": 607
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/collab.svg",
+      "file": "public/img/trait/set19/collab.svg",
+      "sha256": "5d5d75efd3fa363b7149c406525b03960abc7e62ae8dac6b7921b967959f6b34",
+      "bytes": 728
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/composer.svg",
+      "file": "public/img/trait/set19/composer.svg",
+      "sha256": "b95d34cfb19d153b596715b81cf80c5f6fad664d3b443d8a1688c8e2e049d6f2",
+      "bytes": 1352
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/country.svg",
+      "file": "public/img/trait/set19/country.svg",
+      "sha256": "84ad5c0ed58a026bc410073ce0afa8fe9a42d640af954a01bf2eb53e63d5c16c",
+      "bytes": 1269
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/disco.svg",
+      "file": "public/img/trait/set19/disco.svg",
+      "sha256": "74f9efde5f99eab3b976a23167f2b207f193825850b42081252750d3633032ae",
+      "bytes": 1295
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/edm.svg",
+      "file": "public/img/trait/set19/edm.svg",
+      "sha256": "5dcfa17804f3632ff3ee57c96cf78c8607ea1cafb8fd1ff7b0c3ee9bdd8cdde2",
+      "bytes": 528
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/emo.svg",
+      "file": "public/img/trait/set19/emo.svg",
+      "sha256": "f69a473f560dc5c0cd1bdc27861d6a9b4c5556432d3bab4755b8d800d3459c39",
+      "bytes": 644
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/encore.svg",
+      "file": "public/img/trait/set19/encore.svg",
+      "sha256": "8b6645958b0ecafe713c7aaa7efaf844ad91b569903cdcb13db40f270dcb4dd6",
+      "bytes": 529
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/freestyle.svg",
+      "file": "public/img/trait/set19/freestyle.svg",
+      "sha256": "dcb0246726cda5dac3d7352fa096a97d6e53f0208d47de1c57137bf8e777ebfa",
+      "bytes": 672
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/frontman.svg",
+      "file": "public/img/trait/set19/frontman.svg",
+      "sha256": "c356c59fbaa194543613e9550c150d6f9c9a95cb66167f262a805d0aaef5df44",
+      "bytes": 796
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/goth.svg",
+      "file": "public/img/trait/set19/goth.svg",
+      "sha256": "252f68a1a632ad83b8e1d8f489c73bedaf05c3c78dfdd6ddffd1bf411125db71",
+      "bytes": 970
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/gu-feng.svg",
+      "file": "public/img/trait/set19/gu-feng.svg",
+      "sha256": "a7db0a485c98afa2d33a1b75e03a6e75cb7a4bebe0946a9ffbd0bb7891ac1c64",
+      "bytes": 446
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/heartsteel.svg",
+      "file": "public/img/trait/set19/heartsteel.svg",
+      "sha256": "b69a40b0a23adb58a47784776c9e37ab4e762be8d607fdb9bf970af1568f7ec9",
+      "bytes": 327
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/hitmaker.svg",
+      "file": "public/img/trait/set19/hitmaker.svg",
+      "sha256": "2437c8d66bdb53f951d28cfa1c9b3cdd9aabbd7abd426bc6e89372997e1c5a97",
+      "bytes": 883
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/hype-man.svg",
+      "file": "public/img/trait/set19/hype-man.svg",
+      "sha256": "67b4433cc3fbaf9147305539928976b7249b19b98a3cd0d9a50bc057f6216839",
+      "bytes": 1172
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/hyperpop.svg",
+      "file": "public/img/trait/set19/hyperpop.svg",
+      "sha256": "278f6f90a4e5e17cfaf9136ed691ed9ac5f76e59036c417cebe73bce15d26d3d",
+      "bytes": 797
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/illbeats.svg",
+      "file": "public/img/trait/set19/illbeats.svg",
+      "sha256": "8a454f45637ed866bbec8b9f9e68ef2440adf033fb72869919d6e35844e60544",
+      "bytes": 849
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/indie.svg",
+      "file": "public/img/trait/set19/indie.svg",
+      "sha256": "ed735f9e60c017a1ae9335b8c5e20081a6ad5d73a0d45dd02915cdce23785005",
+      "bytes": 759
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/ionic-spark.svg",
+      "file": "public/img/trait/set19/ionic-spark.svg",
+      "sha256": "25cb4ce995cda63ee93325112cfce3c0c6321c2b22815c2eb9f1df1cbb9a88e0",
+      "bytes": 824
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/jazz.svg",
+      "file": "public/img/trait/set19/jazz.svg",
+      "sha256": "dc1566c9b91605eda87ca97b7cefe114331d8fc1ade282948375b4766dc70b29",
+      "bytes": 1040
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/juggernaut.svg",
+      "file": "public/img/trait/set19/juggernaut.svg",
+      "sha256": "21529b9217b97b529150783c60a2426c07d48fec955723b6dc41f7ca4043ded4",
+      "bytes": 396
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/k-da.svg",
+      "file": "public/img/trait/set19/k-da.svg",
+      "sha256": "4cb03fafe3a327654877a152fc7101f5bb7ec128c9160f60c5f2671e323fcea1",
+      "bytes": 241
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/manager.svg",
+      "file": "public/img/trait/set19/manager.svg",
+      "sha256": "a3afde307c4b14750ad9f8a1e9fb0b686ed5f848ef09f7b0a585e8d01a601002",
+      "bytes": 741
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/mariachi.svg",
+      "file": "public/img/trait/set19/mariachi.svg",
+      "sha256": "c58f4d656a0d948103eb57d4dabf65e644c6f3ab206b90ee37622c99580312d1",
+      "bytes": 1055
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/melodic-heart.svg",
+      "file": "public/img/trait/set19/melodic-heart.svg",
+      "sha256": "240bcdd9359a6e4e2ca72802986c8a50c5932e10af45352b95a575c921cd1694",
+      "bytes": 394
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/one-monster-band.svg",
+      "file": "public/img/trait/set19/one-monster-band.svg",
+      "sha256": "7d5a6f94fbdfb1ac6c68f54c71382c844096a50cc451b874c0e490867700d45f",
+      "bytes": 1216
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/pentakill.svg",
+      "file": "public/img/trait/set19/pentakill.svg",
+      "sha256": "baf3e472a96e456eb9bd121da8657719520f47e9fe34dd02d8e8fd86b34153d2",
+      "bytes": 894
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/prodigy.svg",
+      "file": "public/img/trait/set19/prodigy.svg",
+      "sha256": "55de5070180e9bd24db03b9c5e553abd078717e57eda663ec8a46cd3c4756786",
+      "bytes": 904
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/producer.svg",
+      "file": "public/img/trait/set19/producer.svg",
+      "sha256": "32550c92b6d9db3d08f206567554eff52772aa7781ab374fe9773f1e91ef2966",
+      "bytes": 1412
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/r-and-b.svg",
+      "file": "public/img/trait/set19/r-and-b.svg",
+      "sha256": "49b44636641579a382a521bf56b0da2c881f68f5a334f45b5b48906d7758e256",
+      "bytes": 374
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/record-mogul.svg",
+      "file": "public/img/trait/set19/record-mogul.svg",
+      "sha256": "3278e2056f0eea0af837c536f4aca3c615c347b84732bfee184c8f2678ba6a97",
+      "bytes": 721
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/renegade.svg",
+      "file": "public/img/trait/set19/renegade.svg",
+      "sha256": "8fad275b60e6bbdc0509890d33f201ba0cbc6cec4cbacc1cdb1032ad7455114b",
+      "bytes": 335
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/rock.svg",
+      "file": "public/img/trait/set19/rock.svg",
+      "sha256": "29c7f4d875362e61ae75464ef4cea62537be99a835a8f6920a037c4a18e6539d",
+      "bytes": 888
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/slayer.svg",
+      "file": "public/img/trait/set19/slayer.svg",
+      "sha256": "d7d28e02283b7d072c53417dd091dc1406eff36eb61dbc893f46cb6af9412e1e",
+      "bytes": 687
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/swiftstriker.svg",
+      "file": "public/img/trait/set19/swiftstriker.svg",
+      "sha256": "235051eed08de671aabed1f481ac6a0b3327e516623b8c12b3041fe51b31fffa",
+      "bytes": 1016
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/synthwave.svg",
+      "file": "public/img/trait/set19/synthwave.svg",
+      "sha256": "12b17b30ccdbefc0a341d900084347b28297dc94828e568392d5aa5607042bd7",
+      "bytes": 597
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/tango.svg",
+      "file": "public/img/trait/set19/tango.svg",
+      "sha256": "1a182f252f50f1eb7f9f84d99376458c52c1af91d848d97eeffd492d62d8b477",
+      "bytes": 791
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/trickshot.svg",
+      "file": "public/img/trait/set19/trickshot.svg",
+      "sha256": "df7730b4c6ce4821ce799c78501416d54897384aa83ef7af5d21afccc3b36ef9",
+      "bytes": 501
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/true-damage.svg",
+      "file": "public/img/trait/set19/true-damage.svg",
+      "sha256": "6d3ff7b6d6f7b62422ac83647a491b09b590456252ced6720c921fb216ee6307",
+      "bytes": 763
+    },
+    {
+      "url": "https://tft.ninja/img/sets/19/traits/windblessed.svg",
+      "file": "public/img/trait/set19/windblessed.svg",
+      "sha256": "02cdcade47933d6d263655f3e3c80c2636625640e959b2f4966bcaaa4e7e75b1",
+      "bytes": 637
+    }
+  ]
+}

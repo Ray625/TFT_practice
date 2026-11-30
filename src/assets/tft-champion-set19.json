@@ -1,0 +1,2372 @@
+{
+  "data": {
+    "TFT19_elise": {
+      "id": "TFT19_elise",
+      "sourceId": "elise",
+      "sourceApiId": "UElise19",
+      "sourceSlug": "elise",
+      "name": "Elise",
+      "tier": 1,
+      "range": 1,
+      "role": "Magic Tank",
+      "image": {
+        "full": "elise.webp"
+      },
+      "faceImage": {
+        "full": "elise.webp"
+      },
+      "trait": [
+        "ionic-spark",
+        "frontman"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/elise"
+    },
+    "TFT19_gnar": {
+      "id": "TFT19_gnar",
+      "sourceId": "gnar",
+      "sourceApiId": "UGnar19",
+      "sourceSlug": "gnar",
+      "name": "Gnar",
+      "tier": 1,
+      "range": 4,
+      "role": "Hybrid Specialist",
+      "image": {
+        "full": "gnar.webp"
+      },
+      "faceImage": {
+        "full": "gnar.webp"
+      },
+      "trait": [
+        "pentakill",
+        "trickshot"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/gnar"
+    },
+    "TFT19_katarina": {
+      "id": "TFT19_katarina",
+      "sourceId": "katarina",
+      "sourceApiId": "UKatarina19",
+      "sourceSlug": "katarina",
+      "name": "Katarina",
+      "tier": 1,
+      "range": 1,
+      "role": "Magic Fighter",
+      "image": {
+        "full": "katarina.webp"
+      },
+      "faceImage": {
+        "full": "katarina.webp"
+      },
+      "trait": [
+        "classical",
+        "slayer"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/katarina"
+    },
+    "TFT19_kayn": {
+      "id": "TFT19_kayn",
+      "sourceId": "kayn",
+      "sourceApiId": "UKayn19",
+      "sourceSlug": "kayn",
+      "name": "Kayn",
+      "tier": 1,
+      "range": 1,
+      "role": "Attack Fighter",
+      "image": {
+        "full": "kayn.webp"
+      },
+      "faceImage": {
+        "full": "kayn.webp"
+      },
+      "trait": [
+        "heartsteel",
+        "slayer"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/kayn"
+    },
+    "TFT19_kennen": {
+      "id": "TFT19_kennen",
+      "sourceId": "kennen",
+      "sourceApiId": "UKennen19",
+      "sourceSlug": "kennen",
+      "name": "Kennen",
+      "tier": 1,
+      "range": 1,
+      "role": "Magic Tank",
+      "image": {
+        "full": "kennen.webp"
+      },
+      "faceImage": {
+        "full": "kennen.webp"
+      },
+      "trait": [
+        "true-damage",
+        "bodyguard"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/kennen"
+    },
+    "TFT19_kobuko": {
+      "id": "TFT19_kobuko",
+      "sourceId": "kobuko",
+      "sourceApiId": "UKobuko19",
+      "sourceSlug": "kobuko",
+      "name": "Kobuko",
+      "tier": 1,
+      "range": 1,
+      "role": "Magic Tank",
+      "image": {
+        "full": "kobuko.webp"
+      },
+      "faceImage": {
+        "full": "kobuko.webp"
+      },
+      "trait": [
+        "hyperpop",
+        "frontman"
+      ],
+      "unlock": {
+        "description": "2-star Ziggs with 1 item",
+        "minLevel": 1
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/kobuko"
+    },
+    "TFT19_lillia": {
+      "id": "TFT19_lillia",
+      "sourceId": "lillia",
+      "sourceApiId": "ULillia19",
+      "sourceSlug": "lillia",
+      "name": "Lillia",
+      "tier": 1,
+      "range": 1,
+      "role": "Magic Tank",
+      "image": {
+        "full": "lillia.webp"
+      },
+      "faceImage": {
+        "full": "lillia.webp"
+      },
+      "trait": [
+        "k-da",
+        "bodyguard"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/lillia"
+    },
+    "TFT19_neeko": {
+      "id": "TFT19_neeko",
+      "sourceId": "neeko",
+      "sourceApiId": "UNeeko19",
+      "sourceSlug": "neeko",
+      "name": "Neeko",
+      "tier": 1,
+      "range": 4,
+      "role": "Magic Caster",
+      "image": {
+        "full": "neeko.webp"
+      },
+      "faceImage": {
+        "full": "neeko.webp"
+      },
+      "trait": [
+        "k-da",
+        "encore",
+        "prodigy"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/neeko"
+    },
+    "TFT19_olaf": {
+      "id": "TFT19_olaf",
+      "sourceId": "olaf",
+      "sourceApiId": "UOlaf19",
+      "sourceSlug": "olaf",
+      "name": "Olaf",
+      "tier": 1,
+      "range": 1,
+      "role": "Attack Tank",
+      "image": {
+        "full": "olaf.webp"
+      },
+      "faceImage": {
+        "full": "olaf.webp"
+      },
+      "trait": [
+        "pentakill",
+        "rock",
+        "juggernaut"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/olaf"
+    },
+    "TFT19_sett": {
+      "id": "TFT19_sett",
+      "sourceId": "sett",
+      "sourceApiId": "USett19",
+      "sourceSlug": "sett",
+      "name": "Sett",
+      "tier": 1,
+      "range": 1,
+      "role": "Attack Tank",
+      "image": {
+        "full": "sett.webp"
+      },
+      "faceImage": {
+        "full": "sett.webp"
+      },
+      "trait": [
+        "heartsteel",
+        "frontman"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/sett"
+    },
+    "TFT19_taric": {
+      "id": "TFT19_taric",
+      "sourceId": "taric",
+      "sourceApiId": "UTaric19",
+      "sourceSlug": "taric",
+      "name": "Taric",
+      "tier": 1,
+      "range": 1,
+      "role": "Magic Tank",
+      "image": {
+        "full": "taric.webp"
+      },
+      "faceImage": {
+        "full": "taric.webp"
+      },
+      "trait": [
+        "beach-pop",
+        "juggernaut"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/taric"
+    },
+    "TFT19_varus": {
+      "id": "TFT19_varus",
+      "sourceId": "varus",
+      "sourceApiId": "UVarus19",
+      "sourceSlug": "varus",
+      "name": "Varus",
+      "tier": 1,
+      "range": 4,
+      "role": "Attack Caster",
+      "image": {
+        "full": "varus.webp"
+      },
+      "faceImage": {
+        "full": "varus.webp"
+      },
+      "trait": [
+        "rock",
+        "encore"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/varus"
+    },
+    "TFT19_yunara": {
+      "id": "TFT19_yunara",
+      "sourceId": "yunara",
+      "sourceApiId": "UYunara19",
+      "sourceSlug": "yunara",
+      "name": "Yunara",
+      "tier": 1,
+      "range": 4,
+      "role": "Attack Marksman",
+      "image": {
+        "full": "yunara.webp"
+      },
+      "faceImage": {
+        "full": "yunara.webp"
+      },
+      "trait": [
+        "ionic-spark",
+        "swiftstriker"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/yunara"
+    },
+    "TFT19_ziggs": {
+      "id": "TFT19_ziggs",
+      "sourceId": "ziggs",
+      "sourceApiId": "UZiggs19",
+      "sourceSlug": "ziggs",
+      "name": "Ziggs",
+      "tier": 1,
+      "range": 4,
+      "role": "Magic Marksman",
+      "image": {
+        "full": "ziggs.webp"
+      },
+      "faceImage": {
+        "full": "ziggs.webp"
+      },
+      "trait": [
+        "hyperpop",
+        "arcanist",
+        "swiftstriker"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/ziggs"
+    },
+    "TFT19_zoe": {
+      "id": "TFT19_zoe",
+      "sourceId": "zoe",
+      "sourceApiId": "UZoe19",
+      "sourceSlug": "zoe",
+      "name": "Zoe",
+      "tier": 1,
+      "range": 4,
+      "role": "Magic Caster",
+      "image": {
+        "full": "zoe.webp"
+      },
+      "faceImage": {
+        "full": "zoe.webp"
+      },
+      "trait": [
+        "beach-pop",
+        "arcanist"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/zoe"
+    },
+    "TFT19_annie": {
+      "id": "TFT19_annie",
+      "sourceId": "annie",
+      "sourceApiId": "UAnnie19",
+      "sourceSlug": "annie",
+      "name": "Annie",
+      "tier": 2,
+      "range": 1,
+      "role": "Magic Tank",
+      "image": {
+        "full": "annie.webp"
+      },
+      "faceImage": {
+        "full": "annie.webp"
+      },
+      "trait": [
+        "ionic-spark",
+        "arcanist",
+        "juggernaut"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/annie"
+    },
+    "TFT19_ashe": {
+      "id": "TFT19_ashe",
+      "sourceId": "ashe",
+      "sourceApiId": "UAshe19",
+      "sourceSlug": "ashe",
+      "name": "Ashe",
+      "tier": 2,
+      "range": 5,
+      "role": "Attack Marksman",
+      "image": {
+        "full": "ashe.webp"
+      },
+      "faceImage": {
+        "full": "ashe.webp"
+      },
+      "trait": [
+        "beach-pop",
+        "swiftstriker"
+      ],
+      "unlock": {
+        "description": "A Beach Pop champion with 2 items.",
+        "minLevel": 1
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/ashe"
+    },
+    "TFT19_camille": {
+      "id": "TFT19_camille",
+      "sourceId": "camille",
+      "sourceApiId": "UCamille19",
+      "sourceSlug": "camille",
+      "name": "Camille",
+      "tier": 2,
+      "range": 1,
+      "role": "Attack Fighter",
+      "image": {
+        "full": "camille.webp"
+      },
+      "faceImage": {
+        "full": "camille.webp"
+      },
+      "trait": [
+        "rock",
+        "slayer"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/camille"
+    },
+    "TFT19_ezreal": {
+      "id": "TFT19_ezreal",
+      "sourceId": "ezreal",
+      "sourceApiId": "UEzreal19",
+      "sourceSlug": "ezreal",
+      "name": "Ezreal",
+      "tier": 2,
+      "range": 4,
+      "role": "Attack Caster",
+      "image": {
+        "full": "ezreal.webp"
+      },
+      "faceImage": {
+        "full": "ezreal.webp"
+      },
+      "trait": [
+        "heartsteel",
+        "encore"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/ezreal"
+    },
+    "TFT19_gragas": {
+      "id": "TFT19_gragas",
+      "sourceId": "gragas",
+      "sourceApiId": "UGragas19",
+      "sourceSlug": "gragas",
+      "name": "Gragas",
+      "tier": 2,
+      "range": 1,
+      "role": "Magic Tank",
+      "image": {
+        "full": "gragas.webp"
+      },
+      "faceImage": {
+        "full": "gragas.webp"
+      },
+      "trait": [
+        "k-da",
+        "juggernaut"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/gragas"
+    },
+    "TFT19_illaoi": {
+      "id": "TFT19_illaoi",
+      "sourceId": "illaoi",
+      "sourceApiId": "UIllaoi19",
+      "sourceSlug": "illaoi",
+      "name": "Illaoi",
+      "tier": 2,
+      "range": 1,
+      "role": "Magic Tank",
+      "image": {
+        "full": "illaoi.webp"
+      },
+      "faceImage": {
+        "full": "illaoi.webp"
+      },
+      "trait": [
+        "illbeats",
+        "frontman"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/illaoi"
+    },
+    "TFT19_jax": {
+      "id": "TFT19_jax",
+      "sourceId": "jax",
+      "sourceApiId": "UJax19",
+      "sourceSlug": "jax",
+      "name": "Jax",
+      "tier": 2,
+      "range": 1,
+      "role": "Magic Fighter",
+      "image": {
+        "full": "jax.webp"
+      },
+      "faceImage": {
+        "full": "jax.webp"
+      },
+      "trait": [
+        "edm",
+        "bodyguard",
+        "swiftstriker"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/jax"
+    },
+    "TFT19_karthus": {
+      "id": "TFT19_karthus",
+      "sourceId": "karthus",
+      "sourceApiId": "UKarthus19",
+      "sourceSlug": "karthus",
+      "name": "Karthus",
+      "tier": 2,
+      "range": 4,
+      "role": "Magic Caster",
+      "image": {
+        "full": "karthus.webp"
+      },
+      "faceImage": {
+        "full": "karthus.webp"
+      },
+      "trait": [
+        "pentakill",
+        "arcanist"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/karthus"
+    },
+    "TFT19_lucian": {
+      "id": "TFT19_lucian",
+      "sourceId": "lucian",
+      "sourceApiId": "ULucian19",
+      "sourceSlug": "lucian",
+      "name": "Lucian",
+      "tier": 2,
+      "range": 4,
+      "role": "Attack Caster",
+      "image": {
+        "full": "lucian.webp"
+      },
+      "faceImage": {
+        "full": "lucian.webp"
+      },
+      "trait": [
+        "jazz",
+        "hitmaker",
+        "encore"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/lucian"
+    },
+    "TFT19_lulu": {
+      "id": "TFT19_lulu",
+      "sourceId": "lulu",
+      "sourceApiId": "ULulu19",
+      "sourceSlug": "lulu",
+      "name": "Lulu",
+      "tier": 2,
+      "range": 4,
+      "role": "Magic Caster",
+      "image": {
+        "full": "lulu.webp"
+      },
+      "faceImage": {
+        "full": "lulu.webp"
+      },
+      "trait": [
+        "hyperpop",
+        "choreographer"
+      ],
+      "unlock": {
+        "description": "Have your Hyperpop champions cast 10 times with the trait active.",
+        "minLevel": 1
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/lulu"
+    },
+    "TFT19_lux": {
+      "id": "TFT19_lux",
+      "sourceId": "lux",
+      "sourceApiId": "ULux19",
+      "sourceSlug": "lux",
+      "name": "Lux",
+      "tier": 2,
+      "range": 4,
+      "role": "Magic Caster",
+      "image": {
+        "full": "lux.webp"
+      },
+      "faceImage": {
+        "full": "lux.webp"
+      },
+      "trait": [
+        "ionic-spark",
+        "prodigy"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/lux"
+    },
+    "TFT19_nasus": {
+      "id": "TFT19_nasus",
+      "sourceId": "nasus",
+      "sourceApiId": "UNasus19",
+      "sourceSlug": "nasus",
+      "name": "Nasus",
+      "tier": 2,
+      "range": 1,
+      "role": "Magic Tank",
+      "image": {
+        "full": "nasus.webp"
+      },
+      "faceImage": {
+        "full": "nasus.webp"
+      },
+      "trait": [
+        "classical",
+        "bodyguard"
+      ],
+      "unlock": {
+        "description": "Equip the required number of items to a Classical champion.",
+        "minLevel": 1
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/nasus"
+    },
+    "TFT19_qiyana": {
+      "id": "TFT19_qiyana",
+      "sourceId": "qiyana",
+      "sourceApiId": "UQiyana19",
+      "sourceSlug": "qiyana",
+      "name": "Qiyana",
+      "tier": 2,
+      "range": 1,
+      "role": "Attack Fighter",
+      "image": {
+        "full": "qiyana.webp"
+      },
+      "faceImage": {
+        "full": "qiyana.webp"
+      },
+      "trait": [
+        "true-damage",
+        "renegade"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/qiyana"
+    },
+    "TFT19_renata-glasc": {
+      "id": "TFT19_renata-glasc",
+      "sourceId": "renata-glasc",
+      "sourceApiId": "URenataGlasc19",
+      "sourceSlug": "renata-glasc",
+      "name": "Renata Glasc",
+      "tier": 2,
+      "range": 4,
+      "role": "Magic Caster",
+      "image": {
+        "full": "renata-glasc.webp"
+      },
+      "faceImage": {
+        "full": "renata-glasc.webp"
+      },
+      "trait": [
+        "classical",
+        "choreographer"
+      ],
+      "unlock": {
+        "description": "Equip the required number of items to a Classical or Choreographer champion.",
+        "minLevel": 1
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/renata-glasc"
+    },
+    "TFT19_renekton": {
+      "id": "TFT19_renekton",
+      "sourceId": "renekton",
+      "sourceApiId": "URenekton19",
+      "sourceSlug": "renekton",
+      "name": "Renekton",
+      "tier": 2,
+      "range": 1,
+      "role": "Attack Tank",
+      "image": {
+        "full": "renekton.webp"
+      },
+      "faceImage": {
+        "full": "renekton.webp"
+      },
+      "trait": [
+        "beach-pop",
+        "frontman"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/renekton"
+    },
+    "TFT19_samira": {
+      "id": "TFT19_samira",
+      "sourceId": "samira",
+      "sourceApiId": "USamira19",
+      "sourceSlug": "samira",
+      "name": "Samira",
+      "tier": 2,
+      "range": 4,
+      "role": "Attack Caster",
+      "image": {
+        "full": "samira.webp"
+      },
+      "faceImage": {
+        "full": "samira.webp"
+      },
+      "trait": [
+        "classical",
+        "renegade",
+        "trickshot"
+      ],
+      "unlock": {
+        "description": "2 items on a Classical, Renegade, or Trickshot champion.",
+        "minLevel": 1
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/samira"
+    },
+    "TFT19_seraphine": {
+      "id": "TFT19_seraphine",
+      "sourceId": "seraphine",
+      "sourceApiId": null,
+      "sourceSlug": "seraphine",
+      "name": "Seraphine",
+      "tier": 2,
+      "range": 4,
+      "role": "Magic Caster",
+      "image": {
+        "full": "seraphine.webp"
+      },
+      "faceImage": {
+        "full": "seraphine.webp"
+      },
+      "trait": [
+        "indie"
+      ],
+      "unlock": {
+        "description": "Reroll 4 times before Stage 2 Carousel.",
+        "minLevel": 1
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/seraphine"
+    },
+    "TFT19_tristana": {
+      "id": "TFT19_tristana",
+      "sourceId": "tristana",
+      "sourceApiId": "UTristana19",
+      "sourceSlug": "tristana",
+      "name": "Tristana",
+      "tier": 2,
+      "range": 4,
+      "role": "Attack Caster",
+      "image": {
+        "full": "tristana.webp"
+      },
+      "faceImage": {
+        "full": "tristana.webp"
+      },
+      "trait": [
+        "hyperpop",
+        "hitmaker"
+      ],
+      "unlock": {
+        "description": "Get 5 kills with Hyperpop active.",
+        "minLevel": 1
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/tristana"
+    },
+    "TFT19_amumu": {
+      "id": "TFT19_amumu",
+      "sourceId": "amumu",
+      "sourceApiId": "UAmumu19",
+      "sourceSlug": "amumu",
+      "name": "Amumu",
+      "tier": 3,
+      "range": 1,
+      "role": "Magic Tank",
+      "image": {
+        "full": "amumu.webp"
+      },
+      "faceImage": {
+        "full": "amumu.webp"
+      },
+      "trait": [
+        "emo"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/amumu"
+    },
+    "TFT19_bard": {
+      "id": "TFT19_bard",
+      "sourceId": "bard",
+      "sourceApiId": "UBard19",
+      "sourceSlug": "bard",
+      "name": "Bard",
+      "tier": 3,
+      "range": 4,
+      "role": "Magic Marksman",
+      "image": {
+        "full": "bard.webp"
+      },
+      "faceImage": {
+        "full": "bard.webp"
+      },
+      "trait": [
+        "jazz",
+        "swiftstriker"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/bard"
+    },
+    "TFT19_braum": {
+      "id": "TFT19_braum",
+      "sourceId": "braum",
+      "sourceApiId": "UBraum19",
+      "sourceSlug": "braum",
+      "name": "Braum",
+      "tier": 3,
+      "range": 1,
+      "role": "Magic Tank",
+      "image": {
+        "full": "braum.webp"
+      },
+      "faceImage": {
+        "full": "braum.webp"
+      },
+      "trait": [
+        "illbeats",
+        "juggernaut"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/braum"
+    },
+    "TFT19_briar": {
+      "id": "TFT19_briar",
+      "sourceId": "briar",
+      "sourceApiId": "UBriar19",
+      "sourceSlug": "briar",
+      "name": "Briar",
+      "tier": 3,
+      "range": 1,
+      "role": "Attack Assassin",
+      "image": {
+        "full": "briar.webp"
+      },
+      "faceImage": {
+        "full": "briar.webp"
+      },
+      "trait": [
+        "ionic-spark",
+        "slayer"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/briar"
+    },
+    "TFT19_draven": {
+      "id": "TFT19_draven",
+      "sourceId": "draven",
+      "sourceApiId": "UDraven19",
+      "sourceSlug": "draven",
+      "name": "Draven",
+      "tier": 3,
+      "range": 4,
+      "role": "Attack Caster",
+      "image": {
+        "full": "draven.webp"
+      },
+      "faceImage": {
+        "full": "draven.webp"
+      },
+      "trait": [
+        "illbeats",
+        "trickshot"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/draven"
+    },
+    "TFT19_ekko": {
+      "id": "TFT19_ekko",
+      "sourceId": "ekko",
+      "sourceApiId": "UEkko19",
+      "sourceSlug": "ekko",
+      "name": "Ekko",
+      "tier": 3,
+      "range": 1,
+      "role": "Magic Tank",
+      "image": {
+        "full": "ekko.webp"
+      },
+      "faceImage": {
+        "full": "ekko.webp"
+      },
+      "trait": [
+        "true-damage",
+        "juggernaut",
+        "prodigy"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/ekko"
+    },
+    "TFT19_evelynn": {
+      "id": "TFT19_evelynn",
+      "sourceId": "evelynn",
+      "sourceApiId": "UEvelynn19",
+      "sourceSlug": "evelynn",
+      "name": "Evelynn",
+      "tier": 3,
+      "range": 1,
+      "role": "Magic Fighter",
+      "image": {
+        "full": "evelynn.webp"
+      },
+      "faceImage": {
+        "full": "evelynn.webp"
+      },
+      "trait": [
+        "k-da",
+        "renegade"
+      ],
+      "unlock": {
+        "description": "3 unique K/DA or Renegade champions.",
+        "minLevel": 1
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/evelynn"
+    },
+    "TFT19_galio": {
+      "id": "TFT19_galio",
+      "sourceId": "galio",
+      "sourceApiId": "UGalio19",
+      "sourceSlug": "galio",
+      "name": "Galio",
+      "tier": 3,
+      "range": 1,
+      "role": "Magic Tank",
+      "image": {
+        "full": "galio.webp"
+      },
+      "faceImage": {
+        "full": "galio.webp"
+      },
+      "trait": [
+        "jazz",
+        "frontman"
+      ],
+      "unlock": {
+        "description": "Have the required number of Bodyguard, Juggernaut, or Frontman traits active. Level 7",
+        "minLevel": 7
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/galio"
+    },
+    "TFT19_k-sante": {
+      "id": "TFT19_k-sante",
+      "sourceId": "k-sante",
+      "sourceApiId": "UKSante19",
+      "sourceSlug": "k-sante",
+      "name": "K'Sante",
+      "tier": 3,
+      "range": 1,
+      "role": "Attack Tank",
+      "image": {
+        "full": "k-sante.webp"
+      },
+      "faceImage": {
+        "full": "k-sante.webp"
+      },
+      "trait": [
+        "heartsteel",
+        "bodyguard"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/k-sante"
+    },
+    "TFT19_kai-sa": {
+      "id": "TFT19_kai-sa",
+      "sourceId": "kai-sa",
+      "sourceApiId": "UKaisa19",
+      "sourceSlug": "kai-sa",
+      "name": "Kai'Sa",
+      "tier": 3,
+      "range": 5,
+      "role": "Attack Marksman",
+      "image": {
+        "full": "kai-sa.webp"
+      },
+      "faceImage": {
+        "full": "kai-sa.webp"
+      },
+      "trait": [
+        "k-da",
+        "trickshot"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/kai-sa"
+    },
+    "TFT19_malzahar": {
+      "id": "TFT19_malzahar",
+      "sourceId": "malzahar",
+      "sourceApiId": "UMalzahar19",
+      "sourceSlug": "malzahar",
+      "name": "Malzahar",
+      "tier": 3,
+      "range": 4,
+      "role": "Magic Caster",
+      "image": {
+        "full": "malzahar.webp"
+      },
+      "faceImage": {
+        "full": "malzahar.webp"
+      },
+      "trait": [
+        "composer",
+        "prodigy"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/malzahar"
+    },
+    "TFT19_senna": {
+      "id": "TFT19_senna",
+      "sourceId": "senna",
+      "sourceApiId": "USenna19",
+      "sourceSlug": "senna",
+      "name": "Senna",
+      "tier": 3,
+      "range": 4,
+      "role": "Attack Caster",
+      "image": {
+        "full": "senna.webp"
+      },
+      "faceImage": {
+        "full": "senna.webp"
+      },
+      "trait": [
+        "true-damage",
+        "hitmaker"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/senna"
+    },
+    "TFT19_swain": {
+      "id": "TFT19_swain",
+      "sourceId": "swain",
+      "sourceApiId": "USwain19",
+      "sourceSlug": "swain",
+      "name": "Swain",
+      "tier": 3,
+      "range": 1,
+      "role": "Magic Tank",
+      "image": {
+        "full": "swain.webp"
+      },
+      "faceImage": {
+        "full": "swain.webp"
+      },
+      "trait": [
+        "rock",
+        "arcanist",
+        "frontman"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/swain"
+    },
+    "TFT19_syndra": {
+      "id": "TFT19_syndra",
+      "sourceId": "syndra",
+      "sourceApiId": "USyndra19",
+      "sourceSlug": "syndra",
+      "name": "Syndra",
+      "tier": 3,
+      "range": 4,
+      "role": "Magic Caster",
+      "image": {
+        "full": "syndra.webp"
+      },
+      "faceImage": {
+        "full": "syndra.webp"
+      },
+      "trait": [
+        "beach-pop",
+        "choreographer"
+      ],
+      "unlock": {
+        "description": "Field the required number of unique star levels of Beach Pop or Choreographer.",
+        "minLevel": 1
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/syndra"
+    },
+    "TFT19_tibbers": {
+      "id": "TFT19_tibbers",
+      "sourceId": "tibbers",
+      "sourceApiId": "UTibbers19",
+      "sourceSlug": "tibbers",
+      "name": "Tibbers",
+      "tier": 3,
+      "range": 1,
+      "role": "Attack Tank",
+      "image": {
+        "full": "tibbers.webp"
+      },
+      "faceImage": {
+        "full": "tibbers.webp"
+      },
+      "trait": [
+        "ionic-spark",
+        "bodyguard"
+      ],
+      "unlock": {
+        "description": "2-star Annie holding 1 item.",
+        "minLevel": 1
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/tibbers"
+    },
+    "TFT19_viego": {
+      "id": "TFT19_viego",
+      "sourceId": "viego",
+      "sourceApiId": "UViego19",
+      "sourceSlug": "viego",
+      "name": "Viego",
+      "tier": 3,
+      "range": 1,
+      "role": "Attack Fighter",
+      "image": {
+        "full": "viego.webp"
+      },
+      "faceImage": {
+        "full": "viego.webp"
+      },
+      "trait": [
+        "pentakill",
+        "choreographer",
+        "slayer"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/viego"
+    },
+    "TFT19_ahri": {
+      "id": "TFT19_ahri",
+      "sourceId": "ahri",
+      "sourceApiId": "UAhri",
+      "sourceSlug": "ahri",
+      "name": "Ahri",
+      "tier": 4,
+      "range": 4,
+      "role": "Magic Caster",
+      "image": {
+        "full": "ahri.webp"
+      },
+      "faceImage": {
+        "full": "ahri.webp"
+      },
+      "trait": [
+        "k-da",
+        "choreographer"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/ahri"
+    },
+    "TFT19_alistar": {
+      "id": "TFT19_alistar",
+      "sourceId": "alistar",
+      "sourceApiId": "UAlistar19",
+      "sourceSlug": "alistar",
+      "name": "Alistar",
+      "tier": 4,
+      "range": 1,
+      "role": "Magic Tank",
+      "image": {
+        "full": "alistar.webp"
+      },
+      "faceImage": {
+        "full": "alistar.webp"
+      },
+      "trait": [
+        "country"
+      ],
+      "unlock": {
+        "description": "A Chain Vest equipped to a Caster or Marksman. Level 7",
+        "minLevel": 7
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/alistar"
+    },
+    "TFT19_alune": {
+      "id": "TFT19_alune",
+      "sourceId": "alune",
+      "sourceApiId": "UAlune19",
+      "sourceSlug": "alune",
+      "name": "Alune",
+      "tier": 4,
+      "range": 4,
+      "role": "Magic Caster",
+      "image": {
+        "full": "alune.webp"
+      },
+      "faceImage": {
+        "full": "alune.webp"
+      },
+      "trait": [
+        "heartsteel",
+        "manager",
+        "prodigy"
+      ],
+      "unlock": {
+        "description": "4 unique Heartsteel or Prodigy champions. Level 7",
+        "minLevel": 7
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/alune"
+    },
+    "TFT19_aurora": {
+      "id": "TFT19_aurora",
+      "sourceId": "aurora",
+      "sourceApiId": "UAurora19",
+      "sourceSlug": "aurora",
+      "name": "Aurora",
+      "tier": 4,
+      "range": 4,
+      "role": "Magic Caster",
+      "image": {
+        "full": "aurora.webp"
+      },
+      "faceImage": {
+        "full": "aurora.webp"
+      },
+      "trait": [
+        "ionic-spark",
+        "renegade"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/aurora"
+    },
+    "TFT19_garen": {
+      "id": "TFT19_garen",
+      "sourceId": "garen",
+      "sourceApiId": "UGaren19",
+      "sourceSlug": "garen",
+      "name": "Garen",
+      "tier": 4,
+      "range": 1,
+      "role": "Attack Tank",
+      "image": {
+        "full": "garen.webp"
+      },
+      "faceImage": {
+        "full": "garen.webp"
+      },
+      "trait": [
+        "synthwave",
+        "choreographer"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/garen"
+    },
+    "TFT19_graves": {
+      "id": "TFT19_graves",
+      "sourceId": "graves",
+      "sourceApiId": "UGraves19",
+      "sourceSlug": "graves",
+      "name": "Graves",
+      "tier": 4,
+      "range": 2,
+      "role": "Attack Fighter",
+      "image": {
+        "full": "graves.webp"
+      },
+      "faceImage": {
+        "full": "graves.webp"
+      },
+      "trait": [
+        "beach-pop",
+        "renegade"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/graves"
+    },
+    "TFT19_jhin": {
+      "id": "TFT19_jhin",
+      "sourceId": "jhin",
+      "sourceApiId": "UJhin19",
+      "sourceSlug": "jhin",
+      "name": "Jhin",
+      "tier": 4,
+      "range": 5,
+      "role": "Attack Specialist",
+      "image": {
+        "full": "jhin.webp"
+      },
+      "faceImage": {
+        "full": "jhin.webp"
+      },
+      "trait": [
+        "classical",
+        "encore"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/jhin"
+    },
+    "TFT19_jinx": {
+      "id": "TFT19_jinx",
+      "sourceId": "jinx",
+      "sourceApiId": "UJinx19",
+      "sourceSlug": "jinx",
+      "name": "Jinx",
+      "tier": 4,
+      "range": 4,
+      "role": "Attack Marksman",
+      "image": {
+        "full": "jinx.webp"
+      },
+      "faceImage": {
+        "full": "jinx.webp"
+      },
+      "trait": [
+        "ionic-spark",
+        "hitmaker"
+      ],
+      "unlock": {
+        "description": "3 items on an Ionic Spark or Hitmaker champion. Level 7",
+        "minLevel": 7
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/jinx"
+    },
+    "TFT19_kayle": {
+      "id": "TFT19_kayle",
+      "sourceId": "kayle",
+      "sourceApiId": "UKayle19",
+      "sourceSlug": "kayle",
+      "name": "Kayle",
+      "tier": 4,
+      "range": 4,
+      "role": "Magic Marksman",
+      "image": {
+        "full": "kayle.webp"
+      },
+      "faceImage": {
+        "full": "kayle.webp"
+      },
+      "trait": [
+        "pentakill",
+        "swiftstriker"
+      ],
+      "unlock": {
+        "description": "4 unique Pentakill or Swiftstriker champions. Level 7",
+        "minLevel": 7
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/kayle"
+    },
+    "TFT19_leona": {
+      "id": "TFT19_leona",
+      "sourceId": "leona",
+      "sourceApiId": "ULeona19",
+      "sourceSlug": "leona",
+      "name": "Leona",
+      "tier": 4,
+      "range": 1,
+      "role": "Magic Tank",
+      "image": {
+        "full": "leona.webp"
+      },
+      "faceImage": {
+        "full": "leona.webp"
+      },
+      "trait": [
+        "k-da",
+        "bodyguard",
+        "manager"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/leona"
+    },
+    "TFT19_locke": {
+      "id": "TFT19_locke",
+      "sourceId": "locke",
+      "sourceApiId": "ULocke19",
+      "sourceSlug": "locke",
+      "name": "Locke",
+      "tier": 4,
+      "range": 1,
+      "role": "Magic Assassin",
+      "image": {
+        "full": "locke.webp"
+      },
+      "faceImage": {
+        "full": "locke.webp"
+      },
+      "trait": [
+        "rock",
+        "swiftstriker"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/locke"
+    },
+    "TFT19_mel": {
+      "id": "TFT19_mel",
+      "sourceId": "mel",
+      "sourceApiId": "UMel19",
+      "sourceSlug": "mel",
+      "name": "Mel",
+      "tier": 4,
+      "range": 4,
+      "role": "Magic Caster",
+      "image": {
+        "full": "mel.webp"
+      },
+      "faceImage": {
+        "full": "mel.webp"
+      },
+      "trait": [
+        "r-and-b",
+        "arcanist"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/mel"
+    },
+    "TFT19_shyvana": {
+      "id": "TFT19_shyvana",
+      "sourceId": "shyvana",
+      "sourceApiId": "UShyvana19",
+      "sourceSlug": "shyvana",
+      "name": "Shyvana",
+      "tier": 4,
+      "range": 1,
+      "role": "Magic Tank",
+      "image": {
+        "full": "shyvana.webp"
+      },
+      "faceImage": {
+        "full": "shyvana.webp"
+      },
+      "trait": [
+        "ionic-spark",
+        "frontman"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/shyvana"
+    },
+    "TFT19_thresh": {
+      "id": "TFT19_thresh",
+      "sourceId": "thresh",
+      "sourceApiId": "UThresh19",
+      "sourceSlug": "thresh",
+      "name": "Thresh",
+      "tier": 4,
+      "range": 1,
+      "role": "Magic Tank",
+      "image": {
+        "full": "thresh.webp"
+      },
+      "faceImage": {
+        "full": "thresh.webp"
+      },
+      "trait": [
+        "classical",
+        "frontman"
+      ],
+      "unlock": {
+        "description": "Enemies spend 275 seconds Captivated by Classical.",
+        "minLevel": 1
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/thresh"
+    },
+    "TFT19_vayne": {
+      "id": "TFT19_vayne",
+      "sourceId": "vayne",
+      "sourceApiId": "UVayne19",
+      "sourceSlug": "vayne",
+      "name": "Vayne",
+      "tier": 4,
+      "range": 5,
+      "role": "Attack Marksman",
+      "image": {
+        "full": "vayne.webp"
+      },
+      "faceImage": {
+        "full": "vayne.webp"
+      },
+      "trait": [
+        "rock",
+        "trickshot"
+      ],
+      "unlock": {
+        "description": "5 unique star levels of Rock or Trickshot. Level 7",
+        "minLevel": 7
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/vayne"
+    },
+    "TFT19_wukong": {
+      "id": "TFT19_wukong",
+      "sourceId": "wukong",
+      "sourceApiId": "UWukong19",
+      "sourceSlug": "wukong",
+      "name": "Wukong",
+      "tier": 4,
+      "range": 1,
+      "role": "Attack Tank",
+      "image": {
+        "full": "wukong.webp"
+      },
+      "faceImage": {
+        "full": "wukong.webp"
+      },
+      "trait": [
+        "gu-feng"
+      ],
+      "unlock": {
+        "description": "Allies deal 25000 damage while fielding Xayah.",
+        "minLevel": 1
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/wukong"
+    },
+    "TFT19_xayah": {
+      "id": "TFT19_xayah",
+      "sourceId": "xayah",
+      "sourceApiId": "UXayah19",
+      "sourceSlug": "xayah",
+      "name": "Xayah",
+      "tier": 4,
+      "range": 4,
+      "role": "Attack Caster",
+      "image": {
+        "full": "xayah.webp"
+      },
+      "faceImage": {
+        "full": "xayah.webp"
+      },
+      "trait": [
+        "gu-feng",
+        "hitmaker"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/xayah"
+    },
+    "TFT19_yasuo": {
+      "id": "TFT19_yasuo",
+      "sourceId": "yasuo",
+      "sourceApiId": "UYasuo19",
+      "sourceSlug": "yasuo",
+      "name": "Yasuo",
+      "tier": 4,
+      "range": 1,
+      "role": "Attack Fighter",
+      "image": {
+        "full": "yasuo.webp"
+      },
+      "faceImage": {
+        "full": "yasuo.webp"
+      },
+      "trait": [
+        "true-damage",
+        "slayer"
+      ],
+      "unlock": {
+        "description": "6 unique star levels of True Damage or Slayer champions. Level 7",
+        "minLevel": 7
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/yasuo"
+    },
+    "TFT19_yone": {
+      "id": "TFT19_yone",
+      "sourceId": "yone",
+      "sourceApiId": "UYone19",
+      "sourceSlug": "yone",
+      "name": "Yone",
+      "tier": 4,
+      "range": 1,
+      "role": "Attack Fighter",
+      "image": {
+        "full": "yone.webp"
+      },
+      "faceImage": {
+        "full": "yone.webp"
+      },
+      "trait": [
+        "heartsteel",
+        "slayer"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/yone"
+    },
+    "TFT19_yorick": {
+      "id": "TFT19_yorick",
+      "sourceId": "yorick",
+      "sourceApiId": "UYorick19",
+      "sourceSlug": "yorick",
+      "name": "Yorick",
+      "tier": 4,
+      "range": 1,
+      "role": "Magic Tank",
+      "image": {
+        "full": "yorick.webp"
+      },
+      "faceImage": {
+        "full": "yorick.webp"
+      },
+      "trait": [
+        "pentakill",
+        "juggernaut"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/yorick"
+    },
+    "TFT19_yuumi": {
+      "id": "TFT19_yuumi",
+      "sourceId": "yuumi",
+      "sourceApiId": "UYuumi19",
+      "sourceSlug": "yuumi",
+      "name": "Yuumi",
+      "tier": 4,
+      "range": 4,
+      "role": "Magic Caster",
+      "image": {
+        "full": "yuumi.webp"
+      },
+      "faceImage": {
+        "full": "yuumi.webp"
+      },
+      "trait": [
+        "illbeats",
+        "encore"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/yuumi"
+    },
+    "TFT19_zac": {
+      "id": "TFT19_zac",
+      "sourceId": "zac",
+      "sourceApiId": "UZac19",
+      "sourceSlug": "zac",
+      "name": "Zac",
+      "tier": 4,
+      "range": 1,
+      "role": "Magic Tank",
+      "image": {
+        "full": "zac.webp"
+      },
+      "faceImage": {
+        "full": "zac.webp"
+      },
+      "trait": [
+        "beach-pop",
+        "juggernaut"
+      ],
+      "unlock": {
+        "description": "5 unique Beach Pop or Juggernaut champions. Level 7",
+        "minLevel": 7
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/zac"
+    },
+    "TFT19_akali-k-da": {
+      "id": "TFT19_akali-k-da",
+      "sourceId": "akali-k-da",
+      "sourceApiId": "UAkaliKDA19",
+      "sourceSlug": "akali-k-da",
+      "name": "Akali (K/DA)",
+      "tier": 5,
+      "range": 1,
+      "role": "Attack Assassin",
+      "image": {
+        "full": "akali-k-da.webp"
+      },
+      "faceImage": {
+        "full": "akali-k-da.webp"
+      },
+      "trait": [
+        "k-da"
+      ],
+      "unlock": {
+        "description": "12 unique star levels of K/DA without True Damage Akali unlocked.",
+        "minLevel": 1
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/akali-k-da"
+    },
+    "TFT19_akali-true-damage": {
+      "id": "TFT19_akali-true-damage",
+      "sourceId": "akali-true-damage",
+      "sourceApiId": "UTrueDamage19",
+      "sourceSlug": "akali-true-damage",
+      "name": "Akali (True Damage)",
+      "tier": 5,
+      "range": 1,
+      "role": "Magic Fighter",
+      "image": {
+        "full": "akali-true-damage.webp"
+      },
+      "faceImage": {
+        "full": "akali-true-damage.webp"
+      },
+      "trait": [
+        "true-damage",
+        "freestyle"
+      ],
+      "unlock": {
+        "description": "Earn 320 True Damage Bling without K/DA Akali unlocked.",
+        "minLevel": 1
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/akali-true-damage"
+    },
+    "TFT19_aphelios": {
+      "id": "TFT19_aphelios",
+      "sourceId": "aphelios",
+      "sourceApiId": "UAphelios19",
+      "sourceSlug": "aphelios",
+      "name": "Aphelios",
+      "tier": 5,
+      "range": 5,
+      "role": "Attack Marksman",
+      "image": {
+        "full": "aphelios.webp"
+      },
+      "faceImage": {
+        "full": "aphelios.webp"
+      },
+      "trait": [
+        "heartsteel"
+      ],
+      "unlock": {
+        "description": "2-star Alune or Yone.",
+        "minLevel": 1
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/aphelios"
+    },
+    "TFT19_dr-mundo": {
+      "id": "TFT19_dr-mundo",
+      "sourceId": "dr-mundo",
+      "sourceApiId": "UDrMundo19",
+      "sourceSlug": "dr-mundo",
+      "name": "Dr. Mundo",
+      "tier": 5,
+      "range": 1,
+      "role": "Magic Tank",
+      "image": {
+        "full": "dr-mundo.webp"
+      },
+      "faceImage": {
+        "full": "dr-mundo.webp"
+      },
+      "trait": [
+        "record-mogul",
+        "manager"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/dr-mundo"
+    },
+    "TFT19_gwen": {
+      "id": "TFT19_gwen",
+      "sourceId": "gwen",
+      "sourceApiId": "UGwen19",
+      "sourceSlug": "gwen",
+      "name": "Gwen",
+      "tier": 5,
+      "range": 2,
+      "role": "Magic Fighter",
+      "image": {
+        "full": "gwen.webp"
+      },
+      "faceImage": {
+        "full": "gwen.webp"
+      },
+      "trait": [
+        "ionic-spark",
+        "melodic-heart"
+      ],
+      "unlock": {
+        "description": "Ionic Spark fans cheer 250 times.",
+        "minLevel": 1
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/gwen"
+    },
+    "TFT19_janna": {
+      "id": "TFT19_janna",
+      "sourceId": "janna",
+      "sourceApiId": "UJanna19",
+      "sourceSlug": "janna",
+      "name": "Janna",
+      "tier": 5,
+      "range": 4,
+      "role": "Magic Caster",
+      "image": {
+        "full": "janna.webp"
+      },
+      "faceImage": {
+        "full": "janna.webp"
+      },
+      "trait": [
+        "windblessed",
+        "gu-feng",
+        "prodigy"
+      ],
+      "unlock": {
+        "description": "Earn 25 interest while fielding Xayah.",
+        "minLevel": 1
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/janna"
+    },
+    "TFT19_lee-sin": {
+      "id": "TFT19_lee-sin",
+      "sourceId": "lee-sin",
+      "sourceApiId": "ULeeSin19",
+      "sourceSlug": "lee-sin",
+      "name": "Lee Sin",
+      "tier": 5,
+      "range": 1,
+      "role": "Attack Fighter",
+      "image": {
+        "full": "lee-sin.webp"
+      },
+      "faceImage": {
+        "full": "lee-sin.webp"
+      },
+      "trait": [
+        "gu-feng"
+      ],
+      "unlock": {
+        "description": "Deal 40 player damage while fielding Xayah.",
+        "minLevel": 1
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/lee-sin"
+    },
+    "TFT19_miss-fortune": {
+      "id": "TFT19_miss-fortune",
+      "sourceId": "miss-fortune",
+      "sourceApiId": "UMissFortune19",
+      "sourceSlug": "miss-fortune",
+      "name": "Miss Fortune",
+      "tier": 5,
+      "range": 4,
+      "role": "Attack Caster",
+      "image": {
+        "full": "miss-fortune.webp"
+      },
+      "faceImage": {
+        "full": "miss-fortune.webp"
+      },
+      "trait": [
+        "8-bit",
+        "hitmaker"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/miss-fortune"
+    },
+    "TFT19_mordekaiser": {
+      "id": "TFT19_mordekaiser",
+      "sourceId": "mordekaiser",
+      "sourceApiId": "UMordekaiser19",
+      "sourceSlug": "mordekaiser",
+      "name": "Mordekaiser",
+      "tier": 5,
+      "range": 1,
+      "role": "Magic Fighter",
+      "image": {
+        "full": "mordekaiser.webp"
+      },
+      "faceImage": {
+        "full": "mordekaiser.webp"
+      },
+      "trait": [
+        "pentakill"
+      ],
+      "unlock": {
+        "description": "9 unique star levels of Pentakill.",
+        "minLevel": 1
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/mordekaiser"
+    },
+    "TFT19_nidalee": {
+      "id": "TFT19_nidalee",
+      "sourceId": "nidalee",
+      "sourceApiId": "UNidalee19",
+      "sourceSlug": "nidalee",
+      "name": "Nidalee",
+      "tier": 5,
+      "range": 6,
+      "role": "Magic Fighter",
+      "image": {
+        "full": "nidalee.webp"
+      },
+      "faceImage": {
+        "full": "nidalee.webp"
+      },
+      "trait": [
+        "mariachi",
+        "choreographer"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/nidalee"
+    },
+    "TFT19_nunu-and-willump": {
+      "id": "TFT19_nunu-and-willump",
+      "sourceId": "nunu-and-willump",
+      "sourceApiId": "UNunu19",
+      "sourceSlug": "nunu-and-willump",
+      "name": "Nunu & Willump",
+      "tier": 5,
+      "range": 1,
+      "role": "Magic Specialist",
+      "image": {
+        "full": "nunu-and-willump.webp"
+      },
+      "faceImage": {
+        "full": "nunu-and-willump.webp"
+      },
+      "trait": [
+        "disco",
+        "frontman"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/nunu-and-willump"
+    },
+    "TFT19_pyke": {
+      "id": "TFT19_pyke",
+      "sourceId": "pyke",
+      "sourceApiId": "UPyke19",
+      "sourceSlug": "pyke",
+      "name": "Pyke",
+      "tier": 5,
+      "range": 1,
+      "role": "Attack Fighter",
+      "image": {
+        "full": "pyke.webp"
+      },
+      "faceImage": {
+        "full": "pyke.webp"
+      },
+      "trait": [
+        "rock",
+        "renegade"
+      ],
+      "unlock": {
+        "description": "Have 85 or more gold at the end of combat. Level 7",
+        "minLevel": 7
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/pyke"
+    },
+    "TFT19_rell": {
+      "id": "TFT19_rell",
+      "sourceId": "rell",
+      "sourceApiId": "URell19",
+      "sourceSlug": "rell",
+      "name": "Rell",
+      "tier": 5,
+      "range": 1,
+      "role": "Magic Tank",
+      "image": {
+        "full": "rell.webp"
+      },
+      "faceImage": {
+        "full": "rell.webp"
+      },
+      "trait": [
+        "r-and-b",
+        "beat-master"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/rell"
+    },
+    "TFT19_taliyah": {
+      "id": "TFT19_taliyah",
+      "sourceId": "taliyah",
+      "sourceApiId": "UTaliyah19",
+      "sourceSlug": "taliyah",
+      "name": "Taliyah",
+      "tier": 5,
+      "range": 4,
+      "role": "Magic Caster",
+      "image": {
+        "full": "taliyah.webp"
+      },
+      "faceImage": {
+        "full": "taliyah.webp"
+      },
+      "trait": [
+        "beach-pop",
+        "encore"
+      ],
+      "unlock": {
+        "description": "A champion of each cost starts in a Beach Pop hex.",
+        "minLevel": 1
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/taliyah"
+    },
+    "TFT19_teemo": {
+      "id": "TFT19_teemo",
+      "sourceId": "teemo",
+      "sourceApiId": "UTeemo19",
+      "sourceSlug": "teemo",
+      "name": "Teemo",
+      "tier": 5,
+      "range": 4,
+      "role": "Magic Caster",
+      "image": {
+        "full": "teemo.webp"
+      },
+      "faceImage": {
+        "full": "teemo.webp"
+      },
+      "trait": [
+        "hyperpop",
+        "hype-man"
+      ],
+      "unlock": {
+        "description": "Collect 900 Hyperpop Hype.",
+        "minLevel": 1
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/teemo"
+    },
+    "TFT19_twisted-fate": {
+      "id": "TFT19_twisted-fate",
+      "sourceId": "twisted-fate",
+      "sourceApiId": "UTwistedFate19",
+      "sourceSlug": "twisted-fate",
+      "name": "Twisted Fate",
+      "tier": 5,
+      "range": 4,
+      "role": "Magic Marksman",
+      "image": {
+        "full": "twisted-fate.webp"
+      },
+      "faceImage": {
+        "full": "twisted-fate.webp"
+      },
+      "trait": [
+        "tango",
+        "trickshot"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/twisted-fate"
+    },
+    "TFT19_vi": {
+      "id": "TFT19_vi",
+      "sourceId": "vi",
+      "sourceApiId": "UVi19",
+      "sourceSlug": "vi",
+      "name": "Vi",
+      "tier": 5,
+      "range": 1,
+      "role": "Attack Fighter",
+      "image": {
+        "full": "vi.webp"
+      },
+      "faceImage": {
+        "full": "vi.webp"
+      },
+      "trait": [
+        "edm",
+        "juggernaut"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/vi"
+    },
+    "TFT19_vladimir": {
+      "id": "TFT19_vladimir",
+      "sourceId": "vladimir",
+      "sourceApiId": "UVladimir19",
+      "sourceSlug": "vladimir",
+      "name": "Vladimir",
+      "tier": 5,
+      "range": 2,
+      "role": "Magic Fighter",
+      "image": {
+        "full": "vladimir.webp"
+      },
+      "faceImage": {
+        "full": "vladimir.webp"
+      },
+      "trait": [
+        "classical",
+        "arcanist"
+      ],
+      "unlock": {
+        "description": "Only 1 champion in the 2 front rows of the battlefield. Level 8",
+        "minLevel": 8
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/vladimir"
+    },
+    "TFT19_zeri": {
+      "id": "TFT19_zeri",
+      "sourceId": "zeri",
+      "sourceApiId": "UZeri19",
+      "sourceSlug": "zeri",
+      "name": "Zeri",
+      "tier": 5,
+      "range": 4,
+      "role": "Attack Caster",
+      "image": {
+        "full": "zeri.webp"
+      },
+      "faceImage": {
+        "full": "zeri.webp"
+      },
+      "trait": [
+        "goth",
+        "swiftstriker"
+      ],
+      "unlock": null,
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/zeri"
+    },
+    "TFT19_baron-nashor": {
+      "id": "TFT19_baron-nashor",
+      "sourceId": "baron-nashor",
+      "sourceApiId": "UBaronNashor19",
+      "sourceSlug": "baron-nashor",
+      "name": "Baron Nashor",
+      "tier": 7,
+      "range": 2,
+      "role": "Attack Fighter",
+      "image": {
+        "full": "baron-nashor.webp"
+      },
+      "faceImage": {
+        "full": "baron-nashor.webp"
+      },
+      "trait": [
+        "one-monster-band"
+      ],
+      "unlock": {
+        "description": "Collect all 5 members of Baron's ensemble. Deal 60000 damage with your strongest Malzahar.",
+        "minLevel": 1
+      },
+      "teamSlots": 2,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/baron-nashor"
+    },
+    "TFT19_rakan": {
+      "id": "TFT19_rakan",
+      "sourceId": "rakan",
+      "sourceApiId": "URakan19",
+      "sourceSlug": "rakan",
+      "name": "Rakan",
+      "tier": 7,
+      "range": 2,
+      "role": "Magic Assassin",
+      "image": {
+        "full": "rakan.webp"
+      },
+      "faceImage": {
+        "full": "rakan.webp"
+      },
+      "trait": [
+        "boy-band",
+        "choreographer"
+      ],
+      "unlock": {
+        "description": "Win 4 combats in a row at Level 8+ or lose 3 combats in a row at Level 8+",
+        "minLevel": 8
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/rakan"
+    },
+    "TFT19_smeech": {
+      "id": "TFT19_smeech",
+      "sourceId": "smeech",
+      "sourceApiId": "USmeech19",
+      "sourceSlug": "smeech",
+      "name": "Smeech",
+      "tier": 7,
+      "range": 1,
+      "role": "Attack Specialist",
+      "image": {
+        "full": "smeech.webp"
+      },
+      "faceImage": {
+        "full": "smeech.webp"
+      },
+      "trait": [
+        "jazz",
+        "slayer"
+      ],
+      "unlock": {
+        "description": "Activate 8 or more non-unique traits. Level 9",
+        "minLevel": 9
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/smeech"
+    },
+    "TFT19_sona": {
+      "id": "TFT19_sona",
+      "sourceId": "sona",
+      "sourceApiId": "USona19",
+      "sourceSlug": "sona",
+      "name": "Sona",
+      "tier": 7,
+      "range": 10,
+      "role": "Magic Specialist",
+      "image": {
+        "full": "sona.webp"
+      },
+      "faceImage": {
+        "full": "sona.webp"
+      },
+      "trait": [
+        "producer",
+        "collab"
+      ],
+      "unlock": {
+        "description": "Collab champions are inspired 15 times during player combat. Level 10",
+        "minLevel": 10
+      },
+      "teamSlots": 1,
+      "unitType": "champion",
+      "sourceUrl": "https://tft.ninja/sets/19/units/sona"
+    }
+  }
+}

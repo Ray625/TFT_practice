@@ -1,0 +1,1354 @@
+{
+  "type": "tft-trait",
+  "version": "19.1.0.6018196",
+  "data": {
+    "TFT19_arcanist": {
+      "id": "TFT19_arcanist",
+      "name": "Arcanist",
+      "sourceId": "arcanist",
+      "image": {
+        "full": "arcanist.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 2,
+          "maxUnits": 999,
+          "style": 1,
+          "description": "12% AP, 25% AP for Arcanists",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 4,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "18% AP, 50% AP for Arcanists",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 6,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "30% AP, 75% AP for Arcanists",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "Your team gains Ability Power, Arcanists gain more. 2 12% AP, 25% AP for Arcanists 4 18% AP, 50% AP for Arcanists 6 30% AP, 75% AP for Arcanists"
+    },
+    "TFT19_beach-pop": {
+      "id": "TFT19_beach-pop",
+      "name": "Beach Pop",
+      "sourceId": "beach-pop",
+      "image": {
+        "full": "beach-pop.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 3,
+          "maxUnits": 999,
+          "style": 1,
+          "description": "1 Instrument; bonus Attack Speed, Mana regeneration",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 5,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "2 Instruments; bonus Attack Speed, Mana regeneration",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 7,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "AND periodically, an ocean breeze heals Beach Pop champions and grants them Mana.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "Gain placeable instruments that empower adjacent allies. Empowered allies regenerate 2% Health every 3 seconds. Empowered Beach Pop champions gain Attack Speed and also regenerate Mana every 3 seconds. 3 1 Instrument; bonus Attack Speed, Mana regeneration 5 2 Instruments; bonus Attack Speed, Mana regeneration 7 AND periodically, an ocean breeze heals Beach Pop champions and grants them Mana."
+    },
+    "TFT19_bodyguard": {
+      "id": "TFT19_bodyguard",
+      "name": "Bodyguard",
+      "sourceId": "bodyguard",
+      "image": {
+        "full": "bodyguard.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 2,
+          "maxUnits": 999,
+          "style": 1,
+          "description": "22 Armor/MR",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 4,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "55 Armor/MR",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 6,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "105 Armor/MR",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "While at least one Bodyguard is alive, your team gains 15 Armor and Magic Resist. Bodyguards gain more. 2 22 Armor/MR 4 55 Armor/MR 6 105 Armor/MR"
+    },
+    "TFT19_choreographer": {
+      "id": "TFT19_choreographer",
+      "name": "Choreographer",
+      "sourceId": "choreographer",
+      "image": {
+        "full": "choreographer.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 2,
+          "maxUnits": 999,
+          "style": 1,
+          "description": "150 Shield; 6% Damage Amp",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 3,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "225 Shield; 10% Damage Amp",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 4,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "375 Shield; 15% Damage Amp",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 5,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "550 Shield; 20% Damage Amp",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "Allies who start in the front 2 rows gain Shield. All other allies gain Damage Amp. Choreographers gain double. 2 150 Shield; 6% Damage Amp 3 225 Shield; 10% Damage Amp 4 375 Shield; 15% Damage Amp 5 550 Shield; 20% Damage Amp"
+    },
+    "TFT19_classical": {
+      "id": "TFT19_classical",
+      "name": "Classical",
+      "sourceId": "classical",
+      "image": {
+        "full": "classical.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 2,
+          "maxUnits": 999,
+          "style": 1,
+          "description": "8% Damage Amp; the Captivated deal 10% reduced damage.",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 4,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "20% Damage Amp; the Captivated throw roses on death, healing a Classical champion for 10% Health",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 6,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "35% Damage Amp; the Captivated have a 15% chance to join your bench on death.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "Classical champions Captivate enemies in unique ways. They gain Damage Amp, increased by 1% every 6 seconds an enemy is Captivated. 2 8% Damage Amp; the Captivated deal 10% reduced damage. 4 20% Damage Amp; the Captivated throw roses on death, healing a Classical champion for 10% Health 6 35% Damage Amp; the Captivated have a 15% chance to join your bench on death."
+    },
+    "TFT19_edm": {
+      "id": "TFT19_edm",
+      "name": "EDM",
+      "sourceId": "edm",
+      "image": {
+        "full": "edm.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 2,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "EDM Abilities become harder, better, faster, and stronger.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "2 EDM Abilities become harder, better, faster, and stronger."
+    },
+    "TFT19_encore": {
+      "id": "TFT19_encore",
+      "name": "Encore",
+      "sourceId": "encore",
+      "image": {
+        "full": "encore.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 2,
+          "maxUnits": 999,
+          "style": 1,
+          "description": "25% effectiveness",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 4,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "50% effectiveness",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "When Encore champions fire projectiles with their Abilities, they fire an extra one with reduced effectiveness. 2 25% effectiveness 4 50% effectiveness"
+    },
+    "TFT19_frontman": {
+      "id": "TFT19_frontman",
+      "name": "Frontman",
+      "sourceId": "frontman",
+      "image": {
+        "full": "frontman.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 2,
+          "maxUnits": 999,
+          "style": 1,
+          "description": "15% Health, increased to 25% Health",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 4,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "22% Health, increased to 40% Health",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 6,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "35% Health, increased to 60% Health",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "Your team gains 100 Health. Frontmen gain more, which increases after the first time they cast. 2 15% Health, increased to 25% Health 4 22% Health, increased to 40% Health 6 35% Health, increased to 60% Health"
+    },
+    "TFT19_gu-feng": {
+      "id": "TFT19_gu-feng",
+      "name": "Gu Feng",
+      "sourceId": "gu-feng",
+      "image": {
+        "full": "gu-feng.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 2,
+          "maxUnits": 999,
+          "style": 1,
+          "description": "2% AD/AP and 2 Armor/MR per level.",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 3,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "and 2% Health per level.",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 4,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "Choose between two Scrolls that can be equipped by Gu Feng champions. One of the Scrolls opens a dangerous path to Level 11.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "Gu Feng champions gain stats, scaling with your player level. 2 2% AD/AP and 2 Armor/MR per level. 3 and 2% Health per level. 4 Choose between two Scrolls that can be equipped by Gu Feng champions. One of the Scrolls opens a dangerous path to Level 11."
+    },
+    "TFT19_heartsteel": {
+      "id": "TFT19_heartsteel",
+      "name": "Heartsteel",
+      "sourceId": "heartsteel",
+      "image": {
+        "full": "heartsteel.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 1,
+          "maxUnits": 999,
+          "style": 1,
+          "description": "Heartsteel members grant your team bonuses.",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 3,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "Choose a Bias, empowering their Ability.",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 5,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "Choose a 2nd Bias.",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 7,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "Heartsteel champions gain an additional 120% of active Heartsteel bonuses.",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 7,
+          "maxUnits": 999,
+          "style": 4,
+          "requiresQuest": true,
+          "description": "Buckle up—HEARTSTEEL IS BACK!"
+        }
+      ],
+      "countMode": "units",
+      "desc": "1 Heartsteel members grant your team bonuses. 3 Choose a Bias, empowering their Ability. 5 Choose a 2nd Bias. 7 Heartsteel champions gain an additional 120% of active Heartsteel bonuses. Prismatic: Buckle up—HEARTSTEEL IS BACK! Sett: 75 Health Kayn: 7% AD Ezreal: 10% Crit Chance K'Sante: 8 Armor/MR Alune: 7% AP Yone: 5% Omnivamp Aphelios: 6% AS Emblem: 3% Durability Sona: 5% increased Healing/Shielding"
+    },
+    "TFT19_hitmaker": {
+      "id": "TFT19_hitmaker",
+      "name": "Hitmaker",
+      "sourceId": "hitmaker",
+      "image": {
+        "full": "hitmaker.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 2,
+          "maxUnits": 999,
+          "style": 1,
+          "description": "1 Big Shot, 20% AD",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 4,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "2 Big Shots, 40% AD",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "Hitmakers gain 12% Attack Damage. The Hitmakers with the most items become Big Shots, gaining even more Attack Damage. 2 1 Big Shot, 20% AD 4 2 Big Shots, 40% AD"
+    },
+    "TFT19_hyperpop": {
+      "id": "TFT19_hyperpop",
+      "name": "Hyperpop",
+      "sourceId": "hyperpop",
+      "image": {
+        "full": "hyperpop.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 2,
+          "maxUnits": 999,
+          "style": 1,
+          "description": "100 Health, 10% AS",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 3,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "150 Health, 15% AS, 1.5x Hype",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 4,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "200 Health, 20% AS, 2.5x Hype",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 5,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "350 Health, 33% AS, 3x Hype",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "Hyperpop champions gain Health and Attack Speed. After player combat, they generate 3/6/12/40 Hype based on their star level + 1 Hype per takedown. Each time you hit a new Hype Level, gain special rewards! At higher trait tiers, gain more Hype! 2 100 Health, 10% AS 3 150 Health, 15% AS, 1.5x Hype 4 200 Health, 20% AS, 2.5x Hype 5 350 Health, 33% AS, 3x Hype"
+    },
+    "TFT19_illbeats": {
+      "id": "TFT19_illbeats",
+      "name": "Illbeats",
+      "sourceId": "illbeats",
+      "image": {
+        "full": "illbeats.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 2,
+          "maxUnits": 999,
+          "style": 1,
+          "description": "10 Decibels",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 3,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "15 Decibels",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 4,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "18 Decibels. The mix is 65% stronger.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "Open the Illbeats Mixer to allocate Decibels. Illbeats champions receive different stats based on your mix. Your team gains 50% of the mix. 2 10 Decibels 3 15 Decibels 4 18 Decibels. The mix is 65% stronger."
+    },
+    "TFT19_ionic-spark": {
+      "id": "TFT19_ionic-spark",
+      "name": "Ionic Spark",
+      "sourceId": "ionic-spark",
+      "image": {
+        "full": "ionic-spark.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 3,
+          "maxUnits": 999,
+          "style": 1,
+          "description": "100 Health; Letters that restore 2% Health and grant 7% AS",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 5,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "225 Health; Personalized gifts that grant 22% AD or 22% AP",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 7,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "400 Health; Every 2 player combats, gain gold and a consumable!",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 10,
+          "maxUnits": 999,
+          "style": 4,
+          "description": "Fans rush the stage!",
+          "requiresQuest": true
+        }
+      ],
+      "countMode": "units",
+      "desc": "Fans cheer on Ionic Spark members with gifts every 4 seconds. Ionic Spark members gain Health. 3 100 Health; Letters that restore 2% Health and grant 7% AS 5 225 Health; Personalized gifts that grant 22% AD or 22% AP 7 400 Health; Every 2 player combats, gain gold and a consumable! 10 Fans rush the stage!"
+    },
+    "TFT19_jazz": {
+      "id": "TFT19_jazz",
+      "name": "Jazz",
+      "sourceId": "jazz",
+      "image": {
+        "full": "jazz.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 2,
+          "maxUnits": 999,
+          "style": 1,
+          "description": "1.5% Health, 1% Damage Amp",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 3,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "2.5% Health, 1.5% Damage Amp",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 4,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "3% Health, 2% Damage Amp",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "For each active trait (except uniques), your team gains bonus Health and Damage Amp. 2 1.5% Health, 1% Damage Amp 3 2.5% Health, 1.5% Damage Amp 4 3% Health, 2% Damage Amp"
+    },
+    "TFT19_juggernaut": {
+      "id": "TFT19_juggernaut",
+      "name": "Juggernaut",
+      "sourceId": "juggernaut",
+      "image": {
+        "full": "juggernaut.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 2,
+          "maxUnits": 999,
+          "style": 1,
+          "description": "18% Durability to 25% Durability",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 4,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "28% Durability to 35% Durability",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 6,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "35% Durability to 48% Durability",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "Juggernauts gain Durability, increasing based on their missing Health. 2 18% Durability to 25% Durability 4 28% Durability to 35% Durability 6 35% Durability to 48% Durability"
+    },
+    "TFT19_k-da": {
+      "id": "TFT19_k-da",
+      "name": "K/DA",
+      "sourceId": "k-da",
+      "image": {
+        "full": "k-da.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 3,
+          "maxUnits": 999,
+          "style": 1,
+          "description": "POP/STARS: Abilities cost 10% less Mana.",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 5,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "DRUM GO DUM: 12% Health Shield for 8 seconds.",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 7,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "VILLAIN: 45% AS that decays over 8 seconds.",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 10,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "I'LL SHOW YOU: Boost all previous effects by 25%.",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 13,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "WATCH ME: Stun all enemies for 1 second.",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 15,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "FIRESTARTER: Enemies take 10% max Health magic damage over 8 seconds.",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 21,
+          "maxUnits": 999,
+          "style": 4,
+          "description": "GIRLS: K/DA members ascend to 4-star.",
+          "requiresQuest": true
+        }
+      ],
+      "countMode": "stars",
+      "desc": "K/DA champions release new songs based on their total star level. At combat start and after 8 seconds, they gain power for each of their songs. 3 POP/STARS: Abilities cost 10% less Mana. 5 DRUM GO DUM: 12% Health Shield for 8 seconds. 7 VILLAIN: 45% AS that decays over 8 seconds. 10 I'LL SHOW YOU: Boost all previous effects by 25%. 13 WATCH ME: Stun all enemies for 1 second. 15 FIRESTARTER: Enemies take 10% max Health magic damage over 8 seconds. 21 GIRLS: K/DA members ascend to 4-star."
+    },
+    "TFT19_manager": {
+      "id": "TFT19_manager",
+      "name": "Manager",
+      "sourceId": "manager",
+      "image": {
+        "full": "manager.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 2,
+          "maxUnits": 999,
+          "style": 1,
+          "description": "6% AD/AP",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 3,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "AND 8 Mana",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 4,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "AND they drop 1 Gold!",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "Gain a spotlight hex. The ally standing in it gains bonuses at combat start and every 5 seconds. 2 6% AD/AP 3 AND 8 Mana 4 AND they drop 1 Gold!"
+    },
+    "TFT19_pentakill": {
+      "id": "TFT19_pentakill",
+      "name": "Pentakill",
+      "sourceId": "pentakill",
+      "image": {
+        "full": "pentakill.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 3,
+          "maxUnits": 999,
+          "style": 1,
+          "description": "15% AD/AP, 2 enemies",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 5,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "30% AD/AP, 3 enemies",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 7,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "35% AD/AP, 4 enemies. The first enemy to die summons the Iron Maiden instead.",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 7,
+          "maxUnits": 999,
+          "style": 4,
+          "description": "35% AD/AP. MOSH PIT!!!!!!!",
+          "requiresQuest": true
+        }
+      ],
+      "countMode": "units",
+      "desc": "Pentakill members gain Attack Damage and Ability Power. The first few enemies to drop below 10% Health are executed and summon an allied ghoul in their place. 3 15% AD/AP, 2 enemies 5 30% AD/AP, 3 enemies 7 35% AD/AP, 4 enemies. The first enemy to die summons the Iron Maiden instead. 7 35% AD/AP. MOSH PIT!!!!!!!"
+    },
+    "TFT19_prodigy": {
+      "id": "TFT19_prodigy",
+      "name": "Prodigy",
+      "sourceId": "prodigy",
+      "image": {
+        "full": "prodigy.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 2,
+          "maxUnits": 999,
+          "style": 1,
+          "description": "2 Mana Regen",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 3,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "3 Mana Regen",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 4,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "5 Mana Regen",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 5,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "6 Mana Regen; The lowest Health ally heals for 10% of damage dealt by Prodigies' abilties.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "Your team gains 1 Mana Regen. Prodigies gain more. 2 2 Mana Regen 3 3 Mana Regen 4 5 Mana Regen 5 6 Mana Regen; The lowest Health ally heals for 10% of damage dealt by Prodigies' abilties."
+    },
+    "TFT19_r-and-b": {
+      "id": "TFT19_r-and-b",
+      "name": "R&B",
+      "sourceId": "r-and-b",
+      "image": {
+        "full": "r-and-b.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 1,
+          "maxUnits": 999,
+          "style": 1,
+          "description": "Your team takes 6% less damage from Abilities.",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 2,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "Your strongest Mel and Rell are soul-linked. 70% of damage Mel takes is redirected to Rell. Rell heals for 25% of damage dealt by Mel.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "1 Your team takes 6% less damage from Abilities. 2 Your strongest Mel and Rell are soul-linked. 70% of damage Mel takes is redirected to Rell. Rell heals for 25% of damage dealt by Mel."
+    },
+    "TFT19_renegade": {
+      "id": "TFT19_renegade",
+      "name": "Renegade",
+      "sourceId": "renegade",
+      "image": {
+        "full": "renegade.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 2,
+          "maxUnits": 999,
+          "style": 1,
+          "description": "15% Crit Chance, 12% Crit Damage",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 3,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "20% Crit Chance, 16% Crit Damage",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 4,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "25% Crit Chance, 20% Crit Damage",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 5,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "35% Crit Chance, 22% Crit Damage Additionally, Renegades gain 10% Durability.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "Renegades gain Precision, Critical Strike Chance, and Critical Strike Damage. 2 15% Crit Chance, 12% Crit Damage 3 20% Crit Chance, 16% Crit Damage 4 25% Crit Chance, 20% Crit Damage 5 35% Crit Chance, 22% Crit Damage Additionally, Renegades gain 10% Durability."
+    },
+    "TFT19_rock": {
+      "id": "TFT19_rock",
+      "name": "Rock",
+      "sourceId": "rock",
+      "image": {
+        "full": "rock.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 3,
+          "maxUnits": 999,
+          "style": 1,
+          "description": "Summon the Infernal Idol.",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 4,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "He heals for 10% of damage dealt by Rock champions.",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 5,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "On cast, he fires a massive blast through the most enemies!",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 7,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "Every 3 seconds he lives, 2 bolts blast nearby enemies, repeating 18% of damage dealt by Rock champions as magic damage.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "3 Summon the Infernal Idol. 4 He heals for 10% of damage dealt by Rock champions. 5 On cast, he fires a massive blast through the most enemies! 7 Every 3 seconds he lives, 2 bolts blast nearby enemies, repeating 18% of damage dealt by Rock champions as magic damage. The Infernal Idol grows stronger based on the star level of your Rock champions."
+    },
+    "TFT19_slayer": {
+      "id": "TFT19_slayer",
+      "name": "Slayer",
+      "sourceId": "slayer",
+      "image": {
+        "full": "slayer.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 2,
+          "maxUnits": 999,
+          "style": 1,
+          "description": "20% AS, 8% Omnivamp",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 4,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "35% AS, 10% Omnivamp",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 6,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "55% AS, 12% Omnivamp",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "Slayers gain Attack Speed and Omnivamp, which increases up to 100%, based on their missing Health. 2 20% AS, 8% Omnivamp 4 35% AS, 10% Omnivamp 6 55% AS, 12% Omnivamp"
+    },
+    "TFT19_swiftstriker": {
+      "id": "TFT19_swiftstriker",
+      "name": "Swiftstriker",
+      "sourceId": "swiftstriker",
+      "image": {
+        "full": "swiftstriker.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 2,
+          "maxUnits": 999,
+          "style": 1,
+          "description": "5% AS per stack",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 3,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "8% AS per stack",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 4,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "15% AS per stack",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 5,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "22% AS per stack",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "Your team gains 10% Attack Speed. Swiftstrikers gain more every 2 seconds, up to 5 times. 2 5% AS per stack 3 8% AS per stack 4 15% AS per stack 5 22% AS per stack"
+    },
+    "TFT19_trickshot": {
+      "id": "TFT19_trickshot",
+      "name": "Trickshot",
+      "sourceId": "trickshot",
+      "image": {
+        "full": "trickshot.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 2,
+          "maxUnits": 999,
+          "style": 1,
+          "description": "1 richochet; 22% of previous damage",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 3,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "1 richochet; 33% of previous damage",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 4,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "2 richochets; 33% of previous damage",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "Trickshots' attacks and Abilities ricochet. Each ricochet deals a percentage of the previous bounce's damage. 2 1 richochet; 22% of previous damage 3 1 richochet; 33% of previous damage 4 2 richochets; 33% of previous damage"
+    },
+    "TFT19_true-damage": {
+      "id": "TFT19_true-damage",
+      "name": "True Damage",
+      "sourceId": "true-damage",
+      "image": {
+        "full": "true-damage.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 3,
+          "maxUnits": 999,
+          "style": 1,
+          "description": "True Damage members deal 18% bonus true damage. Gain 2 Bling on kill + 15 if you win combat. / After losing, gain 20 Bling + 4 per consecutive loss on the B-Side. If you win, lose 20% of your Bling.",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 5,
+          "maxUnits": 999,
+          "style": 2,
+          "description": "30% true damage. 4 Bling on kill + 20 if you win combat. / Each round after combat, heal 2 player Health and gain 2 XP.",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 5,
+          "maxUnits": 999,
+          "style": 4,
+          "description": "67% true damage. 10 Bling on kill + 30 if you win combat.",
+          "requiresQuest": true
+        },
+        {
+          "minUnits": 5,
+          "maxUnits": 999,
+          "style": 4,
+          "requiresQuest": true,
+          "description": "KNOW MY NAME blasts from the record player! True Damage members deal 99% bonus true damage and earn double the bling."
+        }
+      ],
+      "countMode": "units",
+      "desc": "While on the A-Side, earn Bling for winning player combat. On the B-Side, earn Bling for losing. Every 4 rounds, choose to convert Bling into rewards or Keep Rising. A-Side: Win 3 True Damage members deal 18% bonus true damage. Gain 2 Bling on kill + 15 if you win combat. 5 30% true damage. 4 Bling on kill + 20 if you win combat. 5 67% true damage. 10 Bling on kill + 30 if you win combat. Prismatic: KNOW MY NAME blasts from the record player! True Damage members deal 99% bonus true damage and earn double the bling. B-Side: Lose 3 After losing, gain 20 Bling + 4 per consecutive loss on the B-Side. If you win, lose 20% of your Bling. 5 Each round after combat, heal 2 player Health and gain 2 XP. Prismatic: GIANTS blasts from the record player! True Damage members deal 99% bonus true damage and drop gold on kill."
+    },
+    "TFT19_8-bit": {
+      "id": "TFT19_8-bit",
+      "name": "8-Bit",
+      "sourceId": "8-bit",
+      "image": {
+        "full": "8-bit.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 1,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "Keep score of your team's damage dealt, with Miss Fortune’s damage contributing triple. When you beat a high score, get a prize.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "1 Keep score of your team's damage dealt, with Miss Fortune’s damage contributing triple. When you beat a high score, get a prize."
+    },
+    "TFT19_beat-master": {
+      "id": "TFT19_beat-master",
+      "name": "Beat Master",
+      "sourceId": "beat-master",
+      "image": {
+        "full": "beat-master.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 1,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "At 50% Health, Rell mounts up and fully heals over 1.5 seconds.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "1 At 50% Health, Rell mounts up and fully heals over 1.5 seconds. While mounted, her max Mana is reduced by 45 and every 3rd attack deals 70%/105%/500% of her total Armor and Magic Resist as magic damage in a line."
+    },
+    "TFT19_boy-band": {
+      "id": "TFT19_boy-band",
+      "name": "Boy Band",
+      "sourceId": "boy-band",
+      "image": {
+        "full": "boy-band.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 1,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "Rakan is accompanied by 2/2/9 placeable clones that have 50% of his max Health, deal 30% damage, and copy his completed, Radiant, and Emblem items.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "1 Rakan is accompanied by 2/2/9 placeable clones that have 50% of his max Health, deal 30% damage, and copy his completed, Radiant, and Emblem items."
+    },
+    "TFT19_collab": {
+      "id": "TFT19_collab",
+      "name": "Collab",
+      "sourceId": "collab",
+      "image": {
+        "full": "collab.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 3,
+          "maxUnits": 999,
+          "style": 1,
+          "description": "12% AD/AP",
+          "requiresQuest": false
+        },
+        {
+          "minUnits": 5,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "22% AD/AP",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "Collab champions become inspired after taking or dealing damage 8 times, gaining Attack Damage and Ability Power. Every 7 inspirations during player combat, gain copies of Collab champions. 3 12% AD/AP 5 22% AD/AP Each game a different set of champions gain the Collab trait!"
+    },
+    "TFT19_composer": {
+      "id": "TFT19_composer",
+      "name": "Composer",
+      "sourceId": "composer",
+      "image": {
+        "full": "composer.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 1,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "Mystical Instruments can appear in your Shop. There is one of each rarity.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "1 Mystical Instruments can appear in your Shop. There is one of each rarity. For each one you have, your team gains 3% Ability Power. Malzahar gains double. If he has dealt 60000 damage and you have all 5 instruments, Malzahar writes his masterpiece, unlocking Baron Nashor."
+    },
+    "TFT19_country": {
+      "id": "TFT19_country",
+      "name": "Country",
+      "sourceId": "country",
+      "image": {
+        "full": "country.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 1,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "Combat start: If your strongest Alistar has over 450 bonus Health, he gains 15% Durability.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "1 Combat start: If your strongest Alistar has over 450 bonus Health, he gains 15% Durability."
+    },
+    "TFT19_disco": {
+      "id": "TFT19_disco",
+      "name": "Disco",
+      "sourceId": "disco",
+      "image": {
+        "full": "disco.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 1,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "Your team heals for 0.8% max Health per second.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "1 Your team heals for 0.8% max Health per second. Enter Disco Fever after casting 6 times, granting your team 125% Attack Speed."
+    },
+    "TFT19_emo": {
+      "id": "TFT19_emo",
+      "name": "Emo",
+      "sourceId": "emo",
+      "image": {
+        "full": "emo.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 1,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "Amumu gains 25/40/55 Armor and Magic Resist if he starts combat with no adjacent allies.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "1 Amumu gains 25/40/55 Armor and Magic Resist if he starts combat with no adjacent allies."
+    },
+    "TFT19_freestyle": {
+      "id": "TFT19_freestyle",
+      "name": "Freestyle",
+      "sourceId": "freestyle",
+      "image": {
+        "full": "freestyle.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 1,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "Akali gains a different passive on each side of the True Damage record. A-Side prints gold. B-Side restores player health.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "1 Akali gains a different passive on each side of the True Damage record. A-Side prints gold. B-Side restores player health."
+    },
+    "TFT19_goth": {
+      "id": "TFT19_goth",
+      "name": "Goth",
+      "sourceId": "goth",
+      "image": {
+        "full": "goth.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 1,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "The first time your strongest Zeri damages an enemy each combat, vampiric bats steal 8% Attack Damage from them, bringing it back to her.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "1 The first time your strongest Zeri damages an enemy each combat, vampiric bats steal 8% Attack Damage from them, bringing it back to her."
+    },
+    "TFT19_hype-man": {
+      "id": "TFT19_hype-man",
+      "name": "Hype Man",
+      "sourceId": "hype-man",
+      "image": {
+        "full": "hype-man.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 1,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "Whenever a Hyperpop champion deals 2500 damage or takes 2500 damage, store an extra Hyperpop Hype.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "1 Whenever a Hyperpop champion deals 2500 damage or takes 2500 damage, store an extra Hyperpop Hype."
+    },
+    "TFT19_indie": {
+      "id": "TFT19_indie",
+      "name": "Indie",
+      "sourceId": "indie",
+      "image": {
+        "full": "indie.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 1,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "After combat, Seraphine attracts new followers, granting you a random champion.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "1 After combat, Seraphine attracts new followers, granting you a random champion. When you 3-star a champion, she becomes a Rising Star, upgrading her Ability and granting you a special subscriber reward. After 3-starring 4 champions, she becomes a Superstar!"
+    },
+    "TFT19_mariachi": {
+      "id": "TFT19_mariachi",
+      "name": "Mariachi",
+      "sourceId": "mariachi",
+      "image": {
+        "full": "mariachi.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 1,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "When Nidalee casts her Ability while above 75% Health, she transforms into Cougar Form and casts Pounce Party. Otherwise, she casts Dance of Life.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "1 When Nidalee casts her Ability while above 75% Health, she transforms into Cougar Form and casts Pounce Party. Otherwise, she casts Dance of Life. Whenever she drops below 50% Health, she leaps away and transforms back to Human form."
+    },
+    "TFT19_melodic-heart": {
+      "id": "TFT19_melodic-heart",
+      "name": "Melodic Heart",
+      "sourceId": "melodic-heart",
+      "image": {
+        "full": "melodic-heart.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 1,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "For the first 12 seconds of combat, your strongest Gwen is surrounded by Mist and cannot be targeted by attacks. Allies gain 10% Durability while within the Mist.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "1 For the first 12 seconds of combat, your strongest Gwen is surrounded by Mist and cannot be targeted by attacks. Allies gain 10% Durability while within the Mist."
+    },
+    "TFT19_one-monster-band": {
+      "id": "TFT19_one-monster-band",
+      "name": "One Monster Band",
+      "sourceId": "one-monster-band",
+      "image": {
+        "full": "one-monster-band.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 1,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "Baron Nashor takes up 2 team slots and is unstoppable.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "1 Baron Nashor takes up 2 team slots and is unstoppable. After the first time Baron Nashor casts, he envelops the board in song, stealing 5%/5%/30% Attack Damage, Ability Power, Attack Speed, and Critical Strike Chance from all enemies."
+    },
+    "TFT19_producer": {
+      "id": "TFT19_producer",
+      "name": "Producer",
+      "sourceId": "producer",
+      "image": {
+        "full": "producer.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 1,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "When Sona is fielded, choose a band to feature, gaining their trait.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "1 When Sona is fielded, choose a band to feature, gaining their trait. Sona converts all bonus Attack Damage and Attack Speed into Ability Power."
+    },
+    "TFT19_record-mogul": {
+      "id": "TFT19_record-mogul",
+      "name": "Record Mogul",
+      "sourceId": "record-mogul",
+      "image": {
+        "full": "record-mogul.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 1,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "Gain a Record Contract now and every 4 rounds. Contracted champions gain 5% Damage Amp and their kills grant Dr. Mundo 25 permanent Health.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "1 Gain a Record Contract now and every 4 rounds. Contracted champions gain 5% Damage Amp and their kills grant Dr. Mundo 25 permanent Health. The Record Contract is returned when the Recording Artist is sold or benched."
+    },
+    "TFT19_synthwave": {
+      "id": "TFT19_synthwave",
+      "name": "Synthwave",
+      "sourceId": "synthwave",
+      "image": {
+        "full": "synthwave.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 1,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "At 35% Health, gain Shield for 6 seconds equal to 50% of Healing and Shielding received this combat.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "1 At 35% Health, gain Shield for 6 seconds equal to 50% of Healing and Shielding received this combat."
+    },
+    "TFT19_tango": {
+      "id": "TFT19_tango",
+      "name": "Tango",
+      "sourceId": "tango",
+      "image": {
+        "full": "tango.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 1,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "Twisted Fate marks the nearest ally as his Tango Partner. They ignite with passion, gaining 15% Attack Speed. Their damage 1% Burns and 33% Wounds enemies for 3 seconds.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "1 Twisted Fate marks the nearest ally as his Tango Partner. They ignite with passion, gaining 15% Attack Speed. Their damage 1% Burns and 33% Wounds enemies for 3 seconds. Burn: Deals a percent of the target’s max Health as true damage every second. Wound: Reduces healing received."
+    },
+    "TFT19_windblessed": {
+      "id": "TFT19_windblessed",
+      "name": "Windblessed",
+      "sourceId": "windblessed",
+      "image": {
+        "full": "windblessed.svg"
+      },
+      "effects": [
+        {
+          "minUnits": 1,
+          "maxUnits": 999,
+          "style": 3,
+          "description": "Combat Start: Your strongest Janna releases a tornado that travels forward, knocking up enemies in its path for 1.25/1.75/99 seconds.",
+          "requiresQuest": false
+        }
+      ],
+      "countMode": "units",
+      "desc": "1 Combat Start: Your strongest Janna releases a tornado that travels forward, knocking up enemies in its path for 1.25/1.75/99 seconds."
+    }
+  }
+}

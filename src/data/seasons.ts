@@ -25,5 +25,5 @@ export const sonaBands = ["ionic-spark", "heartsteel", "k-da", "pentakill", "tru
 const costNames: Record<number, string> = { 1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 7: "seven" }
 export const costName = (cost?: number) => costNames[cost ?? 0] ?? "one"
 // S19 pool sizes are provisional practice values, explicitly approved by the user.
-const poolSizes: Record<number, number> = { 1: 30, 2: 25, 3: 18, 4: 10, 5: 9, 7: 9 }
+const poolSizes: Record<number, number> = { 1: 30, 2: 25, 3: 18, 4: 10, 5: 9, 6: 9, 7: 9 }
 export const poolSize = (tier: number) => poolSizes[tier] ?? 0

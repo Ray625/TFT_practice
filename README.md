@@ -65,3 +65,22 @@ npm run dev
 ```
 
 此專案目前為個人學習用途，但歡迎提出問題或建議改進方式！
+
+### 部署到 GitHub Pages
+
+網站網址為 `https://ray625.github.io/TFT_practice/`。原始碼保存在 `feature` 分支，建置產物由 `gh-pages` 套件發布到 `gh-pages` 分支根目錄。GitHub Pages 設定使用「Deploy from a branch → gh-pages → /（root）」。
+
+```sh
+# 1. 檢查功能，並將原始碼 commit 保存
+pnpm test:data
+pnpm test:logic
+pnpm test:e2e
+git push origin feature
+
+# 2. 建置與發布（請用 npm，會自動執行 predeploy）
+npm run deploy
+```
+
+`predeploy` 先執行 TypeScript 檢查，再由 Vite 產生新的 `dist/`；任一步失敗都不會發布。接著 `gh-pages -d dist --nojekyll` 將產物推到部署分支，GitHub Pages 再建立線上版本。Vite 的 `base` 固定為 `/TFT_practice/`，以符合網站子路徑。
+
+此流程是本機手動發布；只推送 `feature` 不會自動部署。發布後需等待 GitHub Pages 建置完成，再確認線上標題、賽季、圖片及操作均為新版本。若需要回復舊版，從指定原始碼 commit 建置並重新部署即可。

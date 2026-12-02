@@ -17,8 +17,8 @@
     "test:data": "node --test scripts/check-tft-source.test.mjs scripts/import-s19.test.mjs",
     "test:logic": "tsx --test tests/s19.test.ts",
     "test:e2e": "playwright test",
-    "preddeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
+    "predeploy": "npm run typecheck && npm run build",
+    "deploy": "gh-pages -d dist --nojekyll"
   },
   "dependencies": {
     "gsap": "^3.15.0",

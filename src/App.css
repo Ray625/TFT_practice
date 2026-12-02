@@ -132,6 +132,17 @@
 }
 /* S19 practice settings remain usable without widening the game board. */
 .s19-controls { width: min(92vw, 1440px); margin: 0 auto 1rem; padding: 1rem; color: #eee; background: #172632; border: 1px solid #607681; }
+.s19-drawer-toggle { position: fixed; top: .5rem; right: 4vw; z-index: 40; padding: .5rem .85rem; border: 1px solid #a89b68; border-radius: 0 0 .6rem .6rem; background: #172632; color: #eee; box-shadow: 0 3px 12px #0004; cursor: pointer; }
+.s19-drawer { position: fixed; inset: 0 0 auto; margin: 0 auto; padding: 0; width: min(96vw, 1440px); max-width: 100%; max-height: 85vh; max-height: 85dvh; overflow-y: auto; overscroll-behavior: contain; color: #eee; background: #172632; border: 1px solid #607681; border-top: 0; border-radius: 0 0 .75rem .75rem; box-shadow: 0 12px 40px #0005; }
+.s19-drawer[open] { animation: s19-slide-down .24s ease-out both; }
+.s19-drawer[open].is-closing { animation: s19-slide-up .2s ease-in both; }
+.s19-drawer::backdrop { background: #0005; }
+.s19-drawer-heading { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .65rem 1rem; border-bottom: 1px solid #607681; background: #172632; }
+.s19-drawer-heading h2 { font-weight: 600; }
+.s19-drawer .s19-controls { width: 100%; margin: 0; border: 0; }
+@keyframes s19-slide-down { from { transform: translateY(-100%); } to { transform: translateY(0); } }
+@keyframes s19-slide-up { from { transform: translateY(0); } to { transform: translateY(-100%); } }
+@media (prefers-reduced-motion: reduce) { .s19-drawer[open], .s19-drawer[open].is-closing { animation-duration: .01s; } }
 .game-scroll { width: 100%; overflow-x: auto; }
 .battle-layout { width: min(100%, 1440px); margin: 0 auto 1rem; display: grid; grid-template-columns: 14.5rem minmax(0, 1fr) 14.5rem; gap: 1rem; align-items: start; }
 .battle-session { justify-self: end; }

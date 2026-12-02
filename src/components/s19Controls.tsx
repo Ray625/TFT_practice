@@ -1,4 +1,4 @@
-import { useState } from "react"
+import { useRef, useState } from "react"
 import { champions, traits, sonaBands } from "../data/seasons"
 import source from "../assets/tft-source-set19.json"
 import { useShopStore } from "../store/shopStore"
@@ -11,11 +11,39 @@ const specialUnits = units.filter(unit => unit.tier === 7)
 const questTraits = Object.values(traits.set19.data).filter(trait => trait.effects?.some(effect => effect.requiresQuest))
 
 export default function S19Controls() {
-  const { season, level, total, unlockedIds, setUnlockedIds, sonaBand, setSonaBand, questTiers, setQuestTiers, buySpecialCard, banner } = useShopStore()
+  const season = useShopStore(state => state.season)
+  return season === "set19" ? <S19Drawer /> : null
+}
+
+function S19Drawer() {
+  const { level, total, unlockedIds, setUnlockedIds, sonaBand, setSonaBand, questTiers, setQuestTiers, buySpecialCard, banner } = useShopStore()
   const { playerSide, seat } = useSiteStore()
   const [query, setQuery] = useState("")
-  if (season !== "set19") return null
-  return <section className="s19-controls" aria-label="S19 練習設定">
+  const [isOpen, setIsOpen] = useState(false)
+  const [isClosing, setIsClosing] = useState(false)
+  const drawer = useRef<HTMLDialogElement>(null)
+  const close = () => setIsClosing(true)
+
+  return <>
+    <button type="button" className="s19-drawer-toggle" aria-expanded={isOpen} aria-controls="s19-settings-drawer"
+      aria-haspopup="dialog" onClick={() => { drawer.current?.showModal(); setIsOpen(true) }}>
+      S19 設定 <span aria-hidden="true">⌄</span>
+    </button>
+    <dialog id="s19-settings-drawer" ref={drawer} className={`s19-drawer${isClosing ? " is-closing" : ""}`}
+      aria-labelledby="s19-settings-title"
+      onCancel={event => { event.preventDefault(); close() }}
+      onClose={() => { setIsOpen(false); setIsClosing(false) }}
+      onAnimationEnd={event => { if (event.target === event.currentTarget && isClosing) drawer.current?.close() }}
+      onClick={event => {
+        if (event.target !== event.currentTarget) return
+        const box = event.currentTarget.getBoundingClientRect()
+        if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) close()
+      }}>
+    <div className="s19-drawer-heading">
+      <h2 id="s19-settings-title">S19 練習設定</h2>
+      <button type="button" className="practice-button" onClick={close}>收起設定 <span aria-hidden="true">⌃</span></button>
+    </div>
+    <section className="s19-controls">
     <p className="text-sm"><strong>第 19 賽季 · 稜鏡巡演 · PBE</strong> · TFT Ninja {source.version}</p>
     <p className="text-xs opacity-80 mt-1">練習用機率／卡池：1～5 費沿用舊設定，非 S19 官方數值。7 費由下方購買；等級 11 可手動調整。任務及戰鬥收益不自動判定。</p>
     <details className="mt-3">
@@ -65,5 +93,7 @@ export default function S19Controls() {
         })}
       </div>
     </details>
-  </section>
+    </section>
+    </dialog>
+  </>
 }

@@ -64,7 +64,7 @@ const SessionControls = () => {
 
   useEffect(() => {
     const handlePressKey = (event: KeyboardEvent) => {
-      if (event.target instanceof HTMLElement && event.target.closest("input, select, textarea, [contenteditable=true]")) return
+      if (event.target instanceof HTMLElement && event.target.closest("input, select, textarea, [contenteditable=true], dialog[open]")) return
       if (event.code === "KeyR" && event.shiftKey) {
         event.preventDefault()
         commitReset()

@@ -13,7 +13,7 @@ function App() {
 
   return (
     <>
-      <div className="flex flex-col items-center justify-center w-full min-h-screen pt-4 bg-neutral-300/55 text-black">
+      <div className="flex flex-col items-center justify-start w-full min-h-screen pt-4 bg-neutral-300/55 text-black">
         <div className="w-[92vw] max-w-360 mb-3"><ChangeSeasonButton /></div>
         <S19Controls />
         <div className="w-full">

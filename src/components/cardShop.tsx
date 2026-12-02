@@ -139,7 +139,7 @@ const Shop = () => {
   // 設立監聽器，當使用者按下F時購買經驗，D刷新商店，E販賣hover卡牌
   useEffect(() => {
     const handlePressKey = (event: KeyboardEvent) => {
-      if (event.target instanceof HTMLElement && event.target.closest("input, select, textarea, [contenteditable=true]")) return
+      if (event.target instanceof HTMLElement && event.target.closest("input, select, textarea, [contenteditable=true], dialog[open]")) return
       switch (event.code) {
         case "KeyF":
           if (!canBuyXp) return

@@ -45,6 +45,7 @@ test("all source snapshots and 235 images match recorded hashes and formats", as
   for (const item of [...manifest.sources, ...manifest.assets]) {
     const buffer = await readFile(item.snapshot ?? item.file)
     assert.equal(createHash("sha256").update(buffer).digest("hex"), item.sha256, item.url)
+    if (item.snapshot) assert.equal(buffer.toString("utf8").match(/build ([\d.]+)/)?.[1], manifest.version, item.url)
     if (item.file) {
       validateAsset(buffer, item.file.endsWith(".webp") ? ".webp" : ".svg")
       assert.equal(buffer.length, item.bytes)

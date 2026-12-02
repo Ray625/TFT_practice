@@ -132,6 +132,8 @@ export async function importS19({ snapshotDir, root = process.cwd(), fetcher = f
   }
   const rosterHtml = await source("units", `${origin}/sets/19/units`)
   const traitHtml = await source("traits", `${origin}/sets/19/traits`)
+  const version = required(text(rosterHtml).match(/build ([\d.]+)/)?.[1], "source build")
+  if (text(traitHtml).match(/build ([\d.]+)/)?.[1] !== version) throw Error("Trait and roster builds do not match")
   const units = parseRoster(rosterHtml)
   const traits = parseTraits(traitHtml)
   // These are reviewed snapshot expectations; upstream changes require a new audit.
@@ -139,6 +141,7 @@ export async function importS19({ snapshotDir, root = process.cwd(), fetcher = f
   const data = {}
   await parallel(units, async unit => {
     const html = await source(unit.slug, `${origin}/sets/19/units/${unit.slug}`)
+    if (text(html).match(/build ([\d.]+)/)?.[1] !== version) throw Error(`${unit.slug}: source build mismatch`)
     const sourceApiId = html.match(/href="\/explorer\/uPBE\.([^"?]+)"/)?.[1] ?? null
     const range = Number(required(html.match(/<dd title="Range"><img[^>]*>(\d+)<\/dd>/)?.[1], `${unit.slug} range`))
     const fullId = `TFT19_${unit.slug}` // Local namespaced slug; never advertised as a Riot API name.
@@ -171,7 +174,6 @@ export async function importS19({ snapshotDir, root = process.cwd(), fetcher = f
     await writeFile(path.join(stage, asset.file), buffer)
     assetManifest.push({ ...asset, sha256: digest(buffer), bytes: buffer.length })
   }, 6)
-  const version = required(text(rosterHtml).match(/build ([\d.]+)/)?.[1], "source build")
   const localization = await applyS19Localization(data, traits, root, version)
   const metadata = { provider: "TFT Ninja", locale: "zh-TW", localization, version, importedAt: new Date().toISOString(),
     idConvention: "TFT19_ + source slug (local ID, not Riot API name)",
